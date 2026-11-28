@@ -210,13 +210,13 @@ Calendario: `custom_fixture_plan` con 8 record, `t001`–`t026`. `league_rules` 
 
 Metodo del cerchio, lo stesso dei primi 6 giri già nel file. Vettore t[0..25] = 1..26. Ogni girone accoppia t[i] con t[25-i] per i da 0 a 12. I gironi dispari (indice 0, 2, 4…) hanno casa a sinistra. I pari scambiano. Poi si ruota: ultimo = t[25], si sposta t[25] verso t[2], t[1] diventa l'ultimo, t[0] resta 1. Il girone 6 del file ha t001 = -21. Il girone 7 inizia t001 = 20 / t020 = -1. Il girone 8 inizia t019 = 1 / t001 = -19 e finisce t007 = 6 / t006 = -7. Il valore positivo è l'avversario, il segno meno è il ritorno. L'id `t00N` è la squadra N.
 
-Turno 1 del percorso campioni, stgn 149: 8 squadre, 4 partite, 2 gambe, `number_extra_teams` 8. Non ridurlo e non riportarlo a 30.
+Turno 1 del percorso campioni, stgn 149: 20 squadre, 10 partite, 2 gambe, `number_extra_teams` 20, come UEFA.
 
-Turno 2, stgn 150: 28 squadre, 14 partite, 2 gambe, `number_extra_teams` 24. I 4 vincitori del turno 1 più 24 nuove. Prima era 40 squadre e 25 extra, quindi chiedeva 15 squadre già qualificate che non esistevano: le caselle restavano "Vincitore del turno". Se le regole trovano meno di 24 squadre, qualche buco resta.
+Turno 2, stgn 150: 40 squadre, 20 partite, 2 gambe, `number_extra_teams` 30 (10 dal turno 1 + 30 nuove), come UEFA.
 
-Turno 3, main_stage_name 151: 14 squadre, 7 partite, 2 gambe, extra 0. Sono i 14 vincitori del turno 2. Prima era 20/10.
+Turno 3, main_stage_name 151: 20 squadre, 10 partite, 2 gambe, extra 0. Dieci vincitori verso gli ottavi (formato UEFA).
 
-La fase a eliminazione indice 2 vuole ancora 32 squadre, ha requisiti sulle fasi 0 e 1, e non ha il flag di salto. Se il prossimo errore è quel 32, aggiungere `dont_add_stage_if_not_enough_teams` solo su quella fase. I `ranking_levels` arrivano ancora alla squadra 35, residuo del formato ufficiale da 36. Non ritoccarli se non arriva un errore. Non cambiare `fixture_rules_index` 23. La Panoramica vuota con la striscia partite è la panoramica ufficiale di `league_cup`. La classifica sta sotto Fasi o nel club.
+Fase a eliminazione (indice 2) formato UEFA reale: 32 squadre = top 22 della fase a 26 (seed 0: pos 1-6, seed 1: 7-16, seed 2: 17-22) + 10 vincitori del 3° turno percorso campioni (seed 3, max 10). `dont_add_stage_if_not_enough_teams` true. Accoppiamenti ottavi: 1-6 vs 17-22 e i 10 del percorso campioni in casa contro 7-16. I `ranking_levels` della fase lega devono riflettere quei tre seed; non lasciare solo la 1ª in seed 0 come nel residuo da 36. Non cambiare `fixture_rules_index` 23. La Panoramica vuota con la striscia partite è la panoramica ufficiale di `league_cup`. La classifica sta sotto Fasi o nel club.
 
 Undici nazioni successive hanno massimo 2 sul ripiego riserve: Turchia 799, Cechia 763, Scozia 793, Austria 755, Svizzera 798, Grecia 772, Norvegia 786, Danimarca 764, Croazia 781, Serbia 802, Ucraina 800. Dieci hanno massimo 1: Polonia 787, Israele 775, Svezia 797, Romania 790, Bulgaria 760, Slovacchia 794, Ungheria 773, Slovenia 795, Finlandia 768, Irlanda 789. L'Irlanda è 789, non l'Irlanda del Nord 785. La Slovacchia è 794, non la Cecoslovacchia 575. Questo doppio conteggio serviva solo a chiudere il buco del test regole da 32 e non è la regola ufficiale di un solo campione. La somma dei massimi riserve è circa 32 più 1 dell'Italia. Il turno 1 ne consuma 8, ne restano circa 24 per il turno 2.
 
