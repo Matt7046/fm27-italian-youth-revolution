@@ -20868,9 +20868,6 @@
 				<record>
 					<integer id="competition" value="1301394"/>
 				</record>
-				<record>
-					<integer id="competition" value="2000590564"/>
-				</record>
 			</list>
 			<string id="actual_comp_flags" value=""/>
 			<boolean id="is_league_fixtures" value="false"/>

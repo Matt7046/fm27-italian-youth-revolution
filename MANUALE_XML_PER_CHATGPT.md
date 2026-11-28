@@ -190,7 +190,7 @@ Senza questo, l’editor mostra: **NESSUN RECORD TROVATO PER &lt;DBID&gt;** — 
 | Squadre | stessi selettori ex-stage `chrt` della YL |
 | Fate vincitore 3° turno | tipo `qualification` (modello Libertadores→Sudamericana) → YL `214404` + `next_stage` R32 `2000547676`, **seeding 3**; stgn turno 3 = **143**; `qualification` `number_places` 10 + next_stage |
 | Pull YL delle 10 | `get_qualified_teams` su Domestic + `next_stage_competition` YL `214404` + `next_stage` R32 (campo chiave SI cross-comp, come Sudamericana legge le terze Libertadores) |
-| Dipendenza | YL `comp_dependencies` include Domestic `2000590564` (come Sudamericana → Libertadores) |
+| Dipendenza | **Non** mettere Domestic in YL `comp_dependencies`: se Domestic fallisce SI cancella tutta la YL. Basta il requisito fase R32 su Domestic stage 0 |
 | Fase 0 `dont_add` | **false** (se true e &lt;8 squadre la fase non esiste → gli ottavi YL restavano bloccati quando avevano ancora il requisito Domestic) |
 
 Sintomo se manca COPY o DB sbagliato: banner viola *NESSUN RECORD TROVATO PER 2000590564* sul campo Competizione.
