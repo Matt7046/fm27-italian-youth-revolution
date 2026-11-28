@@ -9,6 +9,11 @@ _tmp_*.ps1
 # FM binary / generated
 *.fmf
 
+# Do not reintroduce scratch rules files
+test.xml
+test*.xml
+test  *.xml
+
 # Huge third-party packs (not part of this ruleset)
 Aggiornamento*
 Italy*
