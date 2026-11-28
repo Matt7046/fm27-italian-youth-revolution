@@ -19928,21 +19928,15 @@
 					</list>
 					<list id="teams">
 						<record>
-							<string id="id" value="get_best_teams_in_competition"/>
+							<string id="id" value="get_best_division_teams"/>
 							<record id="competition">
 								<unsigned id="id" value="1668246896"/>
-								<integer id="competition" value="1301394"/>
+								<integer id="competition" value="32"/>
 							</record>
 							<boolean id="ignore_teams" value="true"/>
 							<integer id="reserve_type_1" value="5"/>
 							<string id="use_higher_team_type" value="next_lower_team"/>
-							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
-							<integer id="maximum_number_teams" value="4"/>
-							<record id="nation">
-								<unsigned id="id" value="1851880553"/>
-								<large id="Nnat" value="3332894622472"/>
-								<integer id="DBID" value="776"/>
-							</record>
+							<integer id="maximum_number_teams_overall" value="4"/>
 						</record>
 						<record>
 							<string id="id" value="get_best_reserve_teams"/>
@@ -21525,21 +21519,15 @@
 			<integer id="fixture_rules_index" value="23"/>
 			<list id="teams">
 				<record>
-					<string id="id" value="get_best_teams_in_competition"/>
+					<string id="id" value="get_best_division_teams"/>
 					<record id="competition">
 						<unsigned id="id" value="1668246896"/>
-						<integer id="competition" value="1301394"/>
+						<integer id="competition" value="32"/>
 					</record>
 					<boolean id="ignore_teams" value="true"/>
 					<integer id="reserve_type_1" value="5"/>
 					<string id="use_higher_team_type" value="next_lower_team"/>
-					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
-					<integer id="maximum_number_teams" value="4"/>
-					<record id="nation">
-						<unsigned id="id" value="1851880553"/>
-						<large id="Nnat" value="3332894622472"/>
-						<integer id="DBID" value="776"/>
-					</record>
+					<integer id="maximum_number_teams_overall" value="4"/>
 				</record>
 				<record>
 					<string id="id" value="get_best_reserve_teams"/>
