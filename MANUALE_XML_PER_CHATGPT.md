@@ -292,7 +292,7 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 - Solo fase 0 lega + fase 1 ottavi→finale.
 - Ottavi: `get_qualified_teams` fase 0 seeding 0/1/2 + `get_qualified_teams_for_comp` **seeding 3** (max 10) dalla **Domestic**.
 - Requisiti ottavi: fase 0 YL finita **e** fase 0 Domestic finita.
-- Knockout: `dont_add` true, `add_history` false (workaround Verifica; vanilla non ha `dont_add` ma il nostro file sì — non toglierlo senza riesaminare i selettori).
+- Knockout: `dont_add` **false** (per prova editor / vedere errori Verifica sugli ottavi); `add_history` false. Se Verifica segnala shortfall, usare l’errore per capire i selettori — non rimettere `dont_add` true solo per far passare il check.
 - Sorteggio ven 12/1/2001; partita mer 7/2/2001. Ranking 0–5 / 6–15 / 16–21.
 
 ### Domestic = percorso campioni
