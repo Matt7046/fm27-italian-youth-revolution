@@ -20550,18 +20550,7 @@
 					</list>
 					<list id="teams">
 						<record>
-							<string id="id" value="get_last_winner"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="186161655226654986"/>
-								<integer id="DBID" value="43344138"/>
-							</record>
-							<boolean id="use_runner_up" value="true"/>
-							<boolean id="use_third_placed" value="false"/>
-						</record>
-						<record>
 							<string id="id" value="get_best_division_teams"/>
-							<string id="sort_teams" value="desc_reputation"/>
 							<record id="competition">
 								<unsigned id="id" value="1668246896"/>
 								<large id="competition" value="186161655226654986"/>
