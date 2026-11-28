@@ -21660,8 +21660,8 @@
 							<integer id="maximum_number_teams" value="10"/>
 						</record>
 					</list>
-					<boolean id="dont_add_stage_if_not_enough_teams" value="true"/>
-					<integer id="minimum_number_teams" value="32"/>
+					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
+					<integer id="minimum_number_teams" value="16"/>
 					<integer id="maximum_number_teams" value="32"/>
 				</record>
 			</list>
