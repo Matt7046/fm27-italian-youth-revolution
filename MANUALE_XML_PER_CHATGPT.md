@@ -148,7 +148,7 @@ Senza questo, l’editor mostra: **NESSUN RECORD TROVATO PER &lt;DBID&gt;** — 
 6. Se serve: riga in `fixture_rules` (competition = DBID intero).
 7. **Non** lasciare valori duplicati della sorgente sulla copia: riscrivere solo ciò che serve.
 
-**Nota storica FM27:** esiste ancora un oggetto COPY `uyl_domestic` (DBID `2000590564`) nel file release, ma è **`comp_inactive` true** e **non** alimenta gli ottavi. Il percorso campioni attivo è lo stage `chrt` dentro `youth_league`. Non riattivare Domestic né rifare lo split cross-comp.
+**Nota storica FM27:** lo split Domestic (`uyl_domestic` / DBID `2000590564`) è **rimosso** dal file release. Il percorso campioni attivo è solo lo stage `chrt` dentro `youth_league`. Non ricreare Domestic né rifare lo split cross-comp.
 
 Sintomo se manca COPY o DB sbagliato: banner viola *NESSUN RECORD TROVATO PER &lt;DBID&gt;* sul campo Competizione.
 
@@ -221,7 +221,6 @@ Nazione: `reserve_teams` = `create_u20s, create_u18s`; `u20_team_type` = `first_
 | Primavera 2 (gioco) | 43344139 | 186161659521622283 | ita_u20_1 | **inattiva**; Tdvi Under 20 di gioco |
 | Campionato U18 (partite) | 43344143 | (simmetrico) | ita_u18_0 | u18_division, idx 4, reserve 12; in gioco “U17” |
 | Youth League | 214404 | 920858168345988 | youth_league | league_cup; `leag`+`chrt`+`cup`; 26 + percorso campioni + knockout |
-| YL Domestic (residuo) | 2000590564 | 1423832706310903524 | uyl_domestic | **comp_inactive true** — non usare come feeder |
 | Torneo di Viareggio | 43131832 | 185249807899698104 | coppa_internazionale | cup; fixture_rules_index 24 |
 | Coppa Primavera | 43344160 | 186161749715935520 | ita_u20_cup | non toccare senza errore nuovo |
 | Supercoppa U20 | 43344161 | | ita_u20_super_cup | |
@@ -296,9 +295,9 @@ Verifica editor “mancanti 32” con fasi ancora aperte è attesa; il test real
 
 Verifica “mancanti 32”: `get_qualified_*` vale 0 e `add_null_team` non conta. Non riempire i sedicesimi con Primavera o riserve.
 
-### Domestic residuo
+### Domestic
 
-Oggetto `uyl_domestic` / DBID `2000590564` può restare nel file (COPY + rename storici) ma **`comp_inactive` true**. Non dipende da esso il riempimento degli R32. Non rimetterlo attivo “per prova”.
+**Eliminata** dal release (fixture_rules, nation.competitions, files/comp, COPY/rename). Non ricrearla.
 
 ### Posti nazione (conteggio 2026/27 di riferimento)
 
@@ -408,7 +407,7 @@ Italia 776, Inghilterra 765, Spagna 796, Germania 771, Francia 769, Portogallo 7
 - Non azzerare retrocessione Serie D né spostare livelli A–D.
 - Non fondere file esterni a caso (`No_2024_format_V2`, Worldwide CL, FM26/22 in FM27).
 - Non riaccendere helper YL vanilla per “provare”.
-- Non riattivare `uyl_domestic` né rifare lo split Domestic → YL cross-comp.
+- Non ricreare `uyl_domestic` né rifare lo split Domestic → YL cross-comp.
 - Non dichiarare risolto un bug senza carriera **nuova** + `.fmf` aggiornato.
 - PowerShell: non usare `-shl 32` per large; costruire XML con StringBuilder; normalizzare CRLF dopo here-string.
 - Script one-shot: cancellarli dopo l’uso; non rieseguire script vecchi sul file release.
