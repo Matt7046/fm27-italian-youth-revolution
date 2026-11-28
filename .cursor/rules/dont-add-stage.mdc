@@ -1,0 +1,13 @@
+---
+description: FM XML dont_add_stage — confirmed behaviour (Matt7046)
+alwaysApply: true
+---
+
+# `dont_add_stage_if_not_enough_teams`
+
+**Confirmed by Matt7046 (career tests): if `dont_add` is true, the stage is NOT created.**
+
+- Do **not** claim that `dont_add` true is a safe Verifica workaround that still creates the phase later.
+- On YL knockout / R32 keep `dont_add` **false**.
+- Editor Verifica “mancanti 32” with `dont_add` false is expected before league+Domestic finish; real check = new career.
+- Never flip R32 back to `dont_add` true to silence Verifica.

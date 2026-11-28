@@ -298,7 +298,11 @@ Sedicesimi = **32**:
 
 Sorteggio sedicesimi: **`random_draw` libero** tra le 32 + `keep_nations_apart` (gli abbinamenti UEFA fissi si possono rimettere con `fixed_draw` quando le 10 Domestic sono certe). Poi ottavi 16 → quarti 8 → semi/finale `host`.
 
-Requisiti: YL fase 0 **e** Domestic fase 0 finite. `dont_add` **false** (se true la fase knockout non si crea). Verifica può dire “mancanti 32” senza fasi giocate: test reale = carriera dopo lega+Domestic.
+Requisiti: YL fase 0 **e** Domestic fase 0 finite.
+
+### `dont_add` — fatto confermato (Matt7046)
+
+**`dont_add_stage_if_not_enough_teams` = true → la fase NON viene creata.** Non è un trucco Verifica: in carriera la fase manca. Sugli R32 YL deve restare **false**. Verifica “mancanti 32” con false è attesa senza fasi finite; test reale = carriera dopo lega+Domestic.
 
 ### Domestic = percorso campioni
 
