@@ -20590,43 +20590,6 @@
 							<integer id="maximum_number_teams" value="10"/>
 							<string id="description" value="Domestic qualifiers, no round-name or seeding filter"/>
 						</record>
-						<record>
-							<string id="id" value="get_best_division_teams"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="186161655226654986"/>
-								<integer id="DBID" value="43344138"/>
-							</record>
-							<integer id="maximum_number_teams" value="20"/>
-							<integer id="maximum_number_teams_overall" value="32"/>
-							<string id="description" value="Editor filler only: real teams so Verifica can create R32. Overall cap 32 leaves the slots to qualifiers in career."/>
-						</record>
-						<record>
-							<string id="id" value="get_best_reserve_teams"/>
-							<boolean id="ignore_teams_in_unfinished_division" value="false"/>
-							<integer id="reserve_type_1" value="18"/>
-							<string id="use_higher_team_type" value="next_lower_team"/>
-							<integer id="maximum_number_teams" value="20"/>
-							<integer id="maximum_number_teams_overall" value="32"/>
-							<record id="nation">
-								<unsigned id="id" value="1851880553"/>
-								<large id="Nnat" value="3285649982205"/>
-								<integer id="DBID" value="765"/>
-							</record>
-						</record>
-						<record>
-							<string id="id" value="get_best_reserve_teams"/>
-							<boolean id="ignore_teams_in_unfinished_division" value="false"/>
-							<integer id="reserve_type_1" value="18"/>
-							<string id="use_higher_team_type" value="next_lower_team"/>
-							<integer id="maximum_number_teams" value="20"/>
-							<integer id="maximum_number_teams_overall" value="32"/>
-							<record id="nation">
-								<unsigned id="id" value="1851880553"/>
-								<large id="Nnat" value="3418793968412"/>
-								<integer id="DBID" value="796"/>
-							</record>
-						</record>
 					</list>
 					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
@@ -21204,27 +21167,13 @@
 							</record>
 						</record>
 					</list>
-					<list id="qualification">
-						<record>
-							<integer id="number_places" value="10"/>
-							<integer id="stage" value="1"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<integer id="competition" value="214404"/>
-							</record>
-							<record id="next_stage_main_stage_name">
-								<unsigned id="id" value="1852666734"/>
-								<large id="stgn" value="8592286844509351772"/>
-								<integer id="DBID" value="2000547676"/>
-							</record>
-						</record>
-					</list>
 					<list id="fate_actions">
 						<record>
 							<string id="type" value="qualification"/>
 							<string id="team" value="winner"/>
+							<integer id="stage" value="1"/>
 							<record id="stage_name">
-								<integer id="id" value="1937010285"/>
+								<unsigned id="id" value="1937010285"/>
 								<integer id="stgn" value="151"/>
 							</record>
 							<record id="competition">
