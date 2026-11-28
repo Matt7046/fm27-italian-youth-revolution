@@ -188,8 +188,9 @@ Senza questo, l’editor mostra: **NESSUN RECORD TROVATO PER &lt;DBID&gt;** — 
 | Fasi | 1 sola, indice 0; turni stgn **149 / 150 / 151** |
 | Date (template) | 19/9–3/10, 24/10–7/11, 28/11–12/12 |
 | Squadre | stessi selettori ex-stage `chrt` della YL |
-| Fate vincitore 3° turno | `comp_qualification` → YL `214404`, R32 stage `2000547676`, **seeding 3**, `qualified_type` hidden, `for_this_year`; stgn turno 3 = DBID nome **143**; anche `qualification` `number_places` 10 → YL |
-| Pull YL delle 10 | `get_qualified_teams` su Domestic `2000590564` stage 0 + `stage_name` **143** + `next_stage` R32 (stesso schema del percorso campioni quando era stage 1 interno) |
+| Fate vincitore 3° turno | tipo `qualification` (modello Libertadores→Sudamericana) → YL `214404` + `next_stage` R32 `2000547676`, **seeding 3**; stgn turno 3 = **143**; `qualification` `number_places` 10 + next_stage |
+| Pull YL delle 10 | `get_qualified_teams` su Domestic + `next_stage_competition` YL `214404` + `next_stage` R32 (campo chiave SI cross-comp, come Sudamericana legge le terze Libertadores) |
+| Dipendenza | YL `comp_dependencies` include Domestic `2000590564` (come Sudamericana → Libertadores) |
 | Fase 0 `dont_add` | **false** (se true e &lt;8 squadre la fase non esiste → gli ottavi YL restavano bloccati quando avevano ancora il requisito Domestic) |
 
 Sintomo se manca COPY o DB sbagliato: banner viola *NESSUN RECORD TROVATO PER 2000590564* sul campo Competizione.
@@ -293,7 +294,7 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 Sedicesimi = **32**:
 - **22** percorso campionato YL (`get_qualified_teams` seeding 0/1/2 = 6+10+6; ranking 0–5 / 6–15 / 16–21)
-- **10** da **UEFA Youth League Domestic** (`get_qualified_teams` su Domestic, round **143** → R32) — non dalla Primavera
+- **10** da **UEFA Youth League Domestic** (`get_qualified_teams` + `next_stage_competition` YL, round **143** → R32; modello Libertadores→Sudamericana)
 
 Sorteggio sedicesimi: **`random_draw` libero** tra le 32 + `keep_nations_apart` (gli abbinamenti UEFA fissi si possono rimettere con `fixed_draw` quando le 10 Domestic sono certe). Poi ottavi 16 → quarti 8 → semi/finale `host`.
 

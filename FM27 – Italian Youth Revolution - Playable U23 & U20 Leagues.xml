@@ -20583,6 +20583,10 @@
 								<large id="stgn" value="614180323471"/>
 								<integer id="DBID" value="143"/>
 							</record>
+							<record id="next_stage_competition">
+								<unsigned id="id" value="1852009840"/>
+								<integer id="competition" value="214404"/>
+							</record>
 							<record id="next_stage_main_stage_name">
 								<unsigned id="id" value="1852666734"/>
 								<large id="stgn" value="8592286844509351772"/>
@@ -20591,6 +20595,7 @@
 							<string id="seeding_method" value="same_seeding"/>
 							<integer id="seeding" value="3"/>
 							<integer id="maximum_number_teams" value="10"/>
+							<string id="description" value="YL Domestic third-round winners"/>
 						</record>
 					</list>
 					<integer id="minimum_number_teams" value="32"/>
@@ -20862,6 +20867,9 @@
 			<list id="comp_dependencies">
 				<record>
 					<integer id="competition" value="1301394"/>
+				</record>
+				<record>
+					<integer id="competition" value="2000590564"/>
 				</record>
 			</list>
 			<string id="actual_comp_flags" value=""/>
@@ -21177,11 +21185,16 @@
 								<unsigned id="id" value="1668246896"/>
 								<integer id="competition" value="214404"/>
 							</record>
+							<record id="next_stage_main_stage_name">
+								<unsigned id="id" value="1852666734"/>
+								<large id="stgn" value="8592286844509351772"/>
+								<integer id="DBID" value="2000547676"/>
+							</record>
 						</record>
 					</list>
 					<list id="fate_actions">
 						<record>
-							<string id="type" value="comp_qualification"/>
+							<string id="type" value="qualification"/>
 							<string id="team" value="winner"/>
 							<record id="stage_name">
 								<unsigned id="id" value="1937010285"/>
@@ -21198,8 +21211,6 @@
 								<integer id="DBID" value="2000547676"/>
 							</record>
 							<integer id="seeding" value="3"/>
-							<string id="qualified_type" value="hidden"/>
-							<boolean id="for_this_year" value="true"/>
 						</record>
 					</list>
 					<record id="shared_round_data">
