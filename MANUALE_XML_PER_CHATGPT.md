@@ -290,13 +290,20 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 ### Dopo lo split (niente più stage `chrt` sulla YL)
 
-- Solo fase 0 lega + fase 1 ottavi→finale.
-- Ottavi: `get_qualified_teams` fase 0 seeding 0/1/2 + `get_qualified_teams_for_comp` **seeding 3** (max 10) dalla **Domestic**.
-- Requisiti ottavi: fase 0 YL finita **e** fase 0 Domestic finita.
-- Knockout: `dont_add` **false**; `add_history` false; **min 22 / max 32**.
-- **Non** mettere in `requirements` degli ottavi “Domestic fase 0 finita”: se la Domestic non parte (manca COPY / `dont_add` la salta / poche squadre), gli ottavi non si creano mai → niente Q in classifica lega (visto in carriera a marzo 2027). Basta requisito fase 0 YL. Il seeding 3 resta da `get_qualified_teams_for_comp` quando la Domestic qualifica.
-- Domestic: `dont_add` **false** sulla sua fase 0 (stesso motivo: vedere errori Verifica invece di saltare in silenzio).
-- Sorteggio ven 12/1/2001; partita mer 7/2/2001. Ranking 0–5 / 6–15 / 16–21.
+Formato reale UEFA (sedicesimi → … → finale):
+
+1. **Sedicesimi (32)** — `fixed_draw` + `do_not_swap_teams` + `keep_nations_apart` (principio):
+   - Seed 0 = 1ª–6ª casa vs seed 2 = 17ª–22ª trasferta (`0–5` vs `21–16`)
+   - Seed 3 = 10 campioni Domestic casa vs seed 1 = 7ª–16ª trasferta (`22–31` vs `15–6`)
+   - Squadre: `get_qualified_teams` seeding 0/1/2 + `get_qualified_teams_for_comp` seeding 3 (max 10)
+   - Requisiti: fase 0 YL **e** fase 0 Domestic finite; min/max **32**. Senza le 10 Domestic il `fixed_draw` lascia slot vuoti (spareggi spezzati / “Vincente del turno…”).
+2. **Ottavi (16)** — `random_draw` + `keep_nations_apart`; prima estratta in casa.
+3. **Quarti (8)** — `random_draw` dai vincitori ottavi (tabellone non bloccato a nazione).
+4. **Semi / Finale** — `stadium_rules` `host` (Final Four / neutro).
+
+Knockout: `dont_add` **false**; Domestic fase 0 `dont_add` **false**. Ranking lega: 0–5 seed0, 6–15 seed1, 16–21 seed2, resto eliminati. Q su 1–22. Sorteggio sedicesimi ven 12/1/2001.
+
+Se Verifica non trova 32 (Domestic non alimenta): o si sistema la Domestic, o si passa i sedicesimi a **libero** (`random_draw`, senza `cup_tie_mappings`, min 22).
 
 ### Domestic = percorso campioni
 

@@ -20440,7 +20440,11 @@
 									<integer id="away_team_index" value="6"/>
 								</record>
 							</list>
-							<list id="valid_rules"/>
+							<list id="valid_rules">
+								<record>
+									<string id="type" value="keep_nations_apart"/>
+								</record>
+							</list>
 							<list id="offset_dates"/>
 							<integer id="number_extra_teams" value="32"/>
 							<record id="stage_name">
@@ -20477,7 +20481,11 @@
 							<integer id="number_legs" value="1"/>
 							<list id="tv_dates"/>
 							<list id="cup_tie_mappings"/>
-							<list id="valid_rules"/>
+							<list id="valid_rules">
+								<record>
+									<string id="type" value="keep_nations_apart"/>
+								</record>
+							</list>
 							<list id="offset_dates"/>
 							<integer id="number_extra_teams" value="0"/>
 							<integer id="number_replays" value="0"/>
@@ -20595,6 +20603,16 @@
 							<boolean id="process_early_finish" value="false"/>
 							<boolean id="check_if_empty_stage" value="false"/>
 						</record>
+						<record>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="1423832706310903524"/>
+								<integer id="DBID" value="2000590564"/>
+							</record>
+							<string id="stage" value="0"/>
+							<boolean id="process_early_finish" value="false"/>
+							<boolean id="check_if_empty_stage" value="false"/>
+						</record>
 					</list>
 					<list id="teams">
 						<record>
@@ -20641,7 +20659,7 @@
 							<integer id="maximum_number_teams" value="10"/>
 						</record>
 					</list>
-					<integer id="minimum_number_teams" value="22"/>
+					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
 					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
 					<boolean id="add_history_record_if_not_enough_teams" value="false"/>
