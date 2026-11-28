@@ -21454,7 +21454,7 @@
 							</list>
 							<list id="valid_rules"/>
 							<list id="offset_dates"/>
-							<integer id="number_extra_teams" value="10"/>
+							<integer id="number_extra_teams" value="32"/>
 							<record id="stage_name">
 								<unsigned id="id" value="1937010285"/>
 								<large id="stgn" value="8592286844509351772"/>
@@ -21615,20 +21615,44 @@
 					</list>
 					<list id="teams">
 						<record>
-							<string id="id" value="get_league_stage_teams"/>
+							<string id="id" value="get_qualified_teams"/>
 							<string id="stage" value="0"/>
-							<integer id="top_position" value="0"/>
-							<integer id="bottom_position" value="21"/>
-							<string id="seeding_method" value="using_position_in_stage"/>
+							<record id="next_stage_main_stage_name">
+								<unsigned id="id" value="1852666734"/>
+								<large id="stgn" value="8592286844509351772"/>
+								<integer id="DBID" value="2000547676"/>
+							</record>
+							<string id="seeding_method" value="same_seeding"/>
+							<integer id="seeding" value="0"/>
+							<integer id="maximum_number_teams" value="6"/>
+						</record>
+						<record>
+							<string id="id" value="get_qualified_teams"/>
+							<string id="stage" value="0"/>
+							<record id="next_stage_main_stage_name">
+								<unsigned id="id" value="1852666734"/>
+								<large id="stgn" value="8592286844509351772"/>
+								<integer id="DBID" value="2000547676"/>
+							</record>
+							<string id="seeding_method" value="same_seeding"/>
+							<integer id="seeding" value="1"/>
+							<integer id="maximum_number_teams" value="10"/>
+						</record>
+						<record>
+							<string id="id" value="get_qualified_teams"/>
+							<string id="stage" value="0"/>
+							<record id="next_stage_main_stage_name">
+								<unsigned id="id" value="1852666734"/>
+								<large id="stgn" value="8592286844509351772"/>
+								<integer id="DBID" value="2000547676"/>
+							</record>
+							<string id="seeding_method" value="same_seeding"/>
+							<integer id="seeding" value="2"/>
+							<integer id="maximum_number_teams" value="6"/>
 						</record>
 						<record>
 							<string id="id" value="get_qualified_teams"/>
 							<string id="stage" value="1"/>
-							<record id="stage_name">
-								<unsigned id="id" value="1937010285"/>
-								<large id="stgn" value="614180323471"/>
-								<integer id="DBID" value="143"/>
-							</record>
 							<record id="next_stage_main_stage_name">
 								<unsigned id="id" value="1852666734"/>
 								<large id="stgn" value="8592286844509351772"/>
@@ -21639,7 +21663,7 @@
 							<integer id="maximum_number_teams" value="10"/>
 						</record>
 					</list>
-					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
+					<boolean id="dont_add_stage_if_not_enough_teams" value="true"/>
 					<boolean id="add_history_record_if_not_enough_teams" value="false"/>
 					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
