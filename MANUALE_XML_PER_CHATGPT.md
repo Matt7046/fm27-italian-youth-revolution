@@ -290,24 +290,17 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 ### Dopo lo split (niente più stage `chrt` sulla YL)
 
-Formato reale UEFA (sedicesimi → … → finale):
+Sedicesimi = **32**:
+- **22** percorso campionato YL (`get_qualified_teams` seeding 0/1/2 = 6+10+6; ranking 0–5 / 6–15 / 16–21)
+- **10** da **UEFA Youth League Domestic** (`get_qualified_teams_for_comp` seeding 3) — non dalla Primavera
 
-1. **Sedicesimi (32)** — `fixed_draw` + `do_not_swap_teams` + `keep_nations_apart` (principio):
-   - Seed 0 = 1ª–6ª casa vs seed 2 = 17ª–22ª trasferta (`0–5` vs `21–16`)
-   - Seed 3 = 10 campioni Domestic casa vs seed 1 = 7ª–16ª trasferta (`22–31` vs `15–6`)
-   - Squadre: `get_qualified_teams` seeding 0/1/2 + `get_qualified_teams_for_comp` seeding 3 (max 10)
-   - Requisiti: fase 0 YL **e** fase 0 Domestic finite; min/max **32**. Senza le 10 Domestic il `fixed_draw` lascia slot vuoti (spareggi spezzati / “Vincente del turno…”).
-2. **Ottavi (16)** — `random_draw` + `keep_nations_apart`; prima estratta in casa.
-3. **Quarti (8)** — `random_draw` dai vincitori ottavi (tabellone non bloccato a nazione).
-4. **Semi / Finale** — `stadium_rules` `host` (Final Four / neutro).
+Sorteggio sedicesimi: **`random_draw` libero** tra le 32 + `keep_nations_apart` (gli abbinamenti UEFA fissi si possono rimettere con `fixed_draw` quando le 10 Domestic sono certe). Poi ottavi 16 → quarti 8 → semi/finale `host`.
 
-Knockout: `dont_add` **true** + `add_history` false — obbligatorio in Verifica: `get_qualified_teams` / `get_qualified_teams_for_comp` tornano 0 senza fasi giocate → “mancanti 32” falso positivo. In carriera, dopo lega+Domestic, la fase si crea. Domestic fase 0: `dont_add` **false**. Ranking: 0–5 seed0, 6–15 seed1, 16–21 seed2. Q su 1–22. Sorteggio ven 12/1/2001.
-
-Se in carriera mancano le 10 Domestic: tabellone `fixed_draw` spezzato; sistemare Domestic o passare sedicesimi a **libero** (`random_draw`, no mappings, min 22).
+Requisiti: YL fase 0 **e** Domestic fase 0 finite. `dont_add` **false** (se true la fase knockout non si crea). Verifica può dire “mancanti 32” senza fasi giocate: test reale = carriera dopo lega+Domestic.
 
 ### Domestic = percorso campioni
 
-Vedi §5. Una sola fase cup a 3 turni; vincitore → YL ottavi seeding 3.
+Vedi §5. Una sola fase cup a 3 turni; i 10 vincitori del 3° turno → YL **sedicesimi** seeding 3.
 
 ### Posti nazione (conteggio 2026/27 di riferimento)
 
