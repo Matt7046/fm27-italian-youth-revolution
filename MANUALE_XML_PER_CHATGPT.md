@@ -189,6 +189,7 @@ Senza questo, l’editor mostra: **NESSUN RECORD TROVATO PER &lt;DBID&gt;** — 
 | Date (template) | 19/9–3/10, 24/10–7/11, 28/11–12/12 |
 | Squadre | stessi selettori ex-stage `chrt` della YL |
 | Fate vincitore 3° turno | `comp_qualification` → YL `214404`, ottavi stage `2000547676`, **seeding 3**, `qualified_type` hidden; stgn turno 3 = DBID nome **143** |
+| Fase 0 `dont_add` | **false** (se true e &lt;8 squadre la fase non esiste → gli ottavi YL restavano bloccati quando avevano ancora il requisito Domestic) |
 
 Sintomo se manca COPY o DB sbagliato: banner viola *NESSUN RECORD TROVATO PER 2000590564* sul campo Competizione.
 
@@ -292,7 +293,9 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 - Solo fase 0 lega + fase 1 ottavi→finale.
 - Ottavi: `get_qualified_teams` fase 0 seeding 0/1/2 + `get_qualified_teams_for_comp` **seeding 3** (max 10) dalla **Domestic**.
 - Requisiti ottavi: fase 0 YL finita **e** fase 0 Domestic finita.
-- Knockout: `dont_add` **false** (per prova editor / vedere errori Verifica sugli ottavi); `add_history` false. Se Verifica segnala shortfall, usare l’errore per capire i selettori — non rimettere `dont_add` true solo per far passare il check.
+- Knockout: `dont_add` **false**; `add_history` false; **min 22 / max 32**.
+- **Non** mettere in `requirements` degli ottavi “Domestic fase 0 finita”: se la Domestic non parte (manca COPY / `dont_add` la salta / poche squadre), gli ottavi non si creano mai → niente Q in classifica lega (visto in carriera a marzo 2027). Basta requisito fase 0 YL. Il seeding 3 resta da `get_qualified_teams_for_comp` quando la Domestic qualifica.
+- Domestic: `dont_add` **false** sulla sua fase 0 (stesso motivo: vedere errori Verifica invece di saltare in silenzio).
 - Sorteggio ven 12/1/2001; partita mer 7/2/2001. Ranking 0–5 / 6–15 / 16–21.
 
 ### Domestic = percorso campioni
