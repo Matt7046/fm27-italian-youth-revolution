@@ -19928,15 +19928,36 @@
 					</list>
 					<list id="teams">
 						<record>
-							<string id="id" value="get_best_division_teams"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<integer id="competition" value="32"/>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1895563163592651781"/>
+								<integer id="DBID" value="2000778245"/>
 							</record>
-							<boolean id="ignore_teams" value="true"/>
-							<integer id="reserve_type_1" value="5"/>
-							<string id="use_higher_team_type" value="next_lower_team"/>
-							<integer id="maximum_number_teams_overall" value="4"/>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1918609584440833054"/>
+								<integer id="DBID" value="2000778270"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="217882971372352543"/>
+								<integer id="DBID" value="2000778271"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="780708568310576157"/>
+								<integer id="DBID" value="2000778269"/>
+							</record>
 						</record>
 						<record>
 							<string id="id" value="get_best_reserve_teams"/>
@@ -21519,15 +21540,36 @@
 			<integer id="fixture_rules_index" value="23"/>
 			<list id="teams">
 				<record>
-					<string id="id" value="get_best_division_teams"/>
-					<record id="competition">
-						<unsigned id="id" value="1668246896"/>
-						<integer id="competition" value="32"/>
+					<string id="id" value="get_specific_team"/>
+					<record id="team">
+						<unsigned id="id" value="1952801133"/>
+						<large id="Ttea" value="1895563163592651781"/>
+						<integer id="DBID" value="2000778245"/>
 					</record>
-					<boolean id="ignore_teams" value="true"/>
-					<integer id="reserve_type_1" value="5"/>
-					<string id="use_higher_team_type" value="next_lower_team"/>
-					<integer id="maximum_number_teams_overall" value="4"/>
+				</record>
+				<record>
+					<string id="id" value="get_specific_team"/>
+					<record id="team">
+						<unsigned id="id" value="1952801133"/>
+						<large id="Ttea" value="1918609584440833054"/>
+						<integer id="DBID" value="2000778270"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_specific_team"/>
+					<record id="team">
+						<unsigned id="id" value="1952801133"/>
+						<large id="Ttea" value="217882971372352543"/>
+						<integer id="DBID" value="2000778271"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_specific_team"/>
+					<record id="team">
+						<unsigned id="id" value="1952801133"/>
+						<large id="Ttea" value="780708568310576157"/>
+						<integer id="DBID" value="2000778269"/>
+					</record>
 				</record>
 				<record>
 					<string id="id" value="get_best_reserve_teams"/>
