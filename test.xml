@@ -12477,8 +12477,8 @@
 						<integer id="id" value="1886547314"/>
 						<integer id="number_places" value="1"/>
 						<integer id="competition" value="43344138"/>
-						<integer id="min_places" value="1"/>
-						<integer id="max_places" value="1"/>
+						<integer id="min_places" value="3"/>
+						<integer id="max_places" value="3"/>
 						<integer id="min_places_for_parent_comp" value="2"/>
 					</record>
 					<record id="top_playoff">
