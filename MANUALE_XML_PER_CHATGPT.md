@@ -301,9 +301,9 @@ Formato reale UEFA (sedicesimi → … → finale):
 3. **Quarti (8)** — `random_draw` dai vincitori ottavi (tabellone non bloccato a nazione).
 4. **Semi / Finale** — `stadium_rules` `host` (Final Four / neutro).
 
-Knockout: `dont_add` **false**; Domestic fase 0 `dont_add` **false**. Ranking lega: 0–5 seed0, 6–15 seed1, 16–21 seed2, resto eliminati. Q su 1–22. Sorteggio sedicesimi ven 12/1/2001.
+Knockout: `dont_add` **true** + `add_history` false — obbligatorio in Verifica: `get_qualified_teams` / `get_qualified_teams_for_comp` tornano 0 senza fasi giocate → “mancanti 32” falso positivo. In carriera, dopo lega+Domestic, la fase si crea. Domestic fase 0: `dont_add` **false**. Ranking: 0–5 seed0, 6–15 seed1, 16–21 seed2. Q su 1–22. Sorteggio ven 12/1/2001.
 
-Se Verifica non trova 32 (Domestic non alimenta): o si sistema la Domestic, o si passa i sedicesimi a **libero** (`random_draw`, senza `cup_tie_mappings`, min 22).
+Se in carriera mancano le 10 Domestic: tabellone `fixed_draw` spezzato; sistemare Domestic o passare sedicesimi a **libero** (`random_draw`, no mappings, min 22).
 
 ### Domestic = percorso campioni
 

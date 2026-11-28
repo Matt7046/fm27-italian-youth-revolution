@@ -20661,7 +20661,7 @@
 					</list>
 					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
-					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
+					<boolean id="dont_add_stage_if_not_enough_teams" value="true"/>
 					<boolean id="add_history_record_if_not_enough_teams" value="false"/>
 				</record>
 			</list>
