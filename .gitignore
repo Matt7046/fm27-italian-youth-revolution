@@ -23,3 +23,7 @@ Worldwide*
 Original*
 formato*
 juventus*
+
+# fmsave dumps (local only)
+_fmsave_export/
+_fmsave_test/
