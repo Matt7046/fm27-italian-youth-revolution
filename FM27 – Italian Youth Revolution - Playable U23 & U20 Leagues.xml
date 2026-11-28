@@ -21207,6 +21207,7 @@
 					<list id="qualification">
 						<record>
 							<integer id="number_places" value="10"/>
+							<integer id="stage" value="1"/>
 							<record id="competition">
 								<unsigned id="id" value="1668246896"/>
 								<integer id="competition" value="214404"/>

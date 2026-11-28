@@ -189,7 +189,7 @@ Senza questo, l’editor mostra: **NESSUN RECORD TROVATO PER &lt;DBID&gt;** — 
 | Date (template) | 19/9–3/10, 24/10–7/11, 28/11–12/12 |
 | Squadre | stessi selettori ex-stage `chrt` della YL |
 | Terzo turno | Nome, calendario andata/ritorno e fate usano tutti **151** (come 149 e 150 sui primi due). Non usare il nome **143**: il calendario è 151 e le 10 non venivano registrate |
-| Fate vincitore 3° turno | tipo `qualification` → YL `214404` + `next_stage` R32 `2000547676`, senza seeding; `qualification` `number_places` 10 |
+| Fate vincitore 3° turno | tipo `qualification` → YL `214404` + `next_stage` R32 `2000547676`, senza seeding; `qualification` `number_places` 10 e **`stage` 1** (indice della fase coppa YL; senza indice l’editor dice «manca la Fase Successiva») |
 | Pull YL delle 10 | `get_qualified_teams` su Domestic + `next_stage_competition` YL + `next_stage` R32. **Niente** filtro `stage_name` né seeding (come Sudamericana sulla Libertadores) |
 | Dipendenza | **Non** mettere Domestic in YL `comp_dependencies`: se Domestic fallisce SI cancella tutta la YL. Basta il requisito fase R32 su Domestic stage 0 |
 | Fase 0 `dont_add` | **false** (se true e &lt;8 squadre la fase non esiste → gli ottavi YL restavano bloccati quando avevano ancora il requisito Domestic) |
