@@ -188,8 +188,9 @@ Senza questo, l’editor mostra: **NESSUN RECORD TROVATO PER &lt;DBID&gt;** — 
 | Fasi | 1 sola, indice 0; turni stgn **149 / 150 / 151** |
 | Date (template) | 19/9–3/10, 24/10–7/11, 28/11–12/12 |
 | Squadre | stessi selettori ex-stage `chrt` della YL |
-| Fate vincitore 3° turno | tipo `qualification` (modello Libertadores→Sudamericana) → YL `214404` + `next_stage` R32 `2000547676`, **seeding 3**; stgn turno 3 = **143**; `qualification` `number_places` 10 + next_stage |
-| Pull YL delle 10 | `get_qualified_teams` su Domestic + `next_stage_competition` YL `214404` + `next_stage` R32 (campo chiave SI cross-comp, come Sudamericana legge le terze Libertadores) |
+| Terzo turno | Nome, calendario andata/ritorno e fate usano tutti **151** (come 149 e 150 sui primi due). Non usare il nome **143**: il calendario è 151 e le 10 non venivano registrate |
+| Fate vincitore 3° turno | tipo `qualification` → YL `214404` + `next_stage` R32 `2000547676`, senza seeding; `qualification` `number_places` 10 |
+| Pull YL delle 10 | `get_qualified_teams` su Domestic + `next_stage_competition` YL + `next_stage` R32. **Niente** filtro `stage_name` né seeding (come Sudamericana sulla Libertadores) |
 | Dipendenza | **Non** mettere Domestic in YL `comp_dependencies`: se Domestic fallisce SI cancella tutta la YL. Basta il requisito fase R32 su Domestic stage 0 |
 | Fase 0 `dont_add` | **false** (se true e &lt;8 squadre la fase non esiste → gli ottavi YL restavano bloccati quando avevano ancora il requisito Domestic) |
 
@@ -294,7 +295,7 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 Sedicesimi = **32**:
 - **22** percorso campionato YL (`get_qualified_teams` seeding 0/1/2 = 6+10+6; ranking 0–5 / 6–15 / 16–21)
-- **10** da **UEFA Youth League Domestic** (`get_qualified_teams` + `next_stage_competition` YL, round **143** → R32; modello Libertadores→Sudamericana)
+- **10** da **UEFA Youth League Domestic** (`get_qualified_teams` + `next_stage_competition` YL, senza filtro sul nome turno; il 3° turno è **151**)
 
 Sorteggio sedicesimi: **`random_draw` libero** tra le 32 + `keep_nations_apart` (gli abbinamenti UEFA fissi si possono rimettere con `fixed_draw` quando le 10 Domestic sono certe). Poi ottavi 16 → quarti 8 → semi/finale `host`.
 
@@ -364,7 +365,7 @@ Piramide: 0 A, 1 B, 2 C, 3 D, slot 4 = Primavera `43344138`. Serie D retrocede a
 | 17 / 18 / 20 | Quarti / Semi / Finale |
 | 21 | Playoff (nome fase) |
 | 28 | Preliminare |
-| 149 / 150 / 151 | Qualificazioni YL / Domestic; turno 3 ≈ stgn DBID **143** |
+| 149 / 150 / 151 | Turni Domestic (nome = calendario). Non usare 143 sul terzo |
 | 164 / 165 | turni coppa U18 nel file |
 
 Non inventare stringhe nome fase. Per le date playoff usare insieme `stage_name` + `main_stage_name` interi (modello Serie B).
