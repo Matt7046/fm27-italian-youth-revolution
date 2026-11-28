@@ -19516,7 +19516,7 @@
 					<integer id="main_stage_name" value="149"/>
 					<integer id="sub_stage_name" value="3"/>
 					<string id="day_of_week" value="tue"/>
-					<integer id="day_of_month" value="5"/>
+					<integer id="day_of_month" value="19"/>
 					<string id="month" value="sep"/>
 					<integer id="year" value="2000"/>
 				</record>
@@ -19528,18 +19528,6 @@
 					<integer id="main_stage_name" value="149"/>
 					<integer id="sub_stage_name" value="4"/>
 					<string id="day_of_week" value="tue"/>
-					<integer id="day_of_month" value="12"/>
-					<string id="month" value="sep"/>
-					<integer id="year" value="2000"/>
-				</record>
-				<record>
-					<string id="stadium_rules" value="home"/>
-					<integer id="time" value="1500"/>
-					<integer id="highest_division_level" value="100"/>
-					<integer id="lowest_division_level" value="100"/>
-					<integer id="main_stage_name" value="150"/>
-					<integer id="sub_stage_name" value="3"/>
-					<string id="day_of_week" value="tue"/>
 					<integer id="day_of_month" value="3"/>
 					<string id="month" value="oct"/>
 					<integer id="year" value="2000"/>
@@ -19550,9 +19538,9 @@
 					<integer id="highest_division_level" value="100"/>
 					<integer id="lowest_division_level" value="100"/>
 					<integer id="main_stage_name" value="150"/>
-					<integer id="sub_stage_name" value="4"/>
+					<integer id="sub_stage_name" value="3"/>
 					<string id="day_of_week" value="tue"/>
-					<integer id="day_of_month" value="10"/>
+					<integer id="day_of_month" value="24"/>
 					<string id="month" value="oct"/>
 					<integer id="year" value="2000"/>
 				</record>
@@ -19561,8 +19549,8 @@
 					<integer id="time" value="1500"/>
 					<integer id="highest_division_level" value="100"/>
 					<integer id="lowest_division_level" value="100"/>
-					<integer id="main_stage_name" value="151"/>
-					<integer id="sub_stage_name" value="3"/>
+					<integer id="main_stage_name" value="150"/>
+					<integer id="sub_stage_name" value="4"/>
 					<string id="day_of_week" value="tue"/>
 					<integer id="day_of_month" value="7"/>
 					<string id="month" value="nov"/>
@@ -19574,10 +19562,22 @@
 					<integer id="highest_division_level" value="100"/>
 					<integer id="lowest_division_level" value="100"/>
 					<integer id="main_stage_name" value="151"/>
+					<integer id="sub_stage_name" value="3"/>
+					<string id="day_of_week" value="tue"/>
+					<integer id="day_of_month" value="28"/>
+					<string id="month" value="nov"/>
+					<integer id="year" value="2000"/>
+				</record>
+				<record>
+					<string id="stadium_rules" value="home"/>
+					<integer id="time" value="1500"/>
+					<integer id="highest_division_level" value="100"/>
+					<integer id="lowest_division_level" value="100"/>
+					<integer id="main_stage_name" value="151"/>
 					<integer id="sub_stage_name" value="4"/>
 					<string id="day_of_week" value="tue"/>
-					<integer id="day_of_month" value="14"/>
-					<string id="month" value="nov"/>
+					<integer id="day_of_month" value="12"/>
+					<string id="month" value="dec"/>
 					<integer id="year" value="2000"/>
 				</record>
 			</list>
@@ -21636,7 +21636,7 @@
 							<integer id="maximum_number_teams" value="10"/>
 						</record>
 					</list>
-					<boolean id="dont_add_stage_if_not_enough_teams" value="true"/>
+					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
 					<boolean id="add_history_record_if_not_enough_teams" value="false"/>
 					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
