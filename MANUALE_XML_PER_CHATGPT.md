@@ -12,8 +12,7 @@ Rendere giocabili / coerenti in Italia:
 
 1. Campionato Primavera (U20 affiliate, 20 squadre + playoff)
 2. Torneo di Viareggio (invito U18)
-3. UEFA Youth League con le Under 20 / affiliate
-4. Percorso campioni YL in una **competizione separata**: UEFA Youth League Domestic
+3. UEFA Youth League con le Under 20 / affiliate, **percorso campioni incluso** (stage `chrt` nella stessa competizione)
 
 Tutto il resto (piramide A–D, Coppa Primavera, helper vanilla non usati) va lasciato stabile se non c’è un errore nuovo.
 
@@ -28,8 +27,8 @@ Tutto il resto (piramide A–D, Coppa Primavera, helper vanilla non usati) va la
 - FourCC / property unsigned (name, COPY, cpsd, …)
 - Pattern selettori squadre (`get_specific_team`, `get_best_division_teams`, …)
 - Pattern date template anno 2000/2001
-- Ricetta **nuova competizione = COPY + rename + regole + lista nation.competitions**
-- Split YL: lega+knockout su 214404 (o ID equivalente) + Domestic cup a 3 turni che manda a seeding 3
+- Ricetta **nuova competizione = COPY + rename + regole + lista nation.competitions** (solo se serve un oggetto DB nuovo)
+- YL unificata: `leag` + `chrt` + `cup` su `214404`, con **qualificazione interna** (`number_places` / `fate_actions` → stesso competition)
 
 ### Si rivalida obbligatoriamente sull’editor della nuova versione
 
@@ -69,7 +68,8 @@ Regole operative:
 - Dopo ogni scrittura XML: parse (`[xml]` / `XmlDocument.Load`). Se non carica, non chiedere di provarlo in gioco.
 - Non scrivere `verf` a mano. “Verificato” lo mette solo l’editor dopo un test regole pulito.
 - Non inventare DBID. Non toccare file collaterali (`Original.xml`, dump test, export nazione Italia “sporchi”) salvo richiesta esplicita.
-- Export editor di prova: **tenere solo** ciò che serve (es. COPY + rename della nuova coppa). **Ignorare** modifiche nazione Italia / tipo trofeo / junk non chiesti.
+- Export editor di prova: **tenere solo** ciò che serve. **Ignorare** modifiche nazione Italia / tipo trofeo / junk non chiesti.
+- File di prova tipo `FM27_Youth_League_test_qualificazione_interna.xml`: se diventa la release, **solo rinominare** al nome canonico sopra — stessi byte, zero riscritture.
 
 ---
 
@@ -99,40 +99,13 @@ Regole operative:
 
 ## 4. Due formule `large`
 
-### A) Simmetrico (nazioni, molte competizioni vanilla / custom “vecchie”)
+**Simmetrica** (nazioni, molte competizioni “semplici”):
 
-Se i 32 bit alti == 32 bit bassi:
+`large = DBID * 4294967297` (= `(DBID << 32) | DBID`)
 
-```
-large = DBID * 4294967297
-# cioè (DBID << 32) | DBID
-```
+**Asimmetrica** (club + team, e alcune competizioni): high e low diversi; leggere dall’editor, non inventare.
 
-Esempi FM27: Youth League `214404` → `920858168345988`; Viareggio `43131832` → `185249807899698104`.
-
-### B) Asimmetrico (squadre affiliate; molte COPY recenti)
-
-Per le affiliate di questo file:
-
-```
-team_large = (club_db_unique_id >> 32) * 4294967296 + team_DBID
-```
-
-Controllo Inter (verificato): club high `446711104`, team DBID `2000778270`, large `1918609584440833054`.
-
-L’ID che l’editor mostra in colonna squadra (`20007782xx`) è il **DBID** (low 32), non il large. Non usare l’id club come `Ttea`.
-
-### C) Unique da COPY editor (competizioni nuove)
-
-Dopo una duplicazione, unique spesso **non** è simmetrico:
-
-```
-unique = 1423832706310903524
-low  = unique & 0xFFFFFFFF     → 2000590564   # DBID usato nelle regole
-high = unique >> 32            → 331511885    # ≠ low
-```
-
-Nelle regole e in `nation.competitions` usare il form completo:
+Puntatore competizione tipico:
 
 ```xml
 <record id="competition">
@@ -146,55 +119,38 @@ Non inventare il DBID: prendere low 32 della unique mostrata dall’editor, o il
 
 ---
 
-## 5. Ricetta: creare una nuova competizione (es. Domestic)
+## 5. Ricetta: creare una nuova competizione (COPY)
 
 Senza questo, l’editor mostra: **NESSUN RECORD TROVATO PER &lt;DBID&gt;** — le regole esistono ma l’oggetto DB no.
 
 ### Passi (editor o XML)
 
-1. **Duplicare** una competizione esistente (per Domestic: Youth League).
+1. **Duplicare** una competizione esistente nell’editor.
 2. In `db_changes` deve comparire la proprietà **COPY**:
 
 ```xml
 <record>
   <integer id="database_table_type" value="25"/>
-  <large id="db_unique_id" value="SOURCE_UNIQUE"/>   <!-- es. YL 920858168345988 -->
+  <large id="db_unique_id" value="SOURCE_UNIQUE"/>
   <unsigned id="property" value="1129271385"/>       <!-- fourCC COPY -->
   <record id="new_value">
     <integer id="database_table_type" value="25"/>
     <integer id="dcty" value="0"/>
-    <large id="db_unique_id" value="NEW_UNIQUE"/>    <!-- es. Domestic -->
+    <large id="db_unique_id" value="NEW_UNIQUE"/>
   </record>
   ...
 </record>
 ```
 
 3. **Rename** sul `NEW_UNIQUE` (cnam / csnm / c3ln).
-4. **Regole** `files/comp` con competition = large+DBID del nuovo oggetto; `type` cup/division; `file` stringa univoca (es. `uyl_domestic`).
+4. **Regole** `files/comp` con competition = large+DBID del nuovo oggetto; `type` cup/division; `file` stringa univoca.
 5. Registrare in **`nation` → `list id="competitions"`** (stesso form large+DBID).
 6. Se serve: riga in `fixture_rules` (competition = DBID intero).
-7. **Non** lasciare valori duplicati della sorgente (fasi YL, helper, ottavi, 36 squadre, …) sulla copia: riscrivere solo ciò che serve.
+7. **Non** lasciare valori duplicati della sorgente sulla copia: riscrivere solo ciò che serve.
 
-### Domestic — valori FM27 (rivalidare su FM futuri)
+**Nota storica FM27:** esiste ancora un oggetto COPY `uyl_domestic` (DBID `2000590564`) nel file release, ma è **`comp_inactive` true** e **non** alimenta gli ottavi. Il percorso campioni attivo è lo stage `chrt` dentro `youth_league`. Non riattivare Domestic né rifare lo split cross-comp.
 
-| Campo | Valore |
-|---|---|
-| Unique / large | `1423832706310903524` |
-| DBID | `2000590564` |
-| COPY da | YL unique `920858168345988` |
-| Nome lungo / corto / 3 lettere | `UEFA Youth League Domestic` / `YL Domestic` / `UYLD` |
-| File regole | `uyl_domestic` |
-| Type | `cup` |
-| Fasi | 1 sola, indice 0; turni stgn **149 / 150 / 151** |
-| Date (template) | 19/9–3/10, 24/10–7/11, 28/11–12/12 |
-| Squadre | stessi selettori ex-stage `chrt` della YL |
-| Terzo turno | Nome, calendario andata/ritorno e fate usano tutti **151** (come 149 e 150 sui primi due). Non usare il nome **143**: il calendario è 151 e le 10 non venivano registrate |
-| Fate vincitore 3° turno | `fate_actions` / `qualification`, ordine SI: `team` winner, **`stage` 1**, `stage_name` 151, competizione YL `214404`, `next_stage` R32 `2000547676`. Nessuna lista `qualification` separata: sulla Libertadores il passaggio di coppa sta solo nel fate |
-| Pull YL delle 10 | `get_qualified_teams` su Domestic + `next_stage_competition` YL + `next_stage` R32. Niente filtro `stage_name` né seeding. Niente riempimento Primavera/riserve sui sedicesimi |
-| Dipendenza | **Non** mettere Domestic in YL `comp_dependencies`: se Domestic fallisce SI cancella tutta la YL. Basta il requisito fase R32 su Domestic stage 0 |
-| Fase 0 `dont_add` | **false** (se true e &lt;8 squadre la fase non esiste → gli ottavi YL restavano bloccati quando avevano ancora il requisito Domestic) |
-
-Sintomo se manca COPY o DB sbagliato: banner viola *NESSUN RECORD TROVATO PER 2000590564* sul campo Competizione.
+Sintomo se manca COPY o DB sbagliato: banner viola *NESSUN RECORD TROVATO PER &lt;DBID&gt;* sul campo Competizione.
 
 ---
 
@@ -264,8 +220,8 @@ Nazione: `reserve_teams` = `create_u20s, create_u18s`; `u20_team_type` = `first_
 | Campionato Primavera giocato | 43344138 | 186161655226654986 | ita_u20_0 | division, liv. 4, fixture_rules_index 7 |
 | Primavera 2 (gioco) | 43344139 | 186161659521622283 | ita_u20_1 | **inattiva**; Tdvi Under 20 di gioco |
 | Campionato U18 (partite) | 43344143 | (simmetrico) | ita_u18_0 | u18_division, idx 4, reserve 12; in gioco “U17” |
-| Youth League | 214404 | 920858168345988 | youth_league | league_cup; 26 + knockout |
-| **YL Domestic** | **2000590564** | **1423832706310903524** | **uyl_domestic** | cup; COPY da YL; 3 turni → seeding 3 |
+| Youth League | 214404 | 920858168345988 | youth_league | league_cup; `leag`+`chrt`+`cup`; 26 + percorso campioni + knockout |
+| YL Domestic (residuo) | 2000590564 | 1423832706310903524 | uyl_domestic | **comp_inactive true** — non usare come feeder |
 | Torneo di Viareggio | 43131832 | 185249807899698104 | coppa_internazionale | cup; fixture_rules_index 24 |
 | Coppa Primavera | 43344160 | 186161749715935520 | ita_u20_cup | non toccare senza errore nuovo |
 | Supercoppa U20 | 43344161 | | ita_u20_super_cup | |
@@ -273,43 +229,76 @@ Nazione: `reserve_teams` = `create_u20s, create_u18s`; `u20_team_type` = `first_
 | Coppa Italia Serie C | 1301413 | | ita_c_cup | |
 | Coppa Serie D | 43163373 | 185385275463212781 | | non riscrivere |
 
-Ancore sicure per script: tag `youth_league`, `uyl_domestic`, `coppa_internazionale`. **Mai** il primo `IndexOf` di `43131832` nel file (rompe l’XML).
+Ancore sicure per script: tag `youth_league`, `coppa_internazionale`, stage id `chrt`. **Mai** il primo `IndexOf` di `43131832` nel file (rompe l’XML).
 
 Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e high diversi — sono oggetti diversi.
 
 ---
 
-## 10. Youth League — stato attuale (logica da riportare)
+## 10. Youth League — versione definitiva
 
-### Percorso lega (214404)
+### Architettura (una sola competizione)
+
+`214404` / file `youth_league`, tre stage:
+
+| Stage id | Index | Ruolo |
+|---|---|---|
+| `leag` | 0 | Percorso lega, 26 squadre |
+| `chrt` | 1 | Percorso campioni (nome storico del progetto) |
+| `cup ` | 2 | Knockout da sedicesimi |
+
+**Non** spostare i 10 campioni in una competizione esterna. Il passaggio agli R32 è **qualificazione interna**.
+
+### Percorso lega (`leag`)
 
 - 26 squadre, fase campionato.
 - Italia: `get_best_division_teams` su Primavera `43344138`, **senza** `desc_reputation`, max overall **4**, `team_pool` = 20 `get_specific_team` (prime 4). Stesso pool in lista competizione (max 4).
 - `league_cup` fa giocare il club della lista.
 - Calendario: 6 MD mercoledì, `extra_league_games` 6/6.
 - `fixture_rules_index` 23. Nazione ospitante Svizzera 798. Dipendenza UCL `1301394`.
+- Qualificazione: `number_places` **22** → `next_stage` R32 (`2000547676`), `stage` **2**.
 - **Non** registrare affiliate in Squadre registrate.
 - **Non** riaccendere `eur_u19_champs_league` / `u19_cup`.
 
-### Dopo lo split (niente più stage `chrt` sulla YL)
+### Percorso campioni (`chrt`)
 
-Sedicesimi = **32**:
-- **22** percorso campionato YL (`get_qualified_teams` seeding 0/1/2 = 6+10+6; ranking 0–5 / 6–15 / 16–21)
-- **10** da **UEFA Youth League Domestic** (`get_qualified_teams` + `next_stage_competition` YL, senza filtro sul nome turno; il 3° turno è **151**)
+- Stage id **`chrt`** (nome corretto da usare sempre).
+- Cup a 3 turni: stgn **149 / 150 / 151** (nome = calendario). Terzo turno: **151**, non 143.
+- Date template: settembre–novembre 2000 (giorno/mese sul record; rivalidare se SI sposta).
+- Pool: stessi selettori storici del percorso campioni; esclude le squadre già in `leag` (`get_league_stage_teams` + `ignore_teams` su YL stage 0).
+- `dont_add` **false** sulla fase.
+- Fate vincitori 3° turno: `fate_actions` / `qualification`, `team` winner, **`stage` 2**, `stage_name` 151, `next_stage_main_stage_name` R32 `2000547676`.
 
-Sorteggio sedicesimi: **`random_draw` libero** tra le 32 + `keep_nations_apart` (gli abbinamenti UEFA fissi si possono rimettere con `fixed_draw` quando le 10 Domestic sono certe). Poi ottavi 16 → quarti 8 → semi/finale `host`.
+### Sedicesimi (`cup `, index 2)
 
-Requisiti: YL fase 0 **e** Domestic fase 0 finite.
+32 squadre, **solo** pull interno:
+
+- `get_qualified_teams` stage **0**, `next_stage` R32, seeding 0, max **22**
+- `get_qualified_teams` stage **1**, `next_stage` R32, seeding 22, max **10**
+
+Requisiti: stage 0 e stage 1. `dont_add` **false**. `minimum`/`maximum` 32.
+
+Poi ottavi 16 → quarti 8 → semi/finale `host`.
+
+### Fatto confermato: qualificazione interna
+
+Cross-comp (Domestic → YL) **non** riempie gli R32 in carriera come previsto. La soluzione verificata è:
+
+- stessa competizione
+- `number_places` / `fate_actions` verso lo stage knockout
+- `get_qualified_teams` sugli stage precedenti
+
+Verifica editor “mancanti 32” con fasi ancora aperte è attesa; il test reale è carriera nuova + `.fmf` aggiornato.
 
 ### `dont_add` — fatto confermato (Matt7046)
 
-**`dont_add_stage_if_not_enough_teams` = true → la fase NON viene creata.** Non è un trucco Verifica: in carriera la fase manca. Sugli R32 YL deve restare **false**.
+**`dont_add_stage_if_not_enough_teams` = true → la fase NON viene creata.** Non è un trucco Verifica: in carriera la fase manca. Su `chrt` e sugli R32 YL deve restare **false**.
 
-Verifica “mancanti 32”: `get_qualified_*` vale 0 e `add_null_team` non conta. Non riempire i sedicesimi con Primavera o riserve. Il passaggio Domestic → YL sta nel fate `qualification` con `stage` 1, non in una lista `qualification`.
+Verifica “mancanti 32”: `get_qualified_*` vale 0 e `add_null_team` non conta. Non riempire i sedicesimi con Primavera o riserve.
 
-### Domestic = percorso campioni
+### Domestic residuo
 
-Vedi §5. Una sola fase cup a 3 turni; i 10 vincitori del 3° turno → YL **sedicesimi** seeding 3.
+Oggetto `uyl_domestic` / DBID `2000590564` può restare nel file (COPY + rename storici) ma **`comp_inactive` true**. Non dipende da esso il riempimento degli R32. Non rimetterlo attivo “per prova”.
 
 ### Posti nazione (conteggio 2026/27 di riferimento)
 
@@ -365,7 +354,7 @@ Piramide: 0 A, 1 B, 2 C, 3 D, slot 4 = Primavera `43344138`. Serie D retrocede a
 | 17 / 18 / 20 | Quarti / Semi / Finale |
 | 21 | Playoff (nome fase) |
 | 28 | Preliminare |
-| 149 / 150 / 151 | Turni Domestic (nome = calendario). Non usare 143 sul terzo |
+| 149 / 150 / 151 | Turni percorso campioni `chrt` (nome = calendario). Non usare 143 sul terzo |
 | 164 / 165 | turni coppa U18 nel file |
 
 Non inventare stringhe nome fase. Per le date playoff usare insieme `stage_name` + `main_stage_name` interi (modello Serie B).
@@ -419,9 +408,11 @@ Italia 776, Inghilterra 765, Spagna 796, Germania 771, Francia 769, Portogallo 7
 - Non azzerare retrocessione Serie D né spostare livelli A–D.
 - Non fondere file esterni a caso (`No_2024_format_V2`, Worldwide CL, FM26/22 in FM27).
 - Non riaccendere helper YL vanilla per “provare”.
+- Non riattivare `uyl_domestic` né rifare lo split Domestic → YL cross-comp.
 - Non dichiarare risolto un bug senza carriera **nuova** + `.fmf` aggiornato.
 - PowerShell: non usare `-shl 32` per large; costruire XML con StringBuilder; normalizzare CRLF dopo here-string.
 - Script one-shot: cancellarli dopo l’uso; non rieseguire script vecchi sul file release.
+- Se un file di prova GPT/editor è già corretto: **solo rinominare** al nome release, non riscrivere a mano.
 
 ---
 
@@ -429,6 +420,6 @@ Italia 776, Inghilterra 765, Spagna 796, Germania 771, Francia 769, Portogallo 7
 
 1. Leggere questo manuale + tabella ID della **versione FM target**.
 2. Se manca un oggetto DB → ricetta COPY (§5), poi rename, poi regole, poi `competitions`.
-3. Modificare solo i blocchi necessari (ancorarsi a `file` string / unique, non al primo IndexOf di un DBID).
+3. Modificare solo i blocchi necessari (ancorarsi a `file` string / unique / `chrt`, non al primo IndexOf di un DBID).
 4. Parse XML → sync in `editor data` → utente: apri editor, salva `.fmf`, Verifica, carriera nuova.
 5. Aggiornare **questo manuale** con ogni fatto nuovo verificato (ID, date, workaround, errori).

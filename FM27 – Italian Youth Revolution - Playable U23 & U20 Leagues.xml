@@ -19419,7 +19419,7 @@
 			<integer id="discipline_index" value="0"/>
 			<integer id="base_year" value="2000"/>
 			<list id="fixture_dates">
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<string id="day_of_week" value="thu"/>
 					<integer id="day_of_month" value="31"/>
@@ -19431,7 +19431,7 @@
 					<integer id="highest_division_level" value="100"/>
 					<integer id="lowest_division_level" value="100"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="id_1" value="829649952"/>
 					<integer id="id_2" value="1685217655"/>
@@ -19443,7 +19443,7 @@
 					<string id="month" value="sep"/>
 					<integer id="year" value="2000"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1200"/>
 					<integer id="id_1" value="829124207"/>
@@ -19455,7 +19455,7 @@
 					<string id="month" value="jan"/>
 					<integer id="year" value="2001"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1200"/>
 					<integer id="highest_division_level" value="100"/>
@@ -19467,7 +19467,7 @@
 					<string id="month" value="feb"/>
 					<integer id="year" value="2001"/>
 				</record>
-<record>
+				<record>
 					<integer id="time" value="1700"/>
 					<string id="stadium_rules" value="home"/>
 					<integer id="highest_division_level" value="100"/>
@@ -19478,7 +19478,7 @@
 					<integer id="year" value="2001"/>
 					<integer id="main_stage_name" value="2000547676"/>
 				</record>
-<record>
+				<record>
 					<integer id="time" value="1700"/>
 					<string id="stadium_rules" value="home"/>
 					<integer id="highest_division_level" value="100"/>
@@ -19489,7 +19489,7 @@
 					<string id="month" value="feb"/>
 					<integer id="year" value="2001"/>
 				</record>
-<record>
+				<record>
 					<integer id="time" value="1700"/>
 					<string id="stadium_rules" value="home"/>
 					<integer id="highest_division_level" value="100"/>
@@ -19500,7 +19500,7 @@
 					<string id="month" value="mar"/>
 					<integer id="year" value="2001"/>
 				</record>
-<record>
+				<record>
 					<integer id="time" value="1700"/>
 					<string id="stadium_rules" value="host"/>
 					<integer id="highest_division_level" value="100"/>
@@ -19511,7 +19511,7 @@
 					<string id="month" value="apr"/>
 					<integer id="year" value="2001"/>
 				</record>
-<record>
+				<record>
 					<integer id="time" value="1745"/>
 					<integer id="main_stage_name" value="20"/>
 					<string id="stadium_rules" value="host"/>
@@ -19521,6 +19521,78 @@
 					<integer id="day_of_month" value="23"/>
 					<string id="month" value="apr"/>
 					<integer id="year" value="2001"/>
+				</record>
+				<record>
+					<string id="stadium_rules" value="home"/>
+					<integer id="time" value="1500"/>
+					<integer id="highest_division_level" value="100"/>
+					<integer id="lowest_division_level" value="100"/>
+					<integer id="main_stage_name" value="149"/>
+					<integer id="sub_stage_name" value="3"/>
+					<string id="day_of_week" value="tue"/>
+					<integer id="day_of_month" value="19"/>
+					<string id="month" value="sep"/>
+					<integer id="year" value="2000"/>
+				</record>
+				<record>
+					<string id="stadium_rules" value="home"/>
+					<integer id="time" value="1500"/>
+					<integer id="highest_division_level" value="100"/>
+					<integer id="lowest_division_level" value="100"/>
+					<integer id="main_stage_name" value="149"/>
+					<integer id="sub_stage_name" value="4"/>
+					<string id="day_of_week" value="tue"/>
+					<integer id="day_of_month" value="3"/>
+					<string id="month" value="oct"/>
+					<integer id="year" value="2000"/>
+				</record>
+				<record>
+					<string id="stadium_rules" value="home"/>
+					<integer id="time" value="1500"/>
+					<integer id="highest_division_level" value="100"/>
+					<integer id="lowest_division_level" value="100"/>
+					<integer id="main_stage_name" value="150"/>
+					<integer id="sub_stage_name" value="3"/>
+					<string id="day_of_week" value="tue"/>
+					<integer id="day_of_month" value="24"/>
+					<string id="month" value="oct"/>
+					<integer id="year" value="2000"/>
+				</record>
+				<record>
+					<string id="stadium_rules" value="home"/>
+					<integer id="time" value="1500"/>
+					<integer id="highest_division_level" value="100"/>
+					<integer id="lowest_division_level" value="100"/>
+					<integer id="main_stage_name" value="150"/>
+					<integer id="sub_stage_name" value="4"/>
+					<string id="day_of_week" value="tue"/>
+					<integer id="day_of_month" value="7"/>
+					<string id="month" value="nov"/>
+					<integer id="year" value="2000"/>
+				</record>
+				<record>
+					<string id="stadium_rules" value="home"/>
+					<integer id="time" value="1500"/>
+					<integer id="highest_division_level" value="100"/>
+					<integer id="lowest_division_level" value="100"/>
+					<integer id="main_stage_name" value="151"/>
+					<integer id="sub_stage_name" value="3"/>
+					<string id="day_of_week" value="tue"/>
+					<integer id="day_of_month" value="28"/>
+					<string id="month" value="nov"/>
+					<integer id="year" value="2000"/>
+				</record>
+				<record>
+					<string id="stadium_rules" value="home"/>
+					<integer id="time" value="1500"/>
+					<integer id="highest_division_level" value="100"/>
+					<integer id="lowest_division_level" value="100"/>
+					<integer id="main_stage_name" value="151"/>
+					<integer id="sub_stage_name" value="4"/>
+					<string id="day_of_week" value="tue"/>
+					<integer id="day_of_month" value="12"/>
+					<string id="month" value="dec"/>
+					<integer id="year" value="2000"/>
 				</record>
 			</list>
 			<list id="ranking_level_info">
@@ -19596,20 +19668,19 @@
 					<integer id="number_rounds" value="0"/>
 					<list id="qualification">
 						<record>
+							<integer id="number_places" value="22"/>
 							<record id="next_stage_main_stage_name">
 								<unsigned id="id" value="1852666734"/>
 								<large id="stgn" value="8592286844509351772"/>
 								<integer id="DBID" value="2000547676"/>
 							</record>
-							<integer id="top_position" value="0"/>
-							<integer id="bottom_position" value="21"/>
-							<integer id="stage" value="1"/>
+							<integer id="stage" value="2"/>
 						</record>
 					</list>
 					<string id="priority" value="continental_cup_low"/>
 					<string id="subs_rules" value="five_from_twelve_max_three_stoppages"/>
 					<string id="fixture_order" value="straight"/>
-										<list id="ranking_levels">
+					<list id="ranking_levels">
 						<record>
 							<integer id="team" value="0"/>
 							<integer id="current" value="0"/>
@@ -20319,19 +20390,976 @@
 					<string id="league_rules" value="allow_random_team_order_for_custom_fixture_plan, allow_random_row_order_for_custom_fixture_plan"/>
 				</record>
 				<record>
-					<string id="id" value="cup "/>
+					<string id="id" value="chrt"/>
 					<integer id="index" value="1"/>
 					<string id="type" value="cup"/>
 					<list id="rounds">
 						<record>
+							<record id="stage_name">
+								<integer id="id" value="1937010285"/>
+								<integer id="stgn" value="149"/>
+							</record>
 							<record id="draw_date">
-								<integer id="id" value="1685218420"/>
+								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="1200"/>
-								<record id="fixture_dates">
-									<unsigned id="id" value="1719166067"/>
-									<integer id="id_1" value="829124207"/>
-									<integer id="id_2" value="1685217655"/>
+								<string id="day_of_week" value="tue"/>
+								<integer id="day_of_month" value="5"/>
+								<string id="month" value="sep"/>
+								<integer id="year" value="2000"/>
+							</record>
+							<record id="date">
+								<integer id="id" value="1684108389"/>
+								<integer id="main_stage_name" value="149"/>
+								<integer id="sub_stage_name" value="3"/>
+							</record>
+							<integer id="number_legs" value="2"/>
+							<integer id="number_replays" value="0"/>
+							<integer id="number_teams" value="20"/>
+							<integer id="number_matches" value="10"/>
+							<string id="priority" value="league_low"/>
+							<string id="stadium_rules" value="home"/>
+							<list id="tv_dates"/>
+							<list id="valid_rules">
+								<record>
+									<string id="type" value="keep_nations_apart"/>
 								</record>
+							</list>
+							<list id="offset_dates"/>
+							<integer id="number_extra_teams" value="20"/>
+							<record id="date_2">
+								<integer id="id" value="1684108338"/>
+								<string id="match_rules" value="pen"/>
+								<integer id="main_stage_name" value="149"/>
+								<integer id="sub_stage_name" value="4"/>
+							</record>
+							<record id="winner_ranking_levels">
+								<integer id="id" value="2003988075"/>
+								<integer id="current" value="0"/>
+								<integer id="high" value="0"/>
+								<integer id="low" value="7"/>
+							</record>
+							<record id="loser_ranking_levels">
+								<integer id="id" value="1819438699"/>
+								<integer id="current" value="8"/>
+							</record>
+						</record>
+						<record>
+							<record id="stage_name">
+								<integer id="id" value="1937010285"/>
+								<integer id="stgn" value="150"/>
+							</record>
+							<record id="date">
+								<integer id="id" value="1684108389"/>
+								<integer id="main_stage_name" value="150"/>
+								<integer id="sub_stage_name" value="3"/>
+							</record>
+							<integer id="number_teams" value="40"/>
+							<integer id="number_matches" value="20"/>
+							<integer id="number_legs" value="2"/>
+							<list id="tv_dates"/>
+							<list id="valid_rules"/>
+							<list id="offset_dates"/>
+							<integer id="number_extra_teams" value="30"/>
+							<integer id="number_replays" value="0"/>
+							<record id="date_2">
+								<integer id="id" value="1684108338"/>
+								<string id="match_rules" value="pen"/>
+								<integer id="main_stage_name" value="150"/>
+								<integer id="sub_stage_name" value="4"/>
+							</record>
+							<record id="winner_ranking_levels">
+								<integer id="id" value="2003988075"/>
+								<integer id="current" value="0"/>
+								<integer id="high" value="0"/>
+								<integer id="low" value="6"/>
+							</record>
+							<record id="loser_ranking_levels">
+								<integer id="id" value="1819438699"/>
+								<integer id="current" value="7"/>
+							</record>
+							<record id="draw_date">
+								<unsigned id="id" value="1685218420"/>
+								<integer id="time" value="1300"/>
+								<string id="day_of_week" value="tue"/>
+								<integer id="day_of_month" value="10"/>
+								<string id="month" value="oct"/>
+								<integer id="year" value="2000"/>
+							</record>
+						</record>
+						<record>
+							<record id="stage_name">
+								<integer id="id" value="1937010285"/>
+								<integer id="stgn" value="151"/>
+							</record>
+							<record id="date">
+								<integer id="id" value="1684108389"/>
+								<integer id="main_stage_name" value="151"/>
+								<integer id="sub_stage_name" value="3"/>
+							</record>
+							<integer id="number_teams" value="20"/>
+							<integer id="number_matches" value="10"/>
+							<integer id="number_legs" value="2"/>
+							<list id="tv_dates"/>
+							<list id="valid_rules"/>
+							<integer id="number_extra_teams" value="0"/>
+							<integer id="number_replays" value="0"/>
+							<record id="date_2">
+								<integer id="id" value="1684108338"/>
+								<string id="match_rules" value="pen"/>
+								<integer id="main_stage_name" value="151"/>
+								<integer id="sub_stage_name" value="4"/>
+							</record>
+							<record id="winner_ranking_levels">
+								<integer id="id" value="2003988075"/>
+								<integer id="current" value="0"/>
+								<integer id="high" value="0"/>
+								<integer id="low" value="5"/>
+							</record>
+							<record id="loser_ranking_levels">
+								<integer id="id" value="1819438699"/>
+								<integer id="current" value="6"/>
+							</record>
+							<record id="draw_date">
+								<unsigned id="id" value="1685218420"/>
+								<integer id="time" value="1400"/>
+								<string id="day_of_week" value="tue"/>
+								<integer id="day_of_month" value="14"/>
+								<string id="month" value="nov"/>
+								<integer id="year" value="2000"/>
+							</record>
+						</record>
+					</list>
+					<list id="fate_actions">
+						<record>
+							<string id="type" value="qualification"/>
+							<string id="team" value="winner"/>
+							<integer id="stage" value="2"/>
+							<record id="stage_name">
+								<unsigned id="id" value="1937010285"/>
+								<integer id="stgn" value="151"/>
+							</record>
+							<record id="next_stage_main_stage_name">
+								<unsigned id="id" value="1852666734"/>
+								<large id="stgn" value="8592286844509351772"/>
+								<integer id="DBID" value="2000547676"/>
+							</record>
+						</record>
+					</list>
+					<record id="shared_round_data">
+						<integer id="id" value="1936224868"/>
+						<string id="priority" value="friendly"/>
+						<string id="subs_rules" value="five_from_twelve_max_three_stoppages"/>
+					</record>
+					<list id="requirements">
+						<record>
+							<string id="stage" value="0"/>
+							<boolean id="process_early_finish" value="false"/>
+							<boolean id="check_if_empty_stage" value="false"/>
+							<boolean id="only_require_stage_setup" value="true"/>
+						</record>
+					</list>
+					<list id="teams">
+						<record>
+							<string id="id" value="get_league_stage_teams"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<integer id="competition" value="214404"/>
+							</record>
+							<boolean id="ignore_teams" value="true"/>
+							<string id="stage" value="0"/>
+							<string id="description" value="Exclude Youth League league path teams"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="186161655226654986"/>
+								<integer id="DBID" value="43344138"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+							<list id="team_pool">
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1895563163592651781"/>
+										<integer id="DBID" value="2000778245"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1918609584440833054"/>
+										<integer id="DBID" value="2000778270"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="217882971372352543"/>
+										<integer id="DBID" value="2000778271"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="2424432920887391246"/>
+										<integer id="DBID" value="2000778254"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1291021335287395335"/>
+										<integer id="DBID" value="2000778247"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1488306796853556239"/>
+										<integer id="DBID" value="2000778255"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="780708568310576157"/>
+										<integer id="DBID" value="2000778269"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="888494517815178259"/>
+										<integer id="DBID" value="2000778259"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1854700844738507800"/>
+										<integer id="DBID" value="2000778264"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="573955590074758164"/>
+										<integer id="DBID" value="2000778260"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1925962362293154829"/>
+										<integer id="DBID" value="2000778253"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1271650796559234073"/>
+										<integer id="DBID" value="2000778265"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="2417364727568102412"/>
+										<integer id="DBID" value="2000778252"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1258816059889251337"/>
+										<integer id="DBID" value="2000778249"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="2404304324726453258"/>
+										<integer id="DBID" value="2000778250"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="4167478314874795025"/>
+										<integer id="DBID" value="2000778257"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="3811015584292893724"/>
+										<integer id="DBID" value="2000778268"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="2924060994642736150"/>
+										<integer id="DBID" value="2000778262"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="2171926115608785943"/>
+										<integer id="DBID" value="2000778263"/>
+									</record>
+								</record>
+								<record>
+									<string id="id" value="get_specific_team"/>
+									<record id="team">
+										<unsigned id="id" value="1952801133"/>
+										<large id="Ttea" value="1023706681068057608"/>
+										<integer id="DBID" value="2000778248"/>
+									</record>
+								</record>
+							</list>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="408199301134169882"/>
+								<integer id="DBID" value="95041306"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<string id="sort_teams" value="desc_reputation"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="408199301134169882"/>
+								<integer id="DBID" value="95041306"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="288828098227609504"/>
+								<integer id="DBID" value="67248032"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<string id="sort_teams" value="desc_reputation"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="288828098227609504"/>
+								<integer id="DBID" value="67248032"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="395508810937868587"/>
+								<integer id="DBID" value="92086571"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<string id="sort_teams" value="desc_reputation"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="395508810937868587"/>
+								<integer id="DBID" value="92086571"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="36212986699884421"/>
+								<integer id="DBID" value="8431493"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<string id="sort_teams" value="desc_reputation"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="36212986699884421"/>
+								<integer id="DBID" value="8431493"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="8590215995962332143"/>
+								<integer id="DBID" value="2000065519"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<string id="sort_teams" value="desc_reputation"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="8590215995962332143"/>
+								<integer id="DBID" value="2000065519"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="357305832745297859"/>
+								<integer id="DBID" value="83191747"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<string id="sort_teams" value="desc_reputation"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="357305832745297859"/>
+								<integer id="DBID" value="83191747"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="77751999136021256"/>
+								<integer id="DBID" value="18103048"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_division_teams"/>
+							<string id="sort_teams" value="desc_reputation"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="77751999136021256"/>
+								<integer id="DBID" value="18103048"/>
+							</record>
+							<integer id="maximum_number_teams_overall" value="1"/>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="267174943290372658"/>
+								<integer id="DBID" value="62206514"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3444563772194"/>
+								<integer id="DBID" value="802"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="267174956175274549"/>
+								<integer id="DBID" value="62206517"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3414499001115"/>
+								<integer id="DBID" value="795"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="270720408729275079"/>
+								<integer id="DBID" value="63032007"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3410204033818"/>
+								<integer id="DBID" value="794"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="116551677135164194"/>
+								<integer id="DBID" value="27136802"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3281355014908"/>
+								<integer id="DBID" value="764"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="103359294240404667"/>
+								<integer id="DBID" value="24065211"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3354369458957"/>
+								<integer id="DBID" value="781"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="245507378737854377"/>
+								<integer id="DBID" value="57161641"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3393024164630"/>
+								<integer id="DBID" value="790"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="412816236359622190"/>
+								<integer id="DBID" value="96116270"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3380139262739"/>
+								<integer id="DBID" value="787"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="163399797431370560"/>
+								<integer id="DBID" value="38044480"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3320009720581"/>
+								<integer id="DBID" value="773"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="3049889778344616600"/>
+								<integer id="DBID" value="710107800"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3431678870303"/>
+								<integer id="DBID" value="799"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="3049855427196175194"/>
+								<integer id="DBID" value="710099802"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3435973837600"/>
+								<integer id="DBID" value="800"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="8592175433057667592"/>
+								<integer id="DBID" value="2000521736"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3375844295442"/>
+								<integer id="DBID" value="786"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="8591086469869317024"/>
+								<integer id="DBID" value="2000268192"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3427383903006"/>
+								<integer id="DBID" value="798"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="558725505323433443"/>
+								<integer id="DBID" value="130088419"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3242700309235"/>
+								<integer id="DBID" value="755"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="180755755983580263"/>
+								<integer id="DBID" value="42085479"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3328599655175"/>
+								<integer id="DBID" value="775"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="107603499318921424"/>
+								<integer id="DBID" value="25053392"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3277060047611"/>
+								<integer id="DBID" value="763"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="94800103022316593"/>
+								<integer id="DBID" value="22072369"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3264175145720"/>
+								<integer id="DBID" value="760"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="155180050363666287"/>
+								<integer id="DBID" value="36130671"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3315714753284"/>
+								<integer id="DBID" value="772"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="8590687153874813043"/>
+								<integer id="DBID" value="2000175219"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3423088935709"/>
+								<integer id="DBID" value="797"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="262341172345964008"/>
+								<integer id="DBID" value="61081064"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="2"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3405909066521"/>
+								<integer id="DBID" value="793"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="266661127762697954"/>
+								<integer id="DBID" value="62086882"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3388729197333"/>
+								<integer id="DBID" value="789"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_last_winner"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="8592257651616634063"/>
+								<integer id="DBID" value="2000540879"/>
+							</record>
+							<boolean id="use_runner_up" value="true"/>
+							<boolean id="use_third_placed" value="false"/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="1"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3298534884096"/>
+								<integer id="DBID" value="768"/>
+							</record>
+						</record>
+					</list>
+					<integer id="minimum_number_teams" value="8"/>
+					<integer id="maximum_number_teams" value="55"/>
+					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="cup "/>
+					<integer id="index" value="2"/>
+					<string id="type" value="cup"/>
+					<list id="rounds">
+						<record>
+							<record id="draw_date">
+								<unsigned id="id" value="1685218420"/>
+								<integer id="time" value="1200"/>
+								<string id="day_of_week" value="fri"/>
+								<integer id="day_of_month" value="12"/>
+								<string id="month" value="jan"/>
+								<integer id="year" value="2001"/>
 							</record>
 							<record id="date">
 								<integer id="id" value="1684108389"/>
@@ -20359,11 +21387,7 @@
 							<string id="stadium_rules" value="home"/>
 							<list id="tv_dates"/>
 							<list id="cup_tie_mappings"/>
-							<list id="valid_rules">
-								<record>
-									<string id="type" value="keep_nations_apart"/>
-								</record>
-							</list>
+							<list id="valid_rules"/>
 							<list id="offset_dates"/>
 							<integer id="number_extra_teams" value="32"/>
 							<record id="stage_name">
@@ -20410,10 +21434,12 @@
 							<integer id="number_replays" value="0"/>
 							<string id="draw_rules" value="random_draw"/>
 							<record id="draw_date">
-								<integer id="id" value="1685218420"/>
-								<integer id="previous_round_name" value="2000547676"/>
-								<integer id="day_offset" value="1"/>
+								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="1200"/>
+								<string id="day_of_week" value="fri"/>
+								<integer id="day_of_month" value="16"/>
+								<string id="month" value="feb"/>
+								<integer id="year" value="2001"/>
 							</record>
 						</record>
 						<record>
@@ -20446,10 +21472,12 @@
 							<integer id="number_replays" value="0"/>
 							<string id="draw_rules" value="random_draw"/>
 							<record id="draw_date">
-								<integer id="id" value="1685218420"/>
-								<integer id="previous_round_name" value="2000223074"/>
-								<integer id="day_offset" value="1"/>
+								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="1200"/>
+								<string id="day_of_week" value="fri"/>
+								<integer id="day_of_month" value="8"/>
+								<string id="month" value="mar"/>
+								<integer id="year" value="2001"/>
 							</record>
 						</record>
 						<record>
@@ -20477,21 +21505,22 @@
 							<string id="stadium_rules" value="host"/>
 							<record id="draw_date">
 								<unsigned id="id" value="1685218420"/>
-								<record id="fixture_dates">
-									<unsigned id="id" value="1719166067"/>
-									<integer id="id_1" value="1919168822"/>
-									<integer id="id_2" value="1685217655"/>
-								</record>
 								<integer id="time" value="1400"/>
+								<string id="day_of_week" value="fri"/>
+								<integer id="day_of_month" value="29"/>
+								<string id="month" value="mar"/>
+								<integer id="year" value="2001"/>
 							</record>
 						</record>
 						<record>
 							<integer id="stage_name" value="20"/>
 							<record id="draw_date">
-								<integer id="id" value="1685218420"/>
-								<integer id="previous_round_name" value="18"/>
-								<integer id="day_offset" value="1"/>
+								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="2000"/>
+								<string id="day_of_week" value="sat"/>
+								<integer id="day_of_month" value="21"/>
+								<string id="month" value="apr"/>
+								<integer id="year" value="2001"/>
 							</record>
 							<record id="date">
 								<integer id="id" value="1684108389"/>
@@ -20523,15 +21552,10 @@
 							<boolean id="check_if_empty_stage" value="false"/>
 						</record>
 						<record>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1423832706310903524"/>
-								<integer id="DBID" value="2000590564"/>
-							</record>
-							<string id="stage" value="0"/>
+							<string id="stage" value="1"/>
 							<boolean id="process_early_finish" value="false"/>
 							<boolean id="check_if_empty_stage" value="false"/>
-						</record>
+							</record>
 					</list>
 					<list id="teams">
 						<record>
@@ -20542,55 +21566,23 @@
 								<large id="stgn" value="8592286844509351772"/>
 								<integer id="DBID" value="2000547676"/>
 							</record>
-							<string id="seeding_method" value="same_seeding"/>
+							<string id="seeding_method" value="incremental_seeding"/>
 							<integer id="seeding" value="0"/>
-							<integer id="maximum_number_teams" value="6"/>
+							<integer id="maximum_number_teams" value="22"/>
 						</record>
 						<record>
 							<string id="id" value="get_qualified_teams"/>
-							<string id="stage" value="0"/>
+							<string id="stage" value="1"/>
 							<record id="next_stage_main_stage_name">
 								<unsigned id="id" value="1852666734"/>
 								<large id="stgn" value="8592286844509351772"/>
 								<integer id="DBID" value="2000547676"/>
 							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="1"/>
+							<string id="seeding_method" value="incremental_seeding"/>
+							<integer id="seeding" value="22"/>
 							<integer id="maximum_number_teams" value="10"/>
 						</record>
-						<record>
-							<string id="id" value="get_qualified_teams"/>
-							<string id="stage" value="0"/>
-							<record id="next_stage_main_stage_name">
-								<unsigned id="id" value="1852666734"/>
-								<large id="stgn" value="8592286844509351772"/>
-								<integer id="DBID" value="2000547676"/>
-							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="2"/>
-							<integer id="maximum_number_teams" value="6"/>
-						</record>
-						<record>
-							<string id="id" value="get_qualified_teams"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1423832706310903524"/>
-								<integer id="DBID" value="2000590564"/>
-							</record>
-							<string id="stage" value="0"/>
-							<record id="next_stage_competition">
-								<unsigned id="id" value="1852009840"/>
-								<integer id="competition" value="214404"/>
-							</record>
-							<record id="next_stage_main_stage_name">
-								<unsigned id="id" value="1852666734"/>
-								<large id="stgn" value="8592286844509351772"/>
-								<integer id="DBID" value="2000547676"/>
-							</record>
-							<integer id="maximum_number_teams" value="10"/>
-							<string id="description" value="Domestic qualifiers, no round-name or seeding filter"/>
-						</record>
-					</list>
+						</list>
 					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
 					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
@@ -20855,6 +21847,779 @@
 						<integer id="DBID" value="757"/>
 					</record>
 				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="186161655226654986"/>
+						<integer id="DBID" value="43344138"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+					<list id="team_pool">
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1895563163592651781"/>
+								<integer id="DBID" value="2000778245"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1918609584440833054"/>
+								<integer id="DBID" value="2000778270"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="217882971372352543"/>
+								<integer id="DBID" value="2000778271"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="2424432920887391246"/>
+								<integer id="DBID" value="2000778254"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1291021335287395335"/>
+								<integer id="DBID" value="2000778247"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1488306796853556239"/>
+								<integer id="DBID" value="2000778255"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="780708568310576157"/>
+								<integer id="DBID" value="2000778269"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="888494517815178259"/>
+								<integer id="DBID" value="2000778259"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1854700844738507800"/>
+								<integer id="DBID" value="2000778264"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="573955590074758164"/>
+								<integer id="DBID" value="2000778260"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1925962362293154829"/>
+								<integer id="DBID" value="2000778253"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1271650796559234073"/>
+								<integer id="DBID" value="2000778265"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="2417364727568102412"/>
+								<integer id="DBID" value="2000778252"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1258816059889251337"/>
+								<integer id="DBID" value="2000778249"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="2404304324726453258"/>
+								<integer id="DBID" value="2000778250"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="4167478314874795025"/>
+								<integer id="DBID" value="2000778257"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="3811015584292893724"/>
+								<integer id="DBID" value="2000778268"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="2924060994642736150"/>
+								<integer id="DBID" value="2000778262"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="2171926115608785943"/>
+								<integer id="DBID" value="2000778263"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_specific_team"/>
+							<record id="team">
+								<unsigned id="id" value="1952801133"/>
+								<large id="Ttea" value="1023706681068057608"/>
+								<integer id="DBID" value="2000778248"/>
+							</record>
+						</record>
+					</list>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="408199301134169882"/>
+						<integer id="DBID" value="95041306"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<string id="sort_teams" value="desc_reputation"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="408199301134169882"/>
+						<integer id="DBID" value="95041306"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="288828098227609504"/>
+						<integer id="DBID" value="67248032"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<string id="sort_teams" value="desc_reputation"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="288828098227609504"/>
+						<integer id="DBID" value="67248032"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="395508810937868587"/>
+						<integer id="DBID" value="92086571"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<string id="sort_teams" value="desc_reputation"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="395508810937868587"/>
+						<integer id="DBID" value="92086571"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="36212986699884421"/>
+						<integer id="DBID" value="8431493"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<string id="sort_teams" value="desc_reputation"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="36212986699884421"/>
+						<integer id="DBID" value="8431493"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="8590215995962332143"/>
+						<integer id="DBID" value="2000065519"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<string id="sort_teams" value="desc_reputation"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="8590215995962332143"/>
+						<integer id="DBID" value="2000065519"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="357305832745297859"/>
+						<integer id="DBID" value="83191747"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<string id="sort_teams" value="desc_reputation"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="357305832745297859"/>
+						<integer id="DBID" value="83191747"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="77751999136021256"/>
+						<integer id="DBID" value="18103048"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_division_teams"/>
+					<string id="sort_teams" value="desc_reputation"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="77751999136021256"/>
+						<integer id="DBID" value="18103048"/>
+					</record>
+					<integer id="maximum_number_teams_overall" value="1"/>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="267174943290372658"/>
+						<integer id="DBID" value="62206514"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3444563772194"/>
+						<integer id="DBID" value="802"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="267174956175274549"/>
+						<integer id="DBID" value="62206517"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3414499001115"/>
+						<integer id="DBID" value="795"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="270720408729275079"/>
+						<integer id="DBID" value="63032007"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3410204033818"/>
+						<integer id="DBID" value="794"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="116551677135164194"/>
+						<integer id="DBID" value="27136802"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3281355014908"/>
+						<integer id="DBID" value="764"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="103359294240404667"/>
+						<integer id="DBID" value="24065211"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3354369458957"/>
+						<integer id="DBID" value="781"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="245507378737854377"/>
+						<integer id="DBID" value="57161641"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3393024164630"/>
+						<integer id="DBID" value="790"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="412816236359622190"/>
+						<integer id="DBID" value="96116270"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3380139262739"/>
+						<integer id="DBID" value="787"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="163399797431370560"/>
+						<integer id="DBID" value="38044480"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3320009720581"/>
+						<integer id="DBID" value="773"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="3049889778344616600"/>
+						<integer id="DBID" value="710107800"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3431678870303"/>
+						<integer id="DBID" value="799"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="3049855427196175194"/>
+						<integer id="DBID" value="710099802"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3435973837600"/>
+						<integer id="DBID" value="800"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="8592175433057667592"/>
+						<integer id="DBID" value="2000521736"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3375844295442"/>
+						<integer id="DBID" value="786"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="8591086469869317024"/>
+						<integer id="DBID" value="2000268192"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3427383903006"/>
+						<integer id="DBID" value="798"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="558725505323433443"/>
+						<integer id="DBID" value="130088419"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3242700309235"/>
+						<integer id="DBID" value="755"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="180755755983580263"/>
+						<integer id="DBID" value="42085479"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3328599655175"/>
+						<integer id="DBID" value="775"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="107603499318921424"/>
+						<integer id="DBID" value="25053392"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3277060047611"/>
+						<integer id="DBID" value="763"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="94800103022316593"/>
+						<integer id="DBID" value="22072369"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3264175145720"/>
+						<integer id="DBID" value="760"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="155180050363666287"/>
+						<integer id="DBID" value="36130671"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3315714753284"/>
+						<integer id="DBID" value="772"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="8590687153874813043"/>
+						<integer id="DBID" value="2000175219"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3423088935709"/>
+						<integer id="DBID" value="797"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="262341172345964008"/>
+						<integer id="DBID" value="61081064"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="2"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3405909066521"/>
+						<integer id="DBID" value="793"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="266661127762697954"/>
+						<integer id="DBID" value="62086882"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3388729197333"/>
+						<integer id="DBID" value="789"/>
+					</record>
+				</record>
+				<record>
+					<string id="id" value="get_last_winner"/>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="8592257651616634063"/>
+						<integer id="DBID" value="2000540879"/>
+					</record>
+					<boolean id="use_runner_up" value="true"/>
+					<boolean id="use_third_placed" value="false"/>
+				</record>
+				<record>
+					<string id="id" value="get_best_reserve_teams"/>
+					<boolean id="ignore_teams_in_unfinished_division" value="true"/>
+					<integer id="reserve_type_1" value="18"/>
+					<string id="use_higher_team_type" value="next_lower_team"/>
+					<integer id="maximum_number_teams" value="1"/>
+					<record id="nation">
+						<unsigned id="id" value="1851880553"/>
+						<large id="Nnat" value="3298534884096"/>
+						<integer id="DBID" value="768"/>
+					</record>
+				</record>
 			</list>
 			<boolean id="comp_inactive" value="false"/>
 			<list id="comp_dependencies">
@@ -20937,7 +22702,7 @@
 			<integer id="discipline_index" value="0"/>
 			<integer id="base_year" value="2000"/>
 			<list id="fixture_dates">
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="id_1" value="829649952"/>
 					<integer id="id_2" value="1685217655"/>
@@ -20949,7 +22714,7 @@
 					<string id="month" value="sep"/>
 					<integer id="year" value="2000"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1500"/>
 					<integer id="highest_division_level" value="100"/>
@@ -20961,7 +22726,7 @@
 					<string id="month" value="sep"/>
 					<integer id="year" value="2000"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1500"/>
 					<integer id="highest_division_level" value="100"/>
@@ -20973,7 +22738,7 @@
 					<string id="month" value="oct"/>
 					<integer id="year" value="2000"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1500"/>
 					<integer id="highest_division_level" value="100"/>
@@ -20985,7 +22750,7 @@
 					<string id="month" value="oct"/>
 					<integer id="year" value="2000"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1500"/>
 					<integer id="highest_division_level" value="100"/>
@@ -20997,7 +22762,7 @@
 					<string id="month" value="nov"/>
 					<integer id="year" value="2000"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1500"/>
 					<integer id="highest_division_level" value="100"/>
@@ -21009,7 +22774,7 @@
 					<string id="month" value="nov"/>
 					<integer id="year" value="2000"/>
 				</record>
-<record>
+				<record>
 					<string id="stadium_rules" value="home"/>
 					<integer id="time" value="1500"/>
 					<integer id="highest_division_level" value="100"/>
@@ -21024,7 +22789,7 @@
 			</list>
 			<list id="ranking_level_info"/>
 			<list id="stages">
-<record>
+				<record>
 					<string id="id" value="cup"/>
 					<integer id="index" value="0"/>
 					<string id="type" value="cup"/>
@@ -21168,25 +22933,7 @@
 						</record>
 					</list>
 					<list id="fate_actions">
-						<record>
-							<string id="type" value="qualification"/>
-							<string id="team" value="winner"/>
-							<integer id="stage" value="1"/>
-							<record id="stage_name">
-								<unsigned id="id" value="1937010285"/>
-								<integer id="stgn" value="151"/>
-							</record>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<integer id="competition" value="214404"/>
-							</record>
-							<record id="next_stage_main_stage_name">
-								<unsigned id="id" value="1852666734"/>
-								<large id="stgn" value="8592286844509351772"/>
-								<integer id="DBID" value="2000547676"/>
-							</record>
-						</record>
-					</list>
+						</list>
 					<record id="shared_round_data">
 						<integer id="id" value="1936224868"/>
 						<string id="priority" value="friendly"/>
@@ -21972,7 +23719,6 @@
 					<integer id="maximum_number_teams" value="55"/>
 					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
 				</record>
-				
 			</list>
 			<string id="file_type" value="comp"/>
 			<integer id="fixture_rules_index" value="23"/>
@@ -22751,7 +24497,7 @@
 					</record>
 				</record>
 			</list>
-			<boolean id="comp_inactive" value="false"/>
+			<boolean id="comp_inactive" value="true"/>
 			<list id="comp_dependencies"/>
 			<string id="actual_comp_flags" value=""/>
 			<boolean id="is_league_fixtures" value="false"/>
@@ -22779,7 +24525,6 @@
 			<date id="EdDt" day="28" month="11" year="2026" time="1230"/>
 			<string id="SubF" value="./continental/eur/men/"/>
 		</record>
-
 		<record>
 			<record id="competition">
 				<integer id="id" value="1668246896"/>
@@ -48047,7 +49792,6 @@
 			<integer id="db_random_id" value="88200005"/>
 			<boolean id="is_client_field" value="true"/>
 		</record>
-	
 		<record>
 			<integer id="database_table_type" value="25"/>
 			<large id="db_unique_id" value="920858168345988"/>

@@ -8,6 +8,7 @@ alwaysApply: true
 **Confirmed by Matt7046 (career tests): if `dont_add` is true, the stage is NOT created.**
 
 - Do **not** claim that `dont_add` true is a safe Verifica workaround that still creates the phase later.
-- On YL knockout / R32 keep `dont_add` **false**.
-- Editor Verifica “mancanti 32” with `dont_add` false is expected before league+Domestic finish; real check = new career.
-- Never flip R32 back to `dont_add` true to silence Verifica.
+- On YL `chrt` and knockout / R32 keep `dont_add` **false**.
+- Editor Verifica “mancanti 32” with `dont_add` false is expected before `leag`+`chrt` finish; real check = new career.
+- Never flip R32 / `chrt` back to `dont_add` true to silence Verifica.
+- R32 is filled by **internal** qualification (`get_qualified_teams` from stages 0 and 1), not by a separate Domestic comp.
