@@ -11729,7 +11729,7 @@
 			<string id="file_type" value="comp"/>
 			<integer id="version" value="999"/>
 			<boolean id="is_league_fixtures" value="false"/>
-			<string id="type" value="u20_division"/>
+			<string id="type" value="division"/>
 			<boolean id="comp_inactive" value="false"/>
 			<integer id="level" value="4"/>
 			<integer id="year" value="2000"/>
@@ -12262,7 +12262,6 @@
 					</list>
 				</record>
 			</list>
-			<string id="actual_comp_flags" value="reserve_teams_cant_opt_out"/>
 			<string id="file" value="ita_u20_0"/>
 			<integer id="XSvC" value="201"/>
 			<string id="EdBr" value="fm27-dev-rulegroups"/>
