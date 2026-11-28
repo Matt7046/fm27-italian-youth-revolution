@@ -2454,6 +2454,13 @@
 					<large id="competition" value="214404"/>
 				</record>
 				<record>
+					<record id="competition">
+						<unsigned id="id" value="1668246896"/>
+						<large id="competition" value="1423832706310903524"/>
+						<integer id="DBID" value="2000590564"/>
+					</record>
+				</record>
+				<record>
 					<large id="competition" value="43344161"/>
 				</record>
 				<record>
@@ -48102,6 +48109,20 @@
 			<boolean id="is_client_field" value="true"/>
 		</record>
 	
+		<record>
+			<integer id="database_table_type" value="25"/>
+			<large id="db_unique_id" value="920858168345988"/>
+			<unsigned id="property" value="1129271385"/>
+			<record id="new_value">
+				<integer id="database_table_type" value="25"/>
+				<integer id="dcty" value="0"/>
+				<large id="db_unique_id" value="1423832706310903524"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="468676426"/>
+			<boolean id="is_client_field" value="true"/>
+			<integer id="DBCI" value="7077923"/>
+		</record>
 		<record>
 			<integer id="database_table_type" value="25"/>
 			<large id="db_unique_id" value="1423832706310903524"/>
