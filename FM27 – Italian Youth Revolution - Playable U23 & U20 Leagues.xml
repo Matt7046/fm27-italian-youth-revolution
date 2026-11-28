@@ -21619,33 +21619,8 @@
 								<large id="stgn" value="8592286844509351772"/>
 								<integer id="DBID" value="2000547676"/>
 							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="0"/>
-							<integer id="maximum_number_teams" value="6"/>
-						</record>
-						<record>
-							<string id="id" value="get_qualified_teams"/>
-							<string id="stage" value="0"/>
-							<record id="next_stage_main_stage_name">
-								<unsigned id="id" value="1852666734"/>
-								<large id="stgn" value="8592286844509351772"/>
-								<integer id="DBID" value="2000547676"/>
-							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="1"/>
-							<integer id="maximum_number_teams" value="10"/>
-						</record>
-						<record>
-							<string id="id" value="get_qualified_teams"/>
-							<string id="stage" value="0"/>
-							<record id="next_stage_main_stage_name">
-								<unsigned id="id" value="1852666734"/>
-								<large id="stgn" value="8592286844509351772"/>
-								<integer id="DBID" value="2000547676"/>
-							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="2"/>
-							<integer id="maximum_number_teams" value="6"/>
+							<string id="seeding_method" value="using_position_in_stage"/>
+							<integer id="maximum_number_teams" value="22"/>
 						</record>
 						<record>
 							<string id="id" value="get_qualified_teams"/>
@@ -21655,13 +21630,12 @@
 								<large id="stgn" value="8592286844509351772"/>
 								<integer id="DBID" value="2000547676"/>
 							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="3"/>
+							<string id="seeding_method" value="incremental_seeding"/>
 							<integer id="maximum_number_teams" value="10"/>
 						</record>
 					</list>
 					<boolean id="dont_add_stage_if_not_enough_teams" value="false"/>
-					<integer id="minimum_number_teams" value="16"/>
+					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
 				</record>
 			</list>
