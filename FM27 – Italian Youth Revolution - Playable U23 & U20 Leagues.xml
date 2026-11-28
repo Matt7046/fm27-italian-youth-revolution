@@ -19928,14 +19928,13 @@
 					</list>
 					<list id="teams">
 						<record>
-							<string id="id" value="get_best_division_teams"/>
-							<string id="sort_teams" value="desc_reputation"/>
+							<string id="id" value="get_best_teams_in_competition"/>
 							<record id="competition">
 								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="186161655226654986"/>
-								<integer id="DBID" value="43344138"/>
+								<integer id="competition" value="1301394"/>
 							</record>
-							<integer id="maximum_number_teams_overall" value="4"/>
+							<boolean id="ignore_teams" value="true"/>
+							<integer id="maximum_number_teams" value="4"/>
 							<list id="team_pool">
 								<record>
 									<string id="id" value="get_specific_team"/>
@@ -21680,14 +21679,13 @@
 			<integer id="fixture_rules_index" value="23"/>
 			<list id="teams">
 				<record>
-					<string id="id" value="get_best_division_teams"/>
-					<string id="sort_teams" value="desc_reputation"/>
+					<string id="id" value="get_best_teams_in_competition"/>
 					<record id="competition">
 						<unsigned id="id" value="1668246896"/>
-						<large id="competition" value="186161655226654986"/>
-						<integer id="DBID" value="43344138"/>
+						<integer id="competition" value="1301394"/>
 					</record>
-					<integer id="maximum_number_teams_overall" value="4"/>
+					<boolean id="ignore_teams" value="true"/>
+					<integer id="maximum_number_teams" value="4"/>
 					<list id="team_pool">
 						<record>
 							<string id="id" value="get_specific_team"/>
