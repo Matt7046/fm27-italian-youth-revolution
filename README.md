@@ -1,26 +1,23 @@
 ﻿# FM27 – Italian Youth Revolution
 
-Editor data / regole avanzate per Football Manager 27: Primavera giocabile (affiliate Under 20), Primavera 2, Youth League, Viareggio.
+Editor rules for Football Manager 27: playable Primavera (U20 affiliates), Primavera 2, Youth League, Viareggio.
 
-## Account
+**Canonical release file:** `FM27 – Italian Youth Revolution - Playable U23 & U20 Leagues.xml`
 
-Repository: [Matt7046](https://github.com/Matt7046)
+Use that file as the starting point for further edits. `test.xml` is only for local sim checks and can be removed after validation.
 
-## File principali
+## Install
 
-| File | Contenuto |
-|------|-----------|
-| `test.xml` | File regole live (da caricare nell'editor e salvare come `.fmf`) |
-| `FM27-Italian-Youth-Revolution-BETA.xml` | Snapshot BETA (prima delle 10 squadre P2) |
-| `test_BACKUP_prima_storia_primavera_sul_padre.xml` | Backup prima della prova storia Primavera sul club padre |
-| `MANUALE_XML_PER_CHATGPT.md` | Note tecniche del progetto |
+1. Copy the release `.xml` into `Documents\Sports Interactive\Football Manager 27\editor data\`
+2. Open it in the FM27 editor and save (creates the `.fmf`)
+3. Start a new career with the data file enabled
 
-## Uso
+## Current baseline
 
-1. Copia `test.xml` in `Documents\Sports Interactive\Football Manager 27\editor data\`
-2. Apri il file nell'editor FM27 e salva (genera `test.fmf`)
-3. Avvia una nuova carriera con il file dati attivo
+- Primavera 1 (`43344138`): type `division` (selectable affiliates)
+- Primavera 2: 2×16 groups, promotion min/max **3** (aligned with P1 relegations)
+- Primavera league history stays on the U20 affiliate; Youth League / Viareggio stay on the senior club (cup behaviour)
 
-## Nota
+## Repo
 
-La prova attuale su `test.xml` imposta la Primavera (`43344138`) come `u20_division` per tentare di scrivere lo scudetto sulla storia del club principale. Per tornare indietro usa il file `test_BACKUP_prima_storia_primavera_sul_padre.xml`.
+https://github.com/Matt7046/fm27-italian-youth-revolution
