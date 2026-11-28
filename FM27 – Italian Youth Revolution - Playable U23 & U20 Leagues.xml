@@ -2466,13 +2466,7 @@
 						<integer id="DBID" value="43344139"/>
 					</record>
 				</record>
-				<record>
-					<record id="competition">
-						<unsigned id="id" value="1668246896"/>
-						<large id="competition" value="1249892797180188365"/>
-						<integer id="DBID" value="2000228926"/>
-					</record>
-				</record>
+
 				<record>
 					<large id="competition" value="6014702267489879"/>
 				</record>
@@ -12704,121 +12698,6 @@
 			<string id="file_type" value="comp"/>
 			<integer id="version" value="999"/>
 			<boolean id="is_league_fixtures" value="false"/>
-			<string id="type" value="u20_division"/>
-			<boolean id="comp_inactive" value="true"/>
-			<integer id="level" value="5"/>
-			<integer id="year" value="2000"/>
-			<integer id="year_interval" value="1"/>
-			<integer id="base_year" value="2000"/>
-			<record id="date_range">
-				<unsigned id="id" value="1685353070"/>
-				<string id="start_month" value="aug"/>
-				<integer id="start_year_offset" value="0"/>
-				<string id="end_month" value="may"/>
-				<integer id="end_year_offset" value="1"/>
-			</record>
-			<list id="stages">
-				<record>
-					<string id="id" value="leag"/>
-					<integer id="index" value="0"/>
-					<string id="type" value="league"/>
-					<list id="requirements"/>
-					<list id="teams">
-						<record>
-							<string id="id" value="get_division_teams"/>
-						</record>
-					</list>
-					<list id="schedule">
-						<record>
-							<record id="start_date">
-								<unsigned id="id" value="1937007732"/>
-								<string id="day_of_week" value="sat"/>
-								<integer id="day_of_month" value="22"/>
-								<string id="month" value="aug"/>
-								<integer id="year" value="2000"/>
-							</record>
-							<record id="end_date">
-								<unsigned id="id" value="1701733492"/>
-								<string id="day_of_week" value="sat"/>
-								<integer id="day_of_month" value="8"/>
-								<string id="month" value="may"/>
-								<integer id="year" value="2001"/>
-							</record>
-							<string id="check_clashes" value="none"/>
-							<list id="match_days">
-								<record>
-									<string id="day_of_week" value="sat"/>
-									<integer id="time" value="1500"/>
-								</record>
-							</list>
-							<integer id="number_dates" value="38"/>
-						</record>
-					</list>
-					<list id="ranking_levels"/>
-					<list id="fate_actions"/>
-					<boolean id="schedule_fixtures" value="true"/>
-					<boolean id="top_team_are_champions" value="true"/>
-					<integer id="number_teams" value="20"/>
-					<integer id="number_dates" value="38"/>
-					<integer id="calculated_number_rounds_from_matches" value="38"/>
-					<list id="sort_rules"/>
-					<string id="subs_rules" value="three_from_seven"/>
-					<string id="priority" value="friendly"/>
-				</record>
-			</list>
-			<record id="competition">
-				<unsigned id="id" value="1668246896"/>
-				<large id="competition" value="1249892797180188365"/>
-				<integer id="DBID" value="2000228926"/>
-			</record>
-			<integer id="fixture_rules_index" value="7"/>
-			<integer id="discipline_index" value="5"/>
-			<record id="age_check_date">
-				<unsigned id="id" value="1634165876"/>
-				<integer id="day_of_month" value="1"/>
-				<string id="month" value="jan"/>
-				<integer id="base_year_offset" value="1"/>
-			</record>
-			<list id="fixture_times">
-				<record>
-					<integer id="time" value="1430"/>
-					<string id="day_of_week" value="sat"/>
-					<integer id="start_day_of_month" value="15"/>
-					<string id="start_month" value="oct"/>
-					<integer id="end_day_of_month" value="19"/>
-					<string id="end_month" value="mar"/>
-				</record>
-				<record>
-					<integer id="time" value="1500"/>
-					<string id="day_of_week" value="sat"/>
-					<integer id="start_day_of_month" value="20"/>
-					<string id="start_month" value="mar"/>
-					<integer id="end_day_of_month" value="14"/>
-					<string id="end_month" value="oct"/>
-				</record>
-			</list>
-			<list id="helpers">
-				<record>
-					<string id="type" value="move_dates"/>
-					<list id="alternative_dates"/>
-					<string id="info_1" value="virus_changes"/>
-					<integer id="start_year" value="2020"/>
-					<integer id="end_year" value="2020"/>
-					<string id="subs_rules" value="five_from_twelve_max_three_stoppages"/>
-				</record>
-			</list>
-			<integer id="branch" value="1437"/>
-			<string id="description" value="2022-"/>
-			<string id="file" value="ita_u20_1"/>
-			<integer id="XSvC" value="50"/>
-			<string id="EdBr" value="fm27-dev-rulegroups"/>
-			<date id="EdDt" day="1" month="7" year="2022" time="1200"/>
-			<string id="SubF" value="./europe/ita/men/u20/"/>
-		</record>
-		<record>
-			<string id="file_type" value="comp"/>
-			<integer id="version" value="999"/>
-			<boolean id="is_league_fixtures" value="false"/>
 			<string id="type" value="u20_cup"/>
 			<boolean id="comp_inactive" value="false"/>
 			<integer id="level" value="0"/>
@@ -14141,12 +14020,7 @@
 						<record>
 							<string id="id" value="get_qualified_teams"/>
 							<string id="stage" value="20"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<record id="next_stage_competition">
+														<record id="next_stage_competition">
 								<unsigned id="id" value="1852009840"/>
 								<large id="competition" value="186161672406524174"/>
 								<integer id="DBID" value="43344142"/>
@@ -14160,122 +14034,67 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="2"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="2"/>
+														<integer id="top_position" value="2"/>
 							<integer id="bottom_position" value="2"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="3"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="3"/>
+														<integer id="top_position" value="3"/>
 							<integer id="bottom_position" value="3"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="6"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="2"/>
+														<integer id="top_position" value="2"/>
 							<integer id="bottom_position" value="2"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="7"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="2"/>
+														<integer id="top_position" value="2"/>
 							<integer id="bottom_position" value="2"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="8"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="2"/>
+														<integer id="top_position" value="2"/>
 							<integer id="bottom_position" value="2"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="11"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="3"/>
+														<integer id="top_position" value="3"/>
 							<integer id="bottom_position" value="3"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="12"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="2"/>
+														<integer id="top_position" value="2"/>
 							<integer id="bottom_position" value="2"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="14"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="1"/>
+														<integer id="top_position" value="1"/>
 							<integer id="bottom_position" value="1"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="15"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="2"/>
+														<integer id="top_position" value="2"/>
 							<integer id="bottom_position" value="2"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="17"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="1"/>
+														<integer id="top_position" value="1"/>
 							<integer id="bottom_position" value="1"/>
 						</record>
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="19"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<integer id="top_position" value="3"/>
+														<integer id="top_position" value="3"/>
 							<integer id="bottom_position" value="3"/>
 						</record>
 					</list>
@@ -15543,12 +15362,7 @@
 						<record>
 							<string id="id" value="get_qualified_teams"/>
 							<string id="stage" value="20"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-							<record id="next_stage_competition">
+														<record id="next_stage_competition">
 								<unsigned id="id" value="1852009840"/>
 								<large id="competition" value="8590456058864430661"/>
 								<integer id="DBID" value="2000121413"/>
@@ -15885,12 +15699,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="0"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -16043,12 +15852,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="1"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -16201,12 +16005,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="2"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -16370,12 +16169,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="3"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -16583,12 +16377,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="4"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -16752,12 +16541,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="5"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -16943,12 +16727,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="6"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -17134,12 +16913,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="7"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -17336,12 +17110,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="8"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -17494,12 +17263,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="9"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -17652,12 +17416,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="10"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -17843,12 +17602,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="11"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -18012,12 +17766,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="12"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -18181,12 +17930,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="13"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -18350,12 +18094,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="14"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -18530,12 +18269,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="15"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -18688,12 +18422,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="16"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -18846,12 +18575,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="17"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -19004,12 +18728,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="18"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
@@ -19173,12 +18892,7 @@
 						<record>
 							<string id="id" value="get_league_stage_teams"/>
 							<string id="stage" value="19"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="1249892797180188365"/>
-								<integer id="DBID" value="2000228926"/>
-							</record>
-						</record>
+													</record>
 						<record>
 							<string id="id" value="get_reserve_teams"/>
 							<integer id="reserve_type_1" value="18"/>
