@@ -20524,6 +20524,7 @@
 						<record>
 							<string id="type" value="qualification"/>
 							<string id="team" value="winner"/>
+							<string id="stage" value="2"/>
 							<record id="stage_name">
 								<unsigned id="id" value="1937010285"/>
 								<large id="stgn" value="614180323471"/>
@@ -20534,6 +20535,7 @@
 								<large id="stgn" value="8592286844509351772"/>
 								<integer id="DBID" value="2000547676"/>
 							</record>
+							<integer id="seeding" value="3"/>
 						</record>
 					</list>
 					<record id="shared_round_data">
@@ -21632,7 +21634,8 @@
 								<large id="stgn" value="8592286844509351772"/>
 								<integer id="DBID" value="2000547676"/>
 							</record>
-							<string id="seeding_method" value="incremental_seeding"/>
+							<string id="seeding_method" value="same_seeding"/>
+							<integer id="seeding" value="3"/>
 							<integer id="maximum_number_teams" value="10"/>
 						</record>
 					</list>
