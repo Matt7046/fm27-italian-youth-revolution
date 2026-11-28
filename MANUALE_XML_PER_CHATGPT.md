@@ -302,7 +302,9 @@ Requisiti: YL fase 0 **e** Domestic fase 0 finite.
 
 ### `dont_add` — fatto confermato (Matt7046)
 
-**`dont_add_stage_if_not_enough_teams` = true → la fase NON viene creata.** Non è un trucco Verifica: in carriera la fase manca. Sugli R32 YL deve restare **false**. Verifica “mancanti 32” con false è attesa senza fasi finite; test reale = carriera dopo lega+Domestic.
+**`dont_add_stage_if_not_enough_teams` = true → la fase NON viene creata.** Non è un trucco Verifica: in carriera la fase manca. Sugli R32 YL deve restare **false**.
+
+Verifica “mancanti 32”: i selettori `get_qualified_*` valgono 0 finché lega e Domestic non sono giocate. Per far creare il turno in editor, ultimo selettore R32 = `add_null_team` con `maximum_number_teams_overall` **32** (stesso pad della Libertadores). In carriera le 32 vere riempiono prima; i nulli coprono solo i buchi.
 
 ### Domestic = percorso campioni
 

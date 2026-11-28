@@ -20597,6 +20597,13 @@
 							<integer id="maximum_number_teams" value="10"/>
 							<string id="description" value="YL Domestic third-round winners"/>
 						</record>
+						<record>
+							<string id="id" value="add_null_team"/>
+							<integer id="maximum_number_teams_overall" value="32"/>
+							<string id="seeding_method" value="same_seeding"/>
+							<integer id="seeding" value="3"/>
+							<string id="description" value="Pad to 32 so editor Verifica can create the round before league and Domestic finish"/>
+						</record>
 					</list>
 					<integer id="minimum_number_teams" value="32"/>
 					<integer id="maximum_number_teams" value="32"/>
