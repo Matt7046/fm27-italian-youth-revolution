@@ -19437,9 +19437,9 @@
 					<integer id="highest_division_level" value="100"/>
 					<integer id="lowest_division_level" value="100"/>
 					<string id="day_of_week" value="fri"/>
-					<integer id="day_of_month" value="15"/>
-					<string id="month" value="dec"/>
-					<integer id="year" value="2000"/>
+					<integer id="day_of_month" value="12"/>
+					<string id="month" value="jan"/>
+					<integer id="year" value="2001"/>
 				</record>
 				<record>
 					<string id="stadium_rules" value="home"/>
