@@ -21660,6 +21660,8 @@
 							<integer id="seeding" value="3"/>
 						</record>
 					</list>
+					<boolean id="dont_add_stage_if_not_enough_teams" value="true"/>
+					<boolean id="add_history_record_if_not_enough_teams" value="false"/>
 				</record>
 			</list>
 			<string id="file_type" value="comp"/>
