@@ -20598,11 +20598,41 @@
 							<string id="description" value="YL Domestic third-round winners"/>
 						</record>
 						<record>
-							<string id="id" value="add_null_team"/>
+							<string id="id" value="get_best_division_teams"/>
+							<record id="competition">
+								<unsigned id="id" value="1668246896"/>
+								<large id="competition" value="186161655226654986"/>
+								<integer id="DBID" value="43344138"/>
+							</record>
+							<integer id="maximum_number_teams" value="20"/>
 							<integer id="maximum_number_teams_overall" value="32"/>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="3"/>
-							<string id="description" value="Pad to 32 so editor Verifica can create the round before league and Domestic finish"/>
+							<string id="description" value="Editor filler only: real teams so Verifica can create R32. Overall cap 32 leaves the slots to qualifiers in career."/>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="false"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="20"/>
+							<integer id="maximum_number_teams_overall" value="32"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3285649982205"/>
+								<integer id="DBID" value="765"/>
+							</record>
+						</record>
+						<record>
+							<string id="id" value="get_best_reserve_teams"/>
+							<boolean id="ignore_teams_in_unfinished_division" value="false"/>
+							<integer id="reserve_type_1" value="18"/>
+							<string id="use_higher_team_type" value="next_lower_team"/>
+							<integer id="maximum_number_teams" value="20"/>
+							<integer id="maximum_number_teams_overall" value="32"/>
+							<record id="nation">
+								<unsigned id="id" value="1851880553"/>
+								<large id="Nnat" value="3418793968412"/>
+								<integer id="DBID" value="796"/>
+							</record>
 						</record>
 					</list>
 					<integer id="minimum_number_teams" value="32"/>
