@@ -1,20 +1,26 @@
 # Manuale XML — Italian Youth Revolution (FM27 → futuri)
 
-Questo file è il contesto operativo per un’IA che deve scrivere o portare l’XML delle regole. Non è la guida ufficiale SI. I fatti qui sono verificati su questo progetto; se una guida generica contraddice questo file, vince questo file.
+Questo file è il contesto operativo per un’IA che deve scrivere o portare l’XML delle regole. Non è la guida ufficiale SI. Le regole storiche sono mantenute; le sezioni aggiornate distinguono configurazione XML verificata, test in carriera riferiti dall’autore e ipotesi. In caso di conflitto, prevalgono il file base stabile e i test più recenti, non una guida generica.
 
 Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o club: leggerli dall’editor o da questo manuale.
 
 ---
 
+**Base di rilascio attuale: Fix60 — approvato dall’autore il 01/12/2026 («fix 60 va bene, l’ultima va bene»).** Usare il solo XML canonico del repository nella cartella `Desktop\FM`; il Fix59 rimane il riferimento storico per il rollback. Le sezioni 31–36 prevalgono su quelle storiche. Conservare la cronologia in Git, senza duplicare gli XML di prova nel repository. L’approvazione riferita dall’autore non costituisce un test indipendente del motore FM da parte dell’IA.
+
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
 Rendere giocabili / coerenti in Italia:
 
-1. Campionato Primavera (U20 affiliate, 20 squadre + playoff)
+1. Campionato Primavera 1 e 2 giocabili (U20 affiliate, Primavera 1: 20 squadre + playoff; Primavera 2: 32 squadre in 2 gironi)
 2. Torneo di Viareggio (invito U18)
 3. UEFA Youth League con le Under 20 / affiliate, **percorso campioni incluso** (stage `chrt` nella stessa competizione)
 
-Tutto il resto (piramide A–D, Coppa Primavera, helper vanilla non usati) va lasciato stabile se non c’è un errore nuovo.
+4. Under 23 giocabili nella piramide senior, con registrazione funzionante in Serie C e B.
+5. Coppa Primavera e Supercoppa Primavera con trofei riconosciuti e partecipanti U20 corretti.
+6. Registrazione Primavera 1/2 con esenzione U18; registrazione separata Youth League (Fix59). Torneo Amichevole Estivo Primavera annuale per la sola Primavera 1 (6 gare nel Fix59). Lista dedicata del torneo introdotta nel Fix60, approvato dall’autore come versione di rilascio. Viareggio U18 senza nuova registrazione.
+
+Preservare piramide A–D, affiliazioni, statistiche individuali, nomi reali (no fake) e helper vanilla non usati.
 
 ---
 
@@ -56,7 +62,7 @@ Tutto il resto (piramide A–D, Coppa Primavera, helper vanilla non usati) va la
 
 | Ruolo | Percorso |
 |---|---|
-| **Release (repo + gioco)** | `fm27-italian-youth-revolution\FM27 – Italian Youth Revolution - Playable U23 & U20 Leagues.xml` |
+| **Release (repo + gioco)** | `Desktop\FM\FM27 – Italian Youth Revolution - Playable U23 & U20 Leagues.xml` |
 | Copia editor data | `Documents\Sports Interactive\Football Manager 27\editor data\` (stesso nome `.xml` + `.fmf`) |
 | Questo manuale | `MANUALE_XML_PER_CHATGPT.md` (stesso repo) |
 
@@ -217,16 +223,19 @@ Nazione: `reserve_teams` = `create_u20s, create_u18s`; `u20_team_type` = `first_
 
 | Cosa | DBID | Unique / large | File | Note |
 |---|---|---|---|---|
-| Campionato Primavera giocato | 43344138 | 186161655226654986 | ita_u20_0 | division, liv. 4, fixture_rules_index 7 |
-| Primavera 2 (gioco) | 43344139 | 186161659521622283 | ita_u20_1 | **inattiva**; Tdvi Under 20 di gioco |
+| Campionato Primavera giocato | 43344138 | 186161655226654986 | ita_u20_0 | division, liv. 4, fixture_rules_index 27 (Fix 33) |
+| Primavera 2 (gioco) | 43344139 | 186161659521622283 | ita_u20_1 | **attiva**; livello 5, indice 27 (Fix 33), 32 squadre / 2 gironi |
+| Torneo Amichevole Estivo Primavera | non assegnato come intero nel record comp | 390027300705310416 (riferimenti comp Fix59; db_changes 390027300027300027) | ita_u20_summer_friendly | friendly_comp, indice 27 nel Fix59; 20 squadre, 6 gare. Lista interna dedicata nel Fix60 approvato |
 | Campionato U18 (partite) | 43344143 | (simmetrico) | ita_u18_0 | u18_division, idx 4, reserve 12; in gioco “U17” |
-| Youth League | 214404 | 920858168345988 | youth_league | league_cup; `leag`+`chrt`+`cup`; 26 + percorso campioni + knockout |
+| Youth League | 214404 | 920858168345988 (riferimento storico; record comp Fix59 usa DBID intero) | youth_league | club_champions_cup nel Fix59; `leag`+`chrt`+`cup`; regole interne custom_competition, senza indice esterno né setup_date |
 | Torneo di Viareggio | 43131832 | 185249807899698104 | coppa_internazionale | cup; fixture_rules_index 24 |
-| Coppa Primavera | 43344160 | 186161749715935520 | ita_u20_cup | non toccare senza errore nuovo |
-| Supercoppa U20 | 43344161 | | ita_u20_super_cup | |
+| Coppa Primavera | 43344160 | 186161749715935520 | ita_u20_cup | cup, indice 8, finale unica neutra ai rigori |
+| Supercoppa U20 | 43344161 | | ita_u20_super_cup | cup, indice 26 |
 | Coppa Italia | 1301412 | | ita_cup | |
 | Coppa Italia Serie C | 1301413 | | ita_c_cup | |
 | Coppa Serie D | 43163373 | 185385275463212781 | | non riscrivere |
+
+Attenzione: `ita_c_cup` è condiviso da Coppa C e Coppa D nel Fix 22: distinguerle con ID competizione, non solo nome file.
 
 Ancore sicure per script: tag `youth_league`, `coppa_internazionale`, stage id `chrt`. **Mai** il primo `IndexOf` di `43131832` nel file (rompe l’XML).
 
@@ -234,7 +243,7 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 ---
 
-## 10. Youth League — versione definitiva
+## 10. Youth League — architettura storica (registrazione aggiornata nelle sezioni 31–33)
 
 ### Architettura (una sola competizione)
 
@@ -252,9 +261,9 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 - 26 squadre, fase campionato.
 - Italia: `get_best_division_teams` su Primavera `43344138`, **senza** `desc_reputation`, max overall **4**, `team_pool` = 20 `get_specific_team` (prime 4). Stesso pool in lista competizione (max 4).
-- `league_cup` fa giocare il club della lista.
+- Il Fix59 usa `club_champions_cup`; mantenere i selettori originali della base funzionante.
 - Calendario: 6 MD mercoledì, `extra_league_games` 6/6.
-- `fixture_rules_index` 23. Nazione ospitante Svizzera 798. Dipendenza UCL `1301394`.
+- Dato storico: indice 23, dipendenze UCL. Nel Fix59 l’indice 23 nazionale non è più assegnato alla Youth League; usa le regole interne (sezione 31). Le dipendenze forzate dalla fase 2 UCL sono state rimosse; preservare il record funzionante.
 - Qualificazione: `number_places` **22** → `next_stage` R32 (`2000547676`), `stage` **2**.
 - **Non** registrare affiliate in Squadre registrate.
 - **Non** riaccendere `eur_u19_champs_league` / `u19_cup`.
@@ -337,7 +346,7 @@ Ripiego riserve (massimi) — usato per chiudere buchi Verifica, non è regolame
 
 (+ altre fino a 20 — stessa sequenza `20007782xx` nel file; buchi esclusi: Pescara/SPAL/Frosinone/Novara/Palermo/Spezia/Brescia spostati via `db_random_id`).
 
-Campionato: 20 squadre, A/R, 38 date, sab 22/8/2000–8/5/2001. Fase `leag` 0: `top_team_are_champions` false. Playoff `plyf` 1: top 4; scudetto solo finale stgn **20** (semifinali 18). Non fondere date playoff nelle 38.
+Campionato: 20 squadre, A/R, 38 date, dom 22/8/2000–8/5/2001, ore 20:45 (Fix 22). Fase `leag` 0: `top_team_are_champions` false. Playoff `plyf` 1: top 4; scudetto solo finale stgn **20** (semifinali 18). Non fondere date playoff nelle 38.
 
 La Juventus in lista **non** è la Juventus “vera” (Next Gen / U20 di gioco). Per la vera U20 serve l’unique letto in editor — non inventarlo.
 
@@ -371,7 +380,7 @@ Non inventare stringhe nome fase. Per le date playoff usare insieme `stage_name`
 
 ## 15. Indice regole rosa (FM27)
 
-0 coppa, 1 A, 2 B, 3 normale, 4 U18, 5 C, 6 C2, 7–10 varianti U20, 11–20 vuoti, 21–22 Serie D, **23 YL**, **24 Viareggio**. Non inserire in mezzo. Primavera resta 7.
+0 coppa, 1 A, 2 B, 3 normale, 4 U18, 5 C, 6 C2, 7–10 varianti U20, 11–20 vuoti, 21–22 Serie D, **23 YL storico (non referenziato nel Fix59)**, **24 Viareggio**, 25 regola sperimentale Coppa C, 26 Supercoppa U20, 27 Primavera 1/2 (e torneo estivo nel Fix59). Non inserire in mezzo e non eliminare i record vuoti. Coppa Primavera 8. Youth League Fix59 e torneo estivo Fix60 usano regole interne, non un nuovo indice nazionale. L’indice 7 resta disponibile per gli altri usi storici.
 
 ---
 
@@ -422,3 +431,410 @@ Italia 776, Inghilterra 765, Spagna 796, Germania 771, Francia 769, Portogallo 7
 3. Modificare solo i blocchi necessari (ancorarsi a `file` string / unique / `chrt`, non al primo IndexOf di un DBID).
 4. Parse XML → sync in `editor data` → utente: apri editor, salva `.fmf`, Verifica, carriera nuova.
 5. Aggiornare **questo manuale** con ogni fatto nuovo verificato (ID, date, workaround, errori).
+
+
+---
+
+## 20. Aggiornamento operativo 30/11/2026 — basi e stato dei fix
+
+- **Base storica precedente: Fix 22** (`FM27_Italian_Youth_Revolution_22_Primavera_Domenica.xml`). Non usare Fix 23 come base. Fix 24–28 sono rami falliti; la base a quella data era Fix 33, ora superata dal Fix59.
+- Base storica corretta per U23: `FM27_Italian_Youth_Revolution_16_Supercoppa_Eleggibilita(1).xml`; la variante senza `(1)` non va confusa con quella approvata.
+- Fix 19: ripristino statistiche; Fix 20: regola maggioranza partite prima squadra; Fix 21: prova limite 5 presenze, non definitiva; Fix 22: blocco 3 giorni e domenica sera; Fix 23: lunedì, scartato; Fix 24: prova Date TV Europa League.
+- Verifica effettuata per questo manuale: lettura e parsing dei file Fix 22 e Fix 24, confronto testuale. Fix 24 differisce dal 22 solo per un record TV di 8 righe. I test in gioco sono quelli riferiti dall’autore nella conversazione, non simulazioni eseguite dall’IA.
+- Non cambiare le affiliazioni esistenti per risolvere disponibilità o calendari. Non confondere Squadra B, C e `reserve_type`.
+
+## 21. Under 23: iscrizione e disponibilità nelle competizioni senior
+
+Sintomo storico: se si selezionava la rosa U23, la partita risultava bloccata; non selezionandola si potevano utilizzare tutti. Non risolvere eliminando alla cieca l’iscrizione. La soluzione adottata mantiene la registrazione e rimuove restrizioni incompatibili sulle presenze in prima squadra (5 gare, 50 in massima serie) e sulla registrazione senior dai blocchi di campionato interessati.
+
+Configurazione Fix 22 letta in XML:
+
+| Competizione | Indice | Configurazione da preservare |
+|---|---:|---|
+| Serie A | 1 | `under_22_players_are_always_selected`, rosa 25 |
+| Serie B | 2 | `under_23_players_are_always_selected`, rosa numeri max 99, limiti over esistenti |
+| Serie C | 5 | `under_20_players_are_always_selected`, rosa 25, `domestic_division`, minimo U19 esistente |
+| Coppa Italia Serie C (1301413) | 5 | stesso indice della Serie C |
+| Serie D / Coppa D (43163373) | 21 | registrazione max 99; non confondere con indice 22 |
+
+L’indice 25 contiene `players_registered_for_first_team_in_match_squad_maximum` = 0, ma **non è assegnato alla Coppa C nel Fix 22**. Non ricollegarlo automaticamente. La prova con U23 e Gubbio in campionato/coppa C è stata riferita come riuscita; non equivale a test di tutti i club. Restano da ripetere promozione in B, Milan Futuro/Alessandria in D e Coppa D, Supercoppa C.
+
+## 22. Coppa Primavera — trofeo e finale
+
+File `ita_u20_cup`, DBID 43344160, indice 8. Il trofeo non compariva nei trofei vinti quando la competizione era impostata come coppa giovanile con priorità amichevole. Correzione confermata dall’autore: `type=cup` (non `u20_cup`), `shared_round_data/priority=national_cup_low` (non `friendly`). Non cambiare altre proprietà DB per questo sintomo senza prova.
+
+Finale stgn 20: 2 squadre, 1 partita, `number_legs=1`, nel record `date` impostare `stadium_rules=neutral` e `match_rules=pen` (rigori dopo 90 minuti, niente supplementari). Nel Fix 22: mercoledì 11 aprile template 2001 ore 15:00. Preservare sorteggio e turni precedenti.
+
+## 23. Supercoppa Primavera — primo anno, vincitori e rosa
+
+File `ita_u20_super_cup`, DBID 43344161. Prima stagione 2026/27 il gioco sceglieva Atalanta e Fiorentina senior; la seconda stagione sceglieva correttamente le giovanili (Genoa/Bologna nel test). Fix 15/16: `get_registered_teams` come primo selettore e due record `registered_teams` con `year=2026`:
+
+| Club U20 affiliato | DBID | large |
+|---|---:|---:|
+| Atalanta | 2000778269 | 780708568310576157 |
+| Fiorentina | 2000778259 | 888494517815178259 |
+
+Seguono due `get_last_winner`: competizioni 43344138 e 43344160, `reserve_type_1=18`, `use_higher_team_type=no_fallback`, seeding 0. Per FM28 sostituire anno e vincitori iniziali con quelli corretti del database, non riciclare 2026. `type=cup`, `priority=national_cup_low`, indice dedicato 26, disciplina 4; gara unica, `match_rules=extra_time, pen`, template ven 3 novembre 2000 ore 15:00. Non applicare limite zero registrati senior: aveva reso indisponibili veri U20 (12 conteggiati come senior). La correzione di eleggibilità è stata confermata; trofeo e selezione dinamica su più stagioni vanno ricontrollati.
+
+## 24. Regole giovanili e statistiche — configurazione effettiva Fix 22
+
+Dentro `files/nation/list[@id="fixture_rules"]`, indici 7, 8, 23, 26: `use_squad_numbers=false`, `over_20_players_in_match_squad`, `compare_type=less_than`, `value=0` (convenzione del file: zero fuoriquota). Questa è la configurazione storica: dal Fix 29 l’iscrizione obbligatoria è introdotta con un indice separato 27, senza alterare questi quattro blocchi. Tutti e quattro hanno la regola maggioranza:
+
+```xml
+<list id="squad_selection_eligibility_new">
+    <string value="player_ineligible_for_b_team_if_played_majority_of_games_for_first_team"/>
+    <string value="player_ineligible_for_first_team_or_reserve_youth_within_three_days"/>
+</list>
+```
+
+Il blocco sopra è **solo per indice 7** (Primavera 1/2). Per 8, 23, 26 conservare soltanto la prima stringa. Il nome della prima regola riguarda la Squadra B, non garantisce che operi sulle affiliate di tipo C. Non interpretarla come limite carriera o come 50% delle presenze del giocatore senza test. Percorso editor: Mostra le regole → Italia → Regole 7 → Disponibilità per la selezione della rosa → Restrizioni temporanee. Il comando tre giorni è stato letto da export editor, non inventato.
+
+**Errore da non ripetere:** `players_registered_for_first_team_in_match_squad_maximum=0` nei campionati Primavera faceva sparire le statistiche individuali. Fix 18 (priorità `league_low`) da solo non risolveva; Fix 19, rimozione del limite, ha ripristinato le statistiche. Il limite è assente anche da 8, 23, 26 nel Fix 22. Gli U22 sono automaticamente selezionati in Serie A: la registrazione senior non distingue in modo affidabile un vero Primavera. Il comando `player_ineligible_for_u23_team_if_played_5_games_for_first_team` fu provato nei Fix 17/21, ma non fa parte della configurazione stabile; non è dimostrato che conti l’intera carriera.
+
+## 25. Calendario Primavera — esperimento domenica vs lunedì
+
+Fix 22: `ita_u20_0` e `ita_u20_1`, stage `leag` index 0, `schedule/record`, `start_date` e `end_date` con `day_of_week=sun`; `match_days/record`: `day_of_week=sun`, `time=2045`. Template 22 agosto 2000–8 maggio 2001. Priorità `league_low`. Non cambiare playoff, playout, coppe o Youth League quando si cambia questo calendario. Primavera 1 ha anche stage `pout` index 2; Primavera 2 stage `prom` index 1, due gironi `north_to_south`, 32 squadre. Preservare promozioni/retrocessioni e selettori del file, non appiattirli.
+
+Test riferiti dall’autore:
+
+- Fix 22, 2 dicembre 2026, Alajbegović: 8 presenze Serie A, 1 Primavera, 0 coppa e 0 continentali con U20. Partite Primavera alle 20:45 e statistiche visibili. Carriera iniziata ad agosto inoltrato: confronto con altri test non perfettamente omogeneo.
+- Unica gara U20: domenica 8 novembre contro Inter, voto 8,10; prima squadra aveva il posticipo Juventus–Sassuolo lunedì 9 novembre ore 19:00, dopo OFI del giovedì 5. Non è stato accertato se fosse convocato anche il lunedì.
+- Fix 23 (lunedì 12:00) scartato: 6 presenze in Primavera; ha giocato in prima squadra il 18 ottobre e in Primavera il 19 ottobre. Il blocco tre giorni non ha impedito questo caso. Ipotesi dell’autore: reset settimanale al lunedì; **non dimostrata**. Non proporre ancora il lunedì come soluzione senza nuove prove.
+- Camarda: se trattenuto in panchina senior, il gioco può non farlo scendere in Primavera; comportamento osservato, non necessariamente un errore XML.
+- Youth League: sei date fase campionato già mercoledì nel Fix 22. L’esperimento Fix 23 mirava anche a fissare il mercoledì; non riportare automaticamente le modifiche a percorso campioni/knockout, né eliminare righe senza confrontare i sei appuntamenti reali. Il Fix 22 è stato ripristinato integralmente.
+
+## 26. Fix 24 — posticipi Serie A dopo Europa League/Conference League (SCARTATO)
+
+Problema residuo: se la prima squadra gioca lunedì, il giovane può disputare Primavera domenica. Obiettivo: conservare la domenica 20:45, anticipare le gare senior delle squadre europee, mantenere i posticipi delle altre quando possibile.
+
+Percorso editor: Serie A → Fasi → Fase 0 → Calendario del campionato → Date TV → Tipo di gara (non Tipo di TV). Menu mostra `Squadre Europa League (soltanto)`, `Europa League Teams Ignoring Clashes`, `Squadre campionato europeo`. Il primo è stato esportato con enum `uefa_cup_teams_only`. Copertura Conference League non confermata. Date TV speciali riguardano festività: lasciate invariate.
+
+Fix 24 effettivo, inserito dopo la quarta regola TV e prima delle due regole lunedì, nella lista `tv_dates`:
+
+```xml
+<record>
+    <integer id="number_matches" value="4"/>
+    <string id="tv_type" value="satellite"/>
+    <string id="matches_type" value="uefa_cup_teams_only"/>
+    <string id="day_of_week" value="sun"/>
+    <string id="new_day_of_week" value="sun"/>
+    <string id="new_time" value="1800"/>
+</record>
+```
+
+**Anomalia da verificare:** nel Fix 24 effettivo `new_time` è un tag `string`, mentre i record TV vicini usano `integer`. Il parsing XML riesce ma non dimostra che l’editor accetti il tipo. Riesportare dalla UI e verificare; non promuovere questo ramo a release prima del test. La nuova riga aggiunge quattro partite potenziali, non quattro squadre e non una garanzia di esclusione dai posticipi. Verificare che non sottragga partite alle altre fasce o alteri distribuzione TV.
+
+Regole lunedì originali, lasciate invariate: `matches_type=shared`, `number_matches=1`, `new_day_of_week=mon`, `new_time=2030`, `backup_day_of_week=sun`; indici 0–2 (backup 2030) e 3–36 (backup 1500). Se il filtro selettivo non funziona, provare separatamente a cambiare il nuovo giorno delle due regole a domenica (interessa tutti i club), oppure indagare `min_clash_days`/regole recuperi e periodi pausa. Queste alternative sono state poi provate senza successo (vedere §28). Non eliminare posticipi globalmente senza consenso.
+
+Test richiesto: nuova carriera, controllare date di almeno una squadra Europa League e una Conference League, più una senza coppe; confrontare convocazioni U20, recuperi, 38 giornate A, statistiche. Se fallisce, tornare al Fix 22.
+
+## 27. Pubblicazione e checklist FM28
+
+Steam FM27: appid `4530370`, publishedfileid `3847441908`; `Aggiorna_FM27_Fix33.vdf` è il riferimento corrente per il commento (vedere §30). Il VDF punta alla cartella contenuti locale dell’autore: aggiornare il percorso sul PC reale e includere il `.fmf` verificato, non solo XML. Non riusare appid/item FM27 per FM28 senza verifica. Non dichiarare pubblicato un file senza conferma Steam.
+
+Sequenza FM28:
+
+1. Esportare regole vanilla Italia e competizioni europee, conservare backup. Importare il Fix59 (o una release successiva effettivamente approvata) solo se l’editor nuovo lo supporta; altrimenti riprodurre le modifiche per blocchi. Non riusare numeri di build o unique alla cieca.
+2. Ricostruire mappa ID di affiliate U20/U23, competizioni, registrazioni e affiliazioni; conservare livelli della piramide. Rilevare da editor le enum e i tipi dei campi modificando una sola voce per export e confrontando il diff.
+3. Riprodurre Primavera 1/2, playoff e playout, regole rosa 7/8/23/26/27, Coppa e Supercoppa, Viareggio, YL unificata. Aggiornare vincitori iniziali Supercoppa e posti europei. Replicare registrazione U23 C/B senza riattivare limiti falliti.
+4. Preservare domenica 20:45, registrazione 27 e torneo estivo a 8 giornate. Non riportare i Fix 23–28 falliti.
+5. Verificare sintassi XML, diff mirato, Verifica regole editor e salvare `.fmf`; nuova carriera da inizio stagione. Testare fino ad almeno due cambi stagione, compreso calendario e qualificazioni YL fino alla finale.
+6. Matrice di test: U23 selezionabile e giocabile C/B e relative coppe; club normali Gubbio/Alessandria e Milan Futuro o equivalenti; Primavera 1/2 giocabili con zero fuoriquota e statistiche; Coppa finale unica/trofeo; Supercoppa U20 primo e secondo anno/trofeo; Viareggio sorteggio e finale; YL 26 + campioni → 32 → 16 → 8 → finale; torneo estivo annuale (8 giornate, 4 casa/4 trasferta), amichevoli autonome residue, confronto presenze senior/giovanili; nessun crash. Registrare date, club, esito e file esatto. Pubblicare solo dopo verifica.
+
+Il manuale è una memoria tecnica da allegare insieme all’XML stabile e all’eventuale ramo sperimentale quando si inizierà FM28: non sostituisce i file sorgente né dimostra compatibilità con la futura versione.
+
+
+## 28. Fix 24–28 — tentativi scartati e motivo
+
+Tutti i test seguenti sono riferiti dall’autore; non sono verifiche indipendenti del motore FM.
+
+| Fix | Intervento | Esito |
+|---|---|---|
+| 24 | Date TV, filtro `uefa_cup_teams_only` | Posticipi lunedì ancora presenti |
+| 25 | Due regole TV lunedì spostate a domenica | Posticipi lunedì ancora presenti |
+| 26 | `day_order_for_moved_fixtures`, giorni preferiti per recuperi | Posticipo Juventus–Lecce 26 ottobre ancora presente |
+| 27 | `valid_fixture_dates`, domenica/mercoledì/venerdì/sabato | Lunedì ancora presente |
+| 28 | `max_matches_on_day`: `number_matches=0`, `day_of_week=mon` | Non funziona |
+
+Non attribuire con certezza i posticipi a regole hardcoded. Il ramo calendario è stato abbandonato: Fix 29 riparte dalla configurazione precedente stabile, senza cercare di eliminare i lunedì della Serie A.
+
+## 29. Fix 29 — registrazione Primavera: soluzione confermata
+
+Nuovo record all’indice zero-based **27** nella lista `files/nation/fixture_rules`. Non inserire record in mezzo alla lista. Le competizioni `ita_u20_0` (43344138) e `ita_u20_1` (43344139) usano 27: nel Fix 33 rispettivamente tre e due riferimenti, comprese le fasi. Il torneo estivo usa anch’esso 27. Non applicarlo indiscriminatamente alle coppe esistenti.
+
+Configurazione esatta letta dal Fix 33:
+
+```xml
+<record>
+					<string id="name" value="Primavera U20 - registration (U18 exempt)"/>
+					<boolean id="use_squad_numbers" value="true"/>
+					<list id="squad_selection_rules">
+						<record>
+							<string id="type" value="over_20_players_in_match_squad"/>
+							<string id="compare_type" value="less_than"/>
+							<integer id="value" value="0"/>
+						</record>
+					</list>
+					<record id="squad_number_registration_periods">
+						<unsigned id="id" value="1936618096"/>
+						<integer id="squad_numbers_date_ranges_for_transfer_windows" value="2"/>
+						<record id="squad_numbers_start_date_auto">
+							<unsigned id="id" value="1936614497"/>
+							<integer id="max_squad_size" value="25"/>
+							<string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
+						</record>
+					</record>
+					<string id="squad_selection_value" value="domestic_division"/>
+					<boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
+					<list id="squad_selection_eligibility_new">
+						<string value="player_ineligible_for_b_team_if_played_majority_of_games_for_first_team"/>
+						<string value="player_ineligible_for_first_team_or_reserve_youth_within_three_days"/>
+						<string value="under_18_players_are_always_selected"/>
+					</list>
+				</record>
+```
+
+Test 31/12/2026: Alajbegović, Juventus, 16 presenze in Serie A, zero in Primavera 1, una amichevole U20. Le statistiche individuali sono presenti. Il problema residuo è l’amichevole autonoma, non la registrazione di campionato. Non reintrodurre il limite zero registrati prima squadra, già responsabile della scomparsa delle statistiche.
+
+## 30. Fix 30–33 — Torneo Amichevole Estivo Primavera (storico, superato dalle sezioni 33–34)
+
+**Versione approvata all’epoca: Fix 33.** Fix 30 (52 squadre, 13 gironi) superato; Fix 31 (20 squadre, sei gare) non visibile in gioco. Fix 32: copia della fase campionato Youth League, collegamento alla lista `competitions` nazionale, sei gare effettivamente disputate; rimanevano due amichevoli autonome il 1 e 8 agosto 2026. Fix 33: otto gare, rimozione nome fase «Percorso Campionato», autore conferma «Funziona perfetto». Non dedurre da questo che ogni club e ogni stagione siano già stati testati.
+
+### Oggetto e collegamenti da preservare
+
+- Nome lungo e corto: `Torneo Amichevole Estivo Primavera`; abbreviazione `TEP`.
+- `large=390027300027300027` è l'identificativo custom effettivamente presente nel Fix 33, originariamente generato per il test; non è un DBID ufficiale SI. Non inventare un equivalente per FM28.
+- `rule_group/cup_comps`: record con `large competition`, `use_game_rules=active_comp`, `type=friendly`, lista `match_fixture_rules` vuota.
+- `files/nation/competitions`: record con `large competition=390027300027300027`. **Non dimenticare questo collegamento**: assente nel Fix 31, aggiunto nel Fix 32 riuscito.
+- `files` record `file=ita_u20_summer_friendly`, `file_type=comp`, `competition` con integer id 1668246896 e large sopra; `type=friendly`, `comp_inactive=false`, `fixture_rules_index=27`, `version=999`, `year=2000`, `year_interval=1`, `base_year=2000`, `level=0` (non è una nuova divisione della piramide), `is_league_fixtures=false`.
+- `db_changes`: sei record finali del Fix 33 (DBCI 9703000–9703005). Il primo usa table 55, property 1094992978, record new_value con table 25 e dcty 0; i restanti table 25, nome 1668178285, nome corto 1668509293, abbreviazione 1664314478, nazione 1668183145 (776), contents 1667462249 (DBID 3). Conservare la struttura esatta dal file, non sostituire con una ricetta COPY generica; non inventare DBID per l'oggetto.
+
+### Fase unica
+
+`stages/record`: `id=leag`, `index=0`, `type=league`, `number_teams=20`, `number_rounds=0`, `priority=friendly`, `fixture_order=straight`, `subs_rules=five_from_twelve_max_three_stoppages`. Nessun `stgn` di percorso, nessuna fase successiva. `teams/record`: `id=get_division_teams`, competition integer 43344138 (Primavera 1, non Serie A e non Primavera 2). `custom_fixture_plan`: otto record da 20 campi t001–t020, valore avversario con segno opposto nella riga reciproca. `extra_league_games`: stage 0, minimum_matches=8, maximum_matches=8. `league_rules=allow_random_team_order_for_custom_fixture_plan, allow_random_row_order_for_custom_fixture_plan`; `top_team_are_champions=true`. Copiare la matrice originale; verificare reciprocità, nessun avversario ripetuto e quattro valori positivi/quattro negativi per squadra. Parsing e verifica strutturale del Fix 33 per questo manuale: 8 righe, 8 avversari distinti per ciascuna squadra, 4 positivi per squadra; 80 incontri complessivi.
+
+### Calendario ricorrente: valori XML, non date assolute di gioco
+
+| Riga | Giorno | Giorno/mese template | Ora |
+|---|---|---|---|
+| 1 | sun | 19 lug 2000 | 18:00 |
+| 2 | wed | 22 lug 2000 | 18:00 |
+| 3 | sun | 26 lug 2000 | 18:00 |
+| 4 | wed | 29 lug 2000 | 18:00 |
+| 5 | sun | 2 ago 2000 | 18:00 |
+| 6 | wed | 5 ago 2000 | 18:00 |
+| 7 | sat | 8 ago 2000 | 15:00 |
+| 8 | sat | 15 ago 2000 | 15:00 |
+
+`setup_date` 5 luglio 2000; `draw_date` mer 15 luglio 2000 ore 16:45; `date_range` lug–ago, offset 0; `season_update_day` 13 giugno; `min_clash_days=2`; age check 1 gennaio con offset 1. Nel Fix 32 il calendario reale 2026 era 12, 15, 19, 22, 26, 29 luglio; le due amichevoli autonome erano 1 e 8 agosto. I template non corrispondono letteralmente alle date di gioco: non correggerli solo sulla base del calendario civile. Il Fix 33 è stato confermato funzionante, ma non abbiamo uno screenshot delle otto date reali di tutte le stagioni.
+
+### Pubblicazione Fix 33
+
+VDF `Aggiorna_FM27_Fix33.vdf`, appid 4530370, publishedfileid 3847441908, contentfolder locale `C:\Users\matte\Desktop\FM27_Mod`. Nota di rilascio effettiva:
+
+> Added squad registration for Primavera 1 and 2, with U18 players exempt and no overage players allowed. Introduced the Torneo Amichevole Estivo Primavera, an annual preseason friendly league for all 20 Primavera 1 teams, featuring eight matches per club (four home and four away). These changes reduce unwanted first-team player appearances in U20 matches while preserving individual player statistics.
+
+Il VDF è stato preparato, pubblicazione effettiva non confermata. Salvare FMF verificato nella cartella contenuti e usare il BAT abituale. Per il porting futuro allegare questo manuale e il Fix59 completo (o una release successiva approvata); verificare più stagioni, registrazione prima delle gare estive, assenza di amichevoli autonome indesiderate e statistiche di giocatori senior e U20. Non modificare la Primavera 2 per estendere il torneo senza richiesta.
+
+---
+
+## 31. Fix59 — registrazione UEFA Youth League: soluzione confermata dall'autore
+
+**Aggiornamento 01/12/2026.** Obiettivo: lista Youth League indipendente da Primavera e prima squadra, per evitare presenze dei giovani ormai stabilmente utilizzati in Serie A. Risultato riferito dall'autore: «Funziona, nessuna presenza per l'esterno della Juventus». Il riferimento stabile è Fix59; non abbiamo una verifica autonoma nel motore FM né una conferma di tutte le stagioni/club o uno screenshot che documenti ogni schermata di registrazione. Conservare il file esatto.
+
+### Ricetta effettiva del Fix59 (non tornare all'indice 23)
+
+- Individuare `files/record[string[@id="file" and @value="youth_league"]]` e controllare `competition=214404`, `type=club_champions_cup`. La lista delle regole della nazione resta a 28 record zero-based; 23 è un residuo **non utilizzato**, non va assegnato alla Youth League. Non modificare la piramide Italia, le affiliazioni o le regole Primavera.
+- Nel record della competizione: **`record id="fixture_rules"` incorporato direttamente**, con `unsigned id="id" value="1719169644"` (identificatore di tipo record `fxrl`), `use_squad_numbers=true`, giocatori con contratto giovanile ammessi, `squad_selection_value=custom_competition`, `store_has_been_registered_for_players=true`. Non impostare `fixture_rules_index` né `use_default_fixture_rules=true` sul record. I tre stage non hanno un indice alternativo. Non aggiungere un gruppo continentale separato.
+- Limite in rosa partita: `over_20_players_in_match_squad`, `less_than`, valore 0. Limite lista 25 (nel blocco regole, in ciascuna finestra, e `integer id="max_squad_size" value="25"` nel record comp). `under_18_players_are_always_selected` è l'unico elemento della lista `squad_selection_eligibility_new` della Youth League nel Fix59; non ripristinare per automatismo i due vincoli della prima squadra rimossi nel Fix56. Quelli della Primavera restano intatti.
+- Finestre ricorrenti template: 10 luglio 2000 – 7 settembre 2000; 11 dicembre 2000 – 5 febbraio 2001. I campi `day_of_week=mon` sono quelli del file verificato dall'autore: non presumere che i giorni assoluti in tutte le stagioni coincidano con il template. Prima finestra: `do_not_send_news_on_start_day`, avviso 7 giorni. Conservare questi campi durante il porting salvo test specifici.
+- **La modifica decisiva tra Fix58 e Fix59 è la rimozione del record `setup_date` della sola Youth League**, che forzava il 5 luglio. Il Fix58 era arrivato al 5/7/2027 e segnalava che la competizione non era ancora impostata alla data di selezione rosa. Non impostare nuovamente quel giorno per cercare di anticipare la registrazione. Lasciare automatica la data di creazione; `draw_date` della fase 0 rimane 8 luglio 2000 ore 16:45, prima gara template 9 settembre nella configurazione che aveva causato il test 2026. `season_update_day` della competizione 13 giugno, `date_range` giugno anno 0 → giugno anno 1, `age_check_date` 1 gennaio con offset 1. Le date non sono universali: ricavare il comportamento dalla nuova versione.
+- Partecipanti ripristinate al formato originale; quattro italiane nel percorso lega (26 totali) e una italiana nel percorso campioni. Fase 1 con 20→40→20 squadre nei tre turni (`number_extra_teams` 20,30,0), 10 vincitrici; fase 2 da 32 (22+10). Non usare soltanto squadre inglesi: test Fix55 scartato.
+
+### Blocco effettivo di registrazione Fix59
+
+Da leggere insieme all'intero record comp originale, non importare questo frammento come file autonomo. Il blocco qui sotto è estratto dall'XML; la formattazione è normalizzata per lettura.
+
+```xml
+<record id="fixture_rules">
+  <unsigned id="id" value="1719169644"/>
+  <boolean id="use_squad_numbers" value="true"/>
+  <boolean id="youth_contract_players_can_play_in_competitive_fixtures" value="true"/>
+  <list id="squad_selection_rules">
+    <record>
+      <string id="type" value="over_20_players_in_match_squad"/>
+      <string id="compare_type" value="less_than"/>
+      <integer id="value" value="0"/>
+    </record>
+    <record>
+      <string id="type" value="max_squad_size"/>
+      <string id="compare_type" value="less_than"/>
+      <integer id="value" value="25"/>
+    </record>
+  </list>
+  <record id="squad_number_registration_periods">
+    <list id="squad_numbers_date_range">
+      <record>
+        <integer id="max_squad_size" value="25"/>
+        <record id="squad_numbers_date_range_start_date">
+          <string id="day_of_week" value="mon"/>
+          <integer id="day_of_month" value="10"/>
+          <string id="month" value="jul"/>
+          <integer id="year" value="2000"/>
+        </record>
+        <record id="squad_numbers_date_range_end_date">
+          <string id="day_of_week" value="mon"/>
+          <integer id="day_of_month" value="7"/>
+          <string id="month" value="sep"/>
+          <integer id="year" value="2000"/>
+        </record>
+        <list id="squad_selection_rules"/>
+        <string id="squad_number_flags" value="do_not_send_news_on_start_day"/>
+        <integer id="number_days_warning" value="7"/>
+      </record>
+      <record>
+        <integer id="max_squad_size" value="25"/>
+        <record id="squad_numbers_date_range_start_date">
+          <string id="day_of_week" value="mon"/>
+          <integer id="day_of_month" value="11"/>
+          <string id="month" value="dec"/>
+          <integer id="year" value="2000"/>
+        </record>
+        <record id="squad_numbers_date_range_end_date">
+          <string id="day_of_week" value="mon"/>
+          <integer id="day_of_month" value="5"/>
+          <string id="month" value="feb"/>
+          <integer id="year" value="2001"/>
+        </record>
+        <list id="squad_selection_rules"/>
+      </record>
+    </list>
+  </record>
+  <string id="squad_selection_value" value="custom_competition"/>
+  <boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
+  <list id="squad_selection_eligibility_new">
+    <string value="under_18_players_are_always_selected"/>
+  </list>
+  <boolean id="store_has_been_registered_for_players" value="true"/>
+</record>
+```
+
+Subito fuori dal record `fixture_rules` è presente `<integer id="max_squad_size" value="25"/>`. Non aggiungere un secondo record `fixture_rules` o un indice esterno concorrente.
+
+## 32. Cronologia diagnosi 34–59: cosa non ripetere
+
+| Fix | Intervento / esito osservato o riferito |
+|---|---|
+| 34–40 | Primi tentativi di registrazione Youth League: indice nazionale 23, assegnazioni di fase, finestre e inizializzazione. Non ottenuta lista indipendente funzionante. |
+| 35–36 | Riduzione/riprogrammazione del torneo estivo a 6 giornate (20 luglio–8 agosto); questa è la configurazione presente nel Fix59. Non ripristinare le otto giornate del Fix33 automaticamente. |
+| 41–44 | Valori `european_squad`, `domestic_cup`, `custom_competition` e regole incorporate: conflitti o registrazione non ottenuta. Configurazioni differenti dal blocco finale. |
+| 45–46 | Riferimenti ConIFA e Worldwide: finestre interne; Fix46 anticipa `setup_date` al 5 luglio e `draw_date` al giorno 8; rimuove le due dipendenze UCL stage 2. Il sorteggio avviene ma la registrazione non compare. |
+| 47–49 | Prove con gruppo continentale e indice 4, regole nazionali e continentali unite/separate. Verifiche incomplete/bloccate, file Europa separato con squadre mancanti. Non è stato necessario adottare questa architettura. La numerazione Fix49 è stata riutilizzata: identificare il contenuto, non soltanto il numero. |
+| 50 | Blocco incorporato con identificatore `fxrl` e rimozione `fixture_rules_index=-1`. Errore `has no squad selected` il 9/9/2026. |
+| 51 | Scadenza prima finestra anticipata al 7 settembre; stesso errore. La data è rimasta nel Fix59 ma da sola non risolve. |
+| 52 | `use_squad_numbers=true` e ammissione contratti giovanili. |
+| 53–54 | Test rimozione esenzione U18 / limiti età. Non conservati: l'obiettivo resta U20 con U18 esenti. |
+| 55 | Sostituzione partecipanti straniere con inglesi, conservando le italiane. Stesso errore, poi sul Como U20: non dimostra che ogni club abbia una rosa valida, ma rende poco plausibile una causa limitata ai piccoli club esteri. Modifica annullata. |
+| 56 | Ripristino partecipanti originali e rimozione dei due vincoli su presenze prima squadra dalla sola Youth League. Stesso errore. |
+| 57 | `european_squad` nel blocco interno: conflitto del valore selezione rosa con altre regole in Europa. Non cambiare Champions/Europa/Conference per aggirarlo. |
+| 58 | `custom_competition` nel blocco interno: errore nuovo il 5/7/2027, competizione non ancora impostata alla data selezione rosa. |
+| **59** | **Rimuove soltanto `setup_date` della Youth League. L'autore riferisce che funziona e il giocatore senior della Juventus non ha presenze giovanili.** |
+
+Non attribuire il risultato a una sola impostazione indipendentemente da tutte le altre: il Fix59 conserva la combinazione di correzioni precedenti. Il confronto Fix58→59 isola l'ultima modifica, non prova che sia sufficiente applicarla al Fix33 o alla vanilla.
+
+Riferimenti tecnici consultati durante la ricerca: `Worldwide Champions League.xml` (liste e finestre personalizzate); `UEFA REBOOTED - 80s style continental competitions v2.xml` (regole incorporate); `MC - 2026 Start Date - European Competitions.xml` (indice UEFA predefinito, non una lista Youth League personalizzata). Non copiarne automaticamente regole, date, nazioni o ID. Le guide su fusione di regole nazionali e continentali in file multipli non sono la soluzione adottata: il Fix59 mantiene il file unico.
+
+## 33. Torneo Amichevole Estivo Primavera: stato effettivo Fix59
+
+- `file=ita_u20_summer_friendly`, `file_type=comp`, `type=friendly_comp`, `level=0`, `comp_inactive=false`. Nel record comp, nella lista `nation.competitions` e nel `rule_group/cup_comps` il riferimento large è **390027300705310416**; nei record di creazione/rename del `db_changes` rimane **390027300027300027**. Non correggere questa differenza per supposizione: è presente nell'XML base. Verificare i riferimenti effettivi/ID assegnati dall'Editor nella nuova edizione. Il record `rule_group/cup_comps` ha `type=friendly`, distinto da `friendly_comp` nel record avanzato.
+- Solo 20 squadre da Primavera 1 `get_division_teams` su 43344138. Stage `leag` 0, `number_rounds=0`, `extra_league_games` min/max 6. Matrice `custom_fixture_plan` 6 righe x 20 colonne, da preservare.
+- Date fisse template, ore 18:00: **20, 24, 28 luglio; 1, 5, 8 agosto**. `setup_date` 5 luglio 2000; sorteggio mer 15 luglio 2000 ore 16:45; `season_update_day` 13 giugno. Non modificare il calendario se non richiesto.
+- Fix59 usa ancora `fixture_rules_index=27` del campionato Primavera; non è una lista separata per il torneo. La registrazione Primavera è la configurazione confermata dal Fix29.
+- Il **Torneo di Viareggio** è un'altra competizione: `file=coppa_internazionale`, DBID 43131832, regola 24. Nel Fix59 la regola 24 è `Viareggio U18`, `over_18_players_in_match_squad` valore 1. L'autore il 01/12/2026 precisa: non è giocabile e partecipano le Under18; **non aggiungere una lista dedicata al Viareggio**. Non cambiare questa regola nemmeno per uniformare l'età con la Primavera.
+
+## 34. Fix60 — lista indipendente per il solo torneo estivo (release approvata dall’autore)
+
+File: `FM27_Italian_Youth_Revolution_60_Registrazione_Torneo_Estivo.xml`.
+
+Il Fix60 sostituisce la singola riga `fixture_rules_index=27` nel record `ita_u20_summer_friendly` con un blocco incorporato ispirato al Fix59 e `max_squad_size=25` a livello comp. Conserva il tipo amichevole, calendario, sorteggio, 20 club, sei gare, tutti i record della Youth League e del Viareggio e l'intero database. Non usare le eventuali varianti 60A/60B; in particolare nessuna lista al Viareggio. Il Fix59 rimane il rollback.
+
+Scelte di test: finestra 16–19 luglio (dopo il sorteggio nominale del 15 e prima della prima partita del 20), senza `day_of_week` per non traslare le date, avviso 3 giorni, numeri liberi e svincolati registrabili come indice 27. I due vincoli di idoneità della prima squadra e l'esenzione U18 sono mantenuti dal precedente indice 27 del torneo, non copiati dalla Youth League dove i primi due sono stati rimossi. L’autore ha approvato il Fix60 come ultima versione. Nelle edizioni future verificare nuovamente che `friendly_comp` applichi la registrazione e distinguere le partite del torneo dalle altre amichevoli autonome. Il `setup_date` del torneo resta 5 luglio: se ricompare l'errore di inizializzazione osservato sul Fix58, confrontare con il Fix59 e investigare questo campo **solo nel torneo** prima di modificare altre cose.
+
+Blocco effettivo del Fix60:
+
+```xml
+<record id="fixture_rules">
+  <unsigned id="id" value="1719169644"/>
+  <boolean id="use_squad_numbers" value="true"/>
+  <boolean id="youth_contract_players_can_play_in_competitive_fixtures" value="true"/>
+  <list id="squad_selection_rules">
+    <record>
+      <string id="type" value="over_20_players_in_match_squad"/>
+      <string id="compare_type" value="less_than"/>
+      <integer id="value" value="0"/>
+    </record>
+    <record>
+      <string id="type" value="max_squad_size"/>
+      <string id="compare_type" value="less_than"/>
+      <integer id="value" value="25"/>
+    </record>
+  </list>
+  <record id="squad_number_registration_periods">
+    <list id="squad_numbers_date_range">
+      <record>
+        <integer id="max_squad_size" value="25"/>
+        <record id="squad_numbers_date_range_start_date">
+          <integer id="day_of_month" value="16"/>
+          <string id="month" value="jul"/>
+          <integer id="year" value="2000"/>
+        </record>
+        <record id="squad_numbers_date_range_end_date">
+          <integer id="day_of_month" value="19"/>
+          <string id="month" value="jul"/>
+          <integer id="year" value="2000"/>
+        </record>
+        <list id="squad_selection_rules"/>
+        <string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
+        <integer id="number_days_warning" value="3"/>
+      </record>
+    </list>
+  </record>
+  <string id="squad_selection_value" value="custom_competition"/>
+  <boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
+  <list id="squad_selection_eligibility_new">
+    <string value="player_ineligible_for_b_team_if_played_majority_of_games_for_first_team"/>
+    <string value="player_ineligible_for_first_team_or_reserve_youth_within_three_days"/>
+    <string value="under_18_players_are_always_selected"/>
+  </list>
+  <boolean id="store_has_been_registered_for_players" value="true"/>
+</record>
+```
+
+Dopo il blocco: `<integer id="max_squad_size" value="25"/>`. Validazione effettuata: parsing XML, confronto byte per byte fuori dalla riga sostituita, stessa struttura fasi torneo, stessi record Youth League, Viareggio, Primavera 1/2, rule_group, db_changes; UTF-8/CRLF/tab. Non equivale a una verifica autonoma dell’Editor o del gioco. L’autore ha successivamente confermato la scelta del Fix60 per la pubblicazione.
+
+## 35. Porting FM28 e successivi: procedura di verifica
+
+1. Salvare questo manuale insieme all'XML canonico Fix60; recuperare il Fix59 dallo storico quando necessario. Esportare le regole vanilla della nuova versione. Prima verificare ID reali, tipi comp, tipi squadra, indici locali e campi disponibili nell'Editor. Non dare per garantita compatibilità XML/FM27→FM28.
+2. Riprodurre il progetto per blocchi: U23 senior, Primavera 1/2 e indice nazionale 27 (o equivalente), coppe giovanili, Viareggio, Youth League, torneo estivo. Verificare prima la base italiana e poi l'intero file. Non rimuovere i record vuoti nelle liste indicizzate; non modificare altre coppe UEFA. Usare il file unico come riferimento, non concatenare XML nazionali e continentali a mano.
+3. Per la Youth League mantenere le tre fasi e le qualificazioni interne; preservare la registrazione `custom_competition` incorporata con identificatore del record riconosciuto dalla nuova build. Non imporre `setup_date` del 5 luglio. Verificare che il primo turno abbia una rosa selezionata e il passaggio al luglio successivo avvenga senza errore.
+4. Importare XML, verificare regole con l'Editor; solo l'Editor può scrivere lo stato `verf`. Salvare FMF, avviare nuova carriera (non un save precedente). Testare più stagioni e soprattutto il 9 settembre e il passaggio alla stagione successiva. Controllare calendario, risultati, statistiche, partecipanti, schermate di registrazione e possibilità di usare giocatori U18 esenti, con attenzione a un giocatore U19/U20 stabilmente in prima squadra. Confermare che i giovani legittimamente registrati disputino le gare, non soltanto che un senior abbia zero presenze.
+5. Test specifico Fix60: verificare apertura/chiusura effettiva della lista del torneo prima della prima giornata estiva, 6 partite per club, limite 25, esenzione U18, indipendenza dalla Primavera e dalla Youth League, disponibilità in campo dei giocatori con contratto giovanile. Verificare eventuali amichevoli autonome separate dal torneo: una lista del torneo non controlla necessariamente quelle gare. Se il tipo `friendly_comp` non applica la registrazione, ripristinare Fix59; non trasformare il torneo in competizione ufficiale senza autorizzazione dell'autore. Lasciare il Viareggio invariato.
+6. Dopo ogni test annotare nome esatto del file, modifica XML minima, messaggio/data/club dell'errore, screenshot, stagione, esito Editor e in carriera. Se fallisce, ripartire dall'ultimo file stabile e modificare una sola variabile o un blocco motivato. Aggiornare questo manuale e l'identificazione della release soltanto dopo esito positivo.
+
+### Identificazione dei file archiviati
+
+| File | SHA-256 |
+|---|---|
+| `FM27_Italian_Youth_Revolution_59_Test_Data_Creazione_Automatica.xml` | `2b7add1c6927d9475b1ee4e6762fd460df2ca476386446a6236a74858379d3ed` |
+| `FM27_Italian_Youth_Revolution_60_Registrazione_Torneo_Estivo.xml` | `6f6801cab71879f7bfd0ca966b3d7d4253f660cb3897a67eb118aae026dae75b` |
+
+Stato: Fix60 scelto e approvato dall'autore per il rilascio; Fix59 riferimento storico. Ultimo aggiornamento 1 dicembre 2026.
+
+
+## 36. Cartella FM, GitHub e pubblicazione Fix60
+
+- Cartella di lavoro locale: `Desktop\FM`, non `Desktop\FM27_Mod`. Repository: https://github.com/Matt7046/fm27-italian-youth-revolution. Conservare `.git`, mantenere un solo XML canonico e salvare le revisioni con commit Git. Il ramo remoto, al momento del controllo, risulta aggiornato al commit `bca84a0ed3185738ad2d319e5edfca89b0246b67` del 28/11/2026; il contenuto locale non e' stato ispezionato.
+- Fix60 definitivo per scelta dell'autore: rinominare l'XML senza cambiarne i byte. Il Fix59 resta il riferimento di rollback. Il manuale non impone di ricreare file intermedi nel repo.
+- `RELEASE_NOTES.md`: note in italiano e inglese. `Aggiorna_FM27.vdf`: aggiorna lo stesso articolo Steam (appid 4530370, publishedfileid 3847441908, da riconfermare in caso di cambio versione del gioco). Il percorso contenuti e' `Desktop\FM\Workshop`, non l'intero repository. Pubblicare solo l'FMF definitivo generato dal pre-game editor; non includere `.git`, sorgenti, manuali o file di test nel payload Workshop.
+- Il VDF riprende il profilo Windows del precedente VDF (`C:\Users\matte\Desktop`); verificare il percorso effettivo prima della pubblicazione. Non rimuovere la vecchia cartella finche' non sono stati conservati gli eventuali file utili non tracciati da Git, soprattutto gli FMF.
+- Non dichiarare effettuati push, pubblicazioni o salvataggi nel PC senza riscontro effettivo. Il pacchetto preparato il 01/12/2026 contiene l'XML Fix60 rinominato, questo manuale, note e VDF; non un FMF verificato.

@@ -1,0 +1,41 @@
+# FM27 – Italian Youth Revolution | Fix60
+
+Release date: 1 December 2026
+
+## English
+
+### What's new
+
+- Added independent squad registration for the UEFA Youth League and the Torneo Amichevole Estivo Primavera.
+- Both competitions use a maximum of 25 registered players, with U18 players exempt and U20 eligibility rules.
+- Fixed the Youth League squad-selection initialization issue by allowing the competition to set up automatically.
+- The summer tournament retains 20 Primavera 1 teams and six preseason matches per club (three home and three away). Registration is scheduled for 16–19 July, before the first match on 20 July (calendar template).
+- Primavera 1 and Primavera 2 squad registration remains intact. Viareggio remains unchanged as an U18 tournament without a separate registration list.
+- Includes the existing playable Italian U23 and U20 teams, Primavera 1 (20 teams), Primavera 2 (32 teams), and the unified UEFA Youth League format.
+
+### Installation
+
+Use the FM27 Editor to verify the canonical XML and save it as an FMF file. Enable the resulting FMF in a new career. Do not load multiple versions of the mod simultaneously. If using Steam Workshop, subscribe to the updated item and start a new career. Compatibility with other competition-rule mods is not guaranteed.
+
+## Italiano
+
+### Novità
+
+- Registrazione separata per UEFA Youth League e Torneo Amichevole Estivo Primavera.
+- Massimo 25 giocatori registrati, Under 18 esenti e limite Under 20.
+- Corretta l'inizializzazione della selezione rosa della Youth League lasciando automatica la data di creazione della competizione.
+- Il torneo estivo mantiene 20 squadre di Primavera 1 e sei partite per club (tre in casa e tre in trasferta). Finestra di registrazione dal 16 al 19 luglio, prima giornata il 20 luglio (date template).
+- Invariate le registrazioni Primavera 1 e 2 e il Viareggio Under 18, senza nuova lista dedicata.
+- Confermate le Under 23 e Under 20 italiane giocabili, Primavera 1 da 20 squadre, Primavera 2 da 32 e Youth League con i percorsi unificati.
+
+### Installazione
+
+Verificare il file XML canonico nel pre-game editor di FM27 e salvarlo in formato FMF. Attivare il relativo FMF in una nuova carriera. Non caricare più versioni della mod contemporaneamente. Su Steam Workshop, utilizzare l'articolo aggiornato e avviare una nuova carriera. La compatibilità con altre mod delle regole delle competizioni non è garantita.
+
+---
+
+## Release preparation (internal) / Preparazione del rilascio
+
+- Fix60 selected and approved for release by the author; XML parsing and comparison against Fix59 completed. Independent game-engine validation was not performed here.
+- Canonical XML SHA-256: 6f6801cab71879f7bfd0ca966b3d7d4253f660cb3897a67eb118aae026dae75b
+- Generate the final FMF with the FM27 Editor and place only that FMF in `Desktop\FM\Workshop` before updating Steam.

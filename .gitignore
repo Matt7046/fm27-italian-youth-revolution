@@ -6,8 +6,13 @@ Desktop.ini
 *.bak
 _tmp_*.ps1
 
-# FM binary / generated
+# FM binary / generated: track only the release FMF
 *.fmf
+!/Workshop/*.fmf
+
+# SteamCMD runtime (never commit)
+/STEAM CMD/
+/steamcmd/
 
 # Do not reintroduce scratch rules files
 test.xml
