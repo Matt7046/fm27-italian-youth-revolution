@@ -29,10 +29,18 @@ if errorlevel 1 (
  pause
  exit /b 1
 )
-choice /C SN /N /M "Aggiornare l articolo Workshop esistente? [S/N] "
-if errorlevel 2 goto cancel
+:read_user
+set "STEAMUSER="
 set /p "STEAMUSER=Nome account Steam: "
-if not defined STEAMUSER goto cancel
+powershell.exe -NoProfile -Command "if ($env:STEAMUSER -notmatch '^[A-Za-z0-9_]+$') { exit 1 }"
+if errorlevel 1 (
+ echo Scrivi il nome account Steam e premi Invio. Per annullare chiudi la finestra.
+ goto read_user
+)
+choice.exe /C SN /N /M "Pubblicare Fix61 sull articolo Workshop 3847441908? [S/N] "
+if errorlevel 3 goto choice_error
+if errorlevel 2 goto cancel
+if not errorlevel 1 goto choice_error
 echo Inserisci password e Steam Guard quando richiesti da SteamCMD.
 "%STEAMCMD%" +login "%STEAMUSER%" +workshop_build_item "%RUNVDF%" +quit
 set "RC=%ERRORLEVEL%"
@@ -42,6 +50,13 @@ echo Codice uscita SteamCMD: %RC%
 echo Controlla la conferma di pubblicazione di SteamCMD.
 pause
 exit /b %RC%
+:choice_error
+if exist "%RUNVDF%" del "%RUNVDF%"
+echo ERRORE: il programma di conferma non ha ricevuto una risposta valida.
+pause
+exit /b 1
 :cancel
 if exist "%RUNVDF%" del "%RUNVDF%"
+echo Pubblicazione annullata.
+pause
 exit /b 0
