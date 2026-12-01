@@ -3,5 +3,5 @@
     "appid" "4530370"
     "publishedfileid" "3847441908"
     "contentfolder" "C:\Users\matte\Desktop\FM\fm27-italian-youth-revolution\Workshop"
-    "changenote" "Fix60: Added independent 25-player squad registration for the UEFA Youth League and the Summer Primavera Friendly Tournament, with U18 players exempt and U20 eligibility rules. Fixed Youth League squad-selection initialization. The summer tournament now features six matches per club. Primavera registration and the U18 Viareggio tournament remain unchanged."
+    "changenote" "Fix61: Fixed the first UEFA Youth League registration window. To save your own squad, use Squad > Squad Registration > UEFA Youth League. The Portal confirmation can still restore the staff's suggested squad. Start a new career to apply the updated database."
 }

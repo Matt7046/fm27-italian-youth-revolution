@@ -21422,13 +21422,11 @@
 						<record>
 							<integer id="max_squad_size" value="25"/>
 							<record id="squad_numbers_date_range_start_date">
-								<string id="day_of_week" value="mon"/>
 								<integer id="day_of_month" value="10"/>
 								<string id="month" value="jul"/>
 								<integer id="year" value="2000"/>
 							</record>
 							<record id="squad_numbers_date_range_end_date">
-								<string id="day_of_week" value="mon"/>
 								<integer id="day_of_month" value="7"/>
 								<string id="month" value="sep"/>
 								<integer id="year" value="2000"/>

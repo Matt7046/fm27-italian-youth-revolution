@@ -6,7 +6,7 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base di rilascio attuale: Fix60 — approvato dall’autore il 01/12/2026 («fix 60 va bene, l’ultima va bene»).** Usare il solo XML canonico del repository nella cartella `Desktop\FM`; il Fix59 rimane il riferimento storico per il rollback. Le sezioni 31–36 prevalgono su quelle storiche. Conservare la cronologia in Git, senza duplicare gli XML di prova nel repository. L’approvazione riferita dall’autore non costituisce un test indipendente del motore FM da parte dell’IA.
+**Base di rilascio attuale: Fix61 — date fisse nella prima finestra della Youth League.** Usare l’XML canonico del repository. Le sezioni 31–37 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -838,3 +838,10 @@ Stato: Fix60 scelto e approvato dall'autore per il rilascio; Fix59 riferimento s
 - `RELEASE_NOTES.md`: note in italiano e inglese. `Aggiorna_FM27.vdf`: aggiorna lo stesso articolo Steam (appid 4530370, publishedfileid 3847441908, da riconfermare in caso di cambio versione del gioco). Il percorso contenuti e' `Desktop\FM\Workshop`, non l'intero repository. Pubblicare solo l'FMF definitivo generato dal pre-game editor; non includere `.git`, sorgenti, manuali o file di test nel payload Workshop.
 - Il VDF riprende il profilo Windows del precedente VDF (`C:\Users\matte\Desktop`); verificare il percorso effettivo prima della pubblicazione. Non rimuovere la vecchia cartella finche' non sono stati conservati gli eventuali file utili non tracciati da Git, soprattutto gli FMF.
 - Non dichiarare effettuati push, pubblicazioni o salvataggi nel PC senza riscontro effettivo. Il pacchetto preparato il 01/12/2026 contiene l'XML Fix60 rinominato, questo manuale, note e VDF; non un FMF verificato.
+
+## 37. Fix61 — prima finestra di registrazione UEFA Youth League
+
+- Nel Fix60, il 2 settembre 2026 la notifica di apertura per l’Inter Under 20 compariva con la finestra già indicata come chiusa e il contatore a 0/25.
+- Fix61 rimuove i due campi `day_of_week=mon` dalle date della sola prima finestra Youth League. Restano 10 luglio e 7 settembre del template. La finestra invernale conserva i suoi vincoli.
+- Nel test riferito dall’autore la finestra si è aperta. Conferma selezione nel Portale ha ripristinato i 13 giocatori suggeriti dallo staff. Da Rosa → Registrazione della rosa → UEFA Youth League la conferma manuale ha salvato la selezione. L’idoneità dopo la chiusura resta da verificare. Il caso dei prestiti riguardava giocatori ceduti ad altri club dal direttore sportivo.
+- XML canonico Fix61 con SHA-256 `57e96183acba60c2e19af8132ce2eec635acad6e6f60091a01f54aea95433541`. L’FMF per il Workshop è quello salvato dall’Editor il 1° dicembre 2026 alle 18:23. Il commit di Fix60 resta il riferimento per il rollback.

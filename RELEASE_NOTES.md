@@ -1,3 +1,19 @@
+# FM27 – Italian Youth Revolution | Fix61
+
+## English
+
+- The first UEFA Youth League registration window now uses fixed dates, 10 July to 7 September, without a Monday constraint.
+- In the Inter Under 20 test, the window opened and manual selections were saved through Squad → Squad Registration → UEFA Youth League. The Portal message’s Confirm Selection button can still restore the staff’s suggested squad.
+- Start a new FM27 career with the updated database. Existing Workshop subscribers receive the update on the same item.
+
+## Italiano
+
+- La prima finestra di registrazione della UEFA Youth League usa le date fisse dal 10 luglio al 7 settembre, senza vincolo del lunedì.
+- Nel test con l’Inter Under 20 la finestra si è aperta e la lista manuale è stata salvata da Rosa → Registrazione della rosa → UEFA Youth League. Il pulsante Conferma selezione del Portale può ancora ripristinare la lista suggerita dallo staff.
+- Avviare una nuova carriera con il database aggiornato. Chi è già iscritto su Steam Workshop riceverà l’aggiornamento sullo stesso articolo.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix60
 
 Release date: 1 December 2026
