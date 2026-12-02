@@ -1,3 +1,15 @@
+# FM27 – Italian Youth Revolution | Fix64
+
+## English
+
+- **Coppa Italia Primavera.** All rounds are drawn in late August. Clubs submit a separate 15–25-player squad from 5 to 9 September, including clubs entering after the preliminary round.
+
+## Italiano
+
+- **Coppa Italia Primavera.** Tutti i turni vengono sorteggiati a fine agosto. Dal 5 al 9 settembre le squadre presentano una lista dedicata da 15 a 25 giocatori, comprese quelle che entrano dopo il preliminare.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix63
 
 ## English

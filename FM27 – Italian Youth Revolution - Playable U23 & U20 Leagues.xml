@@ -12910,11 +12910,10 @@
 							<record id="draw_date">
 								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="1500"/>
-								<record id="previous_round_name">
-									<unsigned id="id" value="1886810734"/>
-									<integer id="stgn" value="28"/>
-								</record>
-								<integer id="day_offset" value="1"/>
+								<string id="day_of_week" value="thu"/>
+								<integer id="day_of_month" value="31"/>
+								<string id="month" value="aug"/>
+								<integer id="year" value="2000"/>
 							</record>
 							<record id="date">
 								<unsigned id="id" value="1684108389"/>
@@ -12939,11 +12938,10 @@
 							<record id="draw_date">
 								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="1500"/>
-								<record id="previous_round_name">
-									<unsigned id="id" value="1886810734"/>
-									<integer id="stgn" value="6"/>
-								</record>
-								<integer id="day_offset" value="1"/>
+								<string id="day_of_week" value="thu"/>
+								<integer id="day_of_month" value="31"/>
+								<string id="month" value="aug"/>
+								<integer id="year" value="2000"/>
 							</record>
 							<record id="date">
 								<unsigned id="id" value="1684108389"/>
@@ -12968,11 +12966,10 @@
 							<record id="draw_date">
 								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="1500"/>
-								<record id="previous_round_name">
-									<unsigned id="id" value="1886810734"/>
-									<integer id="stgn" value="17"/>
-								</record>
-								<integer id="day_offset" value="1"/>
+								<string id="day_of_week" value="thu"/>
+								<integer id="day_of_month" value="31"/>
+								<string id="month" value="aug"/>
+								<integer id="year" value="2000"/>
 							</record>
 							<record id="date">
 								<unsigned id="id" value="1684108389"/>
@@ -12997,11 +12994,10 @@
 							<record id="draw_date">
 								<unsigned id="id" value="1685218420"/>
 								<integer id="time" value="1500"/>
-								<record id="previous_round_name">
-									<unsigned id="id" value="1886810734"/>
-									<integer id="stgn" value="18"/>
-								</record>
-								<integer id="day_offset" value="1"/>
+								<string id="day_of_week" value="thu"/>
+								<integer id="day_of_month" value="31"/>
+								<string id="month" value="aug"/>
+								<integer id="year" value="2000"/>
 							</record>
 							<record id="date">
 								<unsigned id="id" value="1684108389"/>
@@ -13049,36 +13045,21 @@
 						<string id="compare_type" value="less_than"/>
 						<integer id="value" value="25"/>
 					</record>
+					<record> 						<string id="type" value="min_squad_size"/> 						<string id="compare_type" value="more_than"/> 						<integer id="value" value="15"/> 					</record>
 				</list>
 				<record id="squad_number_registration_periods">
 					<list id="squad_numbers_date_range">
 						<record>
 							<integer id="max_squad_size" value="25"/>
 							<record id="squad_numbers_date_range_start_date">
-								<integer id="day_of_month" value="1"/>
-								<string id="month" value="sep"/>
-								<integer id="year" value="2000"/>
-							</record>
-							<record id="squad_numbers_date_range_end_date">
-								<integer id="day_of_month" value="14"/>
-								<string id="month" value="sep"/>
-								<integer id="year" value="2000"/>
-							</record>
-							<list id="squad_selection_rules"/>
-							<string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
-							<integer id="number_days_warning" value="3"/>
-						</record>
-						<record>
-							<integer id="max_squad_size" value="25"/>
-							<record id="squad_numbers_date_range_start_date">
-								<integer id="day_of_month" value="1"/>
-								<string id="month" value="jan"/>
-								<integer id="year" value="2001"/>
-							</record>
-							<record id="squad_numbers_date_range_end_date">
 								<integer id="day_of_month" value="5"/>
-								<string id="month" value="feb"/>
-								<integer id="year" value="2001"/>
+								<string id="month" value="sep"/>
+								<integer id="year" value="2000"/>
+							</record>
+							<record id="squad_numbers_date_range_end_date">
+								<integer id="day_of_month" value="9"/>
+								<string id="month" value="sep"/>
+								<integer id="year" value="2000"/>
 							</record>
 							<list id="squad_selection_rules"/>
 							<string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
@@ -13086,7 +13067,7 @@
 						</record>
 					</list>
 				</record>
-				<string id="squad_selection_value" value="domestic_cup"/>
+				<string id="squad_selection_value" value="custom_competition"/>
 				<boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
 				<list id="squad_selection_eligibility_new">
 					<string value="player_ineligible_for_first_team_or_reserve_youth_within_three_days"/>

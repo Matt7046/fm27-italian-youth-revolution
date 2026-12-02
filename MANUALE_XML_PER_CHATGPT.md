@@ -6,7 +6,7 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base corrente: Fix63 — registrazione Supercoppa Primavera ed eleggibilità nelle due coppe.** Usare l’XML canonico del repository. Le sezioni 31–39 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
+**Base corrente: Fix64 — tabellone anticipato e lista dedicata della Coppa Italia Primavera.** Usare l’XML canonico del repository. Le sezioni 31–40 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -862,3 +862,7 @@ XML approvato SHA-256 `BBD94A33E3ED8B6B311A21BE2021CDD3F707B4CB294C4479158C2E73B
 - Coppa Primavera. Finestre confermate dall’autore per questa versione, 1–14 settembre e 1° gennaio–5 febbraio.
 
 XML approvato SHA-256 `42216BCD8BDD21095508C2E820F6ABDB58F341993C1E47FC7F09A17FF960573A`. FMF salvato il 2 dicembre 2026 alle 08:19:20, ora di Roma, SHA-256 `7782FD038740710A51393D56E28E04A1ECDCC67AE2CDC0C1FB10166E40151097`.
+
+## 40. Fix64 — Coppa Italia Primavera
+
+- Tutti e cinque i sorteggi usano la data del preliminare a fine agosto. Lista dedicata dal 5 al 9 settembre, minimo 15 e massimo 25 giocatori, con esenzione Under 18. Configurazione verificata in gioco.
