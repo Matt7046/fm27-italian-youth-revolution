@@ -13034,7 +13034,68 @@
 				<unsigned id="id" value="1668246896"/>
 				<integer id="competition" value="43344160"/>
 			</record>
-			<integer id="fixture_rules_index" value="8"/>
+			<record id="fixture_rules">
+				<unsigned id="id" value="1719169644"/>
+				<boolean id="use_squad_numbers" value="true"/>
+				<boolean id="youth_contract_players_can_play_in_competitive_fixtures" value="true"/>
+				<list id="squad_selection_rules">
+					<record>
+						<string id="type" value="over_20_players_in_match_squad"/>
+						<string id="compare_type" value="less_than"/>
+						<integer id="value" value="0"/>
+					</record>
+					<record>
+						<string id="type" value="max_squad_size"/>
+						<string id="compare_type" value="less_than"/>
+						<integer id="value" value="25"/>
+					</record>
+				</list>
+				<record id="squad_number_registration_periods">
+					<list id="squad_numbers_date_range">
+						<record>
+							<integer id="max_squad_size" value="25"/>
+							<record id="squad_numbers_date_range_start_date">
+								<integer id="day_of_month" value="1"/>
+								<string id="month" value="sep"/>
+								<integer id="year" value="2000"/>
+							</record>
+							<record id="squad_numbers_date_range_end_date">
+								<integer id="day_of_month" value="14"/>
+								<string id="month" value="sep"/>
+								<integer id="year" value="2000"/>
+							</record>
+							<list id="squad_selection_rules"/>
+							<string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
+							<integer id="number_days_warning" value="3"/>
+						</record>
+						<record>
+							<integer id="max_squad_size" value="25"/>
+							<record id="squad_numbers_date_range_start_date">
+								<integer id="day_of_month" value="1"/>
+								<string id="month" value="jan"/>
+								<integer id="year" value="2001"/>
+							</record>
+							<record id="squad_numbers_date_range_end_date">
+								<integer id="day_of_month" value="5"/>
+								<string id="month" value="feb"/>
+								<integer id="year" value="2001"/>
+							</record>
+							<list id="squad_selection_rules"/>
+							<string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
+							<integer id="number_days_warning" value="3"/>
+						</record>
+					</list>
+				</record>
+				<string id="squad_selection_value" value="domestic_cup"/>
+				<boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
+				<list id="squad_selection_eligibility_new">
+					<string value="player_ineligible_for_b_team_if_played_majority_of_games_for_first_team"/>
+					<string value="player_ineligible_for_first_team_or_reserve_youth_within_three_days"/>
+					<string value="under_18_players_are_always_selected"/>
+				</list>
+				<boolean id="store_has_been_registered_for_players" value="true"/>
+			</record>
+			<integer id="max_squad_size" value="25"/>
 			<integer id="discipline_index" value="6"/>
 			<list id="fixture_times">
 				<record>
@@ -21418,6 +21479,7 @@
 					</record>
 				</list>
 				<record id="squad_number_registration_periods">
+					<boolean id="remove_if_no_valid_squad_selection_rules" value="false"/>
 					<list id="squad_numbers_date_range">
 						<record>
 							<integer id="max_squad_size" value="25"/>
@@ -21458,7 +21520,6 @@
 				<list id="squad_selection_eligibility_new">
 					<string value="under_18_players_are_always_selected"/>
 				</list>
-				<boolean id="store_has_been_registered_for_players" value="true"/>
 			</record>
 			<integer id="max_squad_size" value="25"/>
 			<list id="teams">

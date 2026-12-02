@@ -1,3 +1,17 @@
+# FM27 – Italian Youth Revolution | Fix62
+
+## English
+
+- **UEFA Youth League.** Fixed an incorrect “Unregistered” warning for players who were eligible to play.
+- **Coppa Primavera.** Added squad registration and applied first-team appearance restrictions in line with the Primavera league to limit the use of first-team regulars in the cup.
+
+## Italiano
+
+- **UEFA Youth League.** Corretto l’avviso «Non registrato» che compariva per giocatori comunque idonei a scendere in campo.
+- **Coppa Primavera.** Aggiunta la registrazione della rosa e applicati i vincoli sulle presenze in prima squadra in linea con il campionato Primavera, per ridurre l’impiego in coppa dei giocatori stabilmente in prima squadra.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix61
 
 ## English

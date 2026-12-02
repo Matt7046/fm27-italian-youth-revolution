@@ -6,7 +6,7 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base di rilascio attuale: Fix61 — date fisse nella prima finestra della Youth League.** Usare l’XML canonico del repository. Le sezioni 31–37 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
+**Base corrente: Fix62 — Youth League e registrazione della Coppa Primavera.** Usare l’XML canonico del repository. Le sezioni 31–38 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -845,3 +845,12 @@ Stato: Fix60 scelto e approvato dall'autore per il rilascio; Fix59 riferimento s
 - Fix61 rimuove i due campi `day_of_week=mon` dalle date della sola prima finestra Youth League. Restano 10 luglio e 7 settembre del template. La finestra invernale conserva i suoi vincoli.
 - Nel test riferito dall’autore la finestra si è aperta. Conferma selezione nel Portale ha ripristinato i 13 giocatori suggeriti dallo staff. Da Rosa → Registrazione della rosa → UEFA Youth League la conferma manuale ha salvato la selezione. L’idoneità dopo la chiusura resta da verificare. Il caso dei prestiti riguardava giocatori ceduti ad altri club dal direttore sportivo.
 - XML canonico Fix61 con SHA-256 `57e96183acba60c2e19af8132ce2eec635acad6e6f60091a01f54aea95433541`. L’FMF per il Workshop è quello salvato dall’Editor il 1° dicembre 2026 alle 18:23. Il commit di Fix60 resta il riferimento per il rollback.
+
+## 38. Fix62 — Youth League e Coppa Primavera
+
+L’autore ha confermato il funzionamento del test congiunto. Fix61 resta il riferimento precedente nello storico Git.
+
+- UEFA Youth League. Rimosso `store_has_been_registered_for_players=true`. Impostato `remove_if_no_valid_squad_selection_rules=false` nel record dei periodi. Restano le due finestre di Fix61. La correzione segnalata nel rilascio riguarda l’avviso «Non registrato» per giocatori comunque idonei a scendere in campo.
+- Coppa Primavera. Tipo di competizione `cup` e registrazione `domestic_cup` con regole incorporate. Limite di 25 giocatori, esenzione Under 18 e vincoli sulle presenze in prima squadra. Le finestre del template sono 1–14 settembre e 1° gennaio–5 febbraio.
+
+XML approvato SHA-256 `BBD94A33E3ED8B6B311A21BE2021CDD3F707B4CB294C4479158C2E73BE802D8B`. FMF salvato il 2 dicembre 2026 alle 06:44:38, ora di Roma, SHA-256 `91034F6F0AA588CBC0834C2D30F8386E2C38E0065755303AFB06AA8CE0B77177`.
