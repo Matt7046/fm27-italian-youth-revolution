@@ -6,7 +6,7 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base corrente: Fix62 — Youth League e registrazione della Coppa Primavera.** Usare l’XML canonico del repository. Le sezioni 31–38 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
+**Base corrente: Fix63 — registrazione Supercoppa Primavera ed eleggibilità nelle due coppe.** Usare l’XML canonico del repository. Le sezioni 31–39 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -854,3 +854,11 @@ L’autore ha confermato il funzionamento del test congiunto. Fix61 resta il rif
 - Coppa Primavera. Tipo di competizione `cup` e registrazione `domestic_cup` con regole incorporate. Limite di 25 giocatori, esenzione Under 18 e vincoli sulle presenze in prima squadra. Le finestre del template sono 1–14 settembre e 1° gennaio–5 febbraio.
 
 XML approvato SHA-256 `BBD94A33E3ED8B6B311A21BE2021CDD3F707B4CB294C4479158C2E73BE802D8B`. FMF salvato il 2 dicembre 2026 alle 06:44:38, ora di Roma, SHA-256 `91034F6F0AA588CBC0834C2D30F8386E2C38E0065755303AFB06AA8CE0B77177`.
+
+## 39. Fix63 — Supercoppa Primavera e regole di eleggibilità nelle due coppe
+
+- Supercoppa Primavera, DBID 43344161. Il vecchio indice 26 è sostituito da regole incorporate con registrazione `custom_competition`, limite 25, esenzione Under 18 e finestra 1–25 ottobre. Il tipo resta `cup`. Categoria separata da `domestic_cup` della Coppa Primavera. Calendario, partecipanti e disciplina invariati.
+- Rimosso esclusivamente dai blocchi incorporati di Coppa e Supercoppa il vincolo `player_ineligible_for_b_team_if_played_majority_of_games_for_first_team`. Il vincolo dei tre giorni resta presente. L’autore ha verificato il ritorno alla selezionabilità nella Supercoppa dopo la rimozione. Il Fix63 applica la stessa correzione alla Coppa.
+- Coppa Primavera. Finestre confermate dall’autore per questa versione, 1–14 settembre e 1° gennaio–5 febbraio.
+
+XML approvato SHA-256 `42216BCD8BDD21095508C2E820F6ABDB58F341993C1E47FC7F09A17FF960573A`. FMF salvato il 2 dicembre 2026 alle 08:19:20, ora di Roma, SHA-256 `7782FD038740710A51393D56E28E04A1ECDCC67AE2CDC0C1FB10166E40151097`.

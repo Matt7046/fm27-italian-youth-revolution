@@ -3,5 +3,5 @@
     "appid" "4530370"
     "publishedfileid" "3847441908"
     "contentfolder" "C:\Users\matte\Desktop\FM\fm27-italian-youth-revolution\Workshop"
-    "changenote" "Fix62 - UEFA Youth League: fixed the incorrect Unregistered warning for eligible players. Coppa Primavera: added squad registration and first-team appearance restrictions in line with the Primavera league."
+    "changenote" "Fix63 - Supercoppa Primavera: added a dedicated squad registration list. Coppa Primavera and Supercoppa Primavera: removed the first-team appearance majority rule that could incorrectly block youth players."
 }

@@ -1,3 +1,17 @@
+# FM27 – Italian Youth Revolution | Fix63
+
+## English
+
+- **Supercoppa Primavera.** Added a dedicated squad registration list with a 25-player limit and an Under-18 exemption.
+- **Coppa Primavera and Supercoppa Primavera.** Removed the first-team appearance majority restriction that could make youth players unavailable despite only playing for the Primavera side. The three-day eligibility rule still applies.
+
+## Italiano
+
+- **Supercoppa Primavera.** Aggiunta una lista di registrazione dedicata, con un limite di 25 giocatori ed esenzione per gli Under 18.
+- **Coppa Primavera e Supercoppa Primavera.** Rimosso il vincolo sulla maggioranza delle presenze in prima squadra, che poteva rendere indisponibili giocatori impiegati solo in Primavera. Resta il vincolo dei tre giorni.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix62
 
 ## English
