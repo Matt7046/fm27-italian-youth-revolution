@@ -1,3 +1,15 @@
+# FM27 – Italian Youth Revolution | Fix65
+
+## English
+
+Manage affiliated U18 teams in the three Allievi A/B groups. Updated starting squads assign the 2008 youth cohort to the U20s. Viareggio is a domestic cup.
+
+## Italiano
+
+Affiliate Under 18 giocabili nei tre gironi Allievi A/B. Rose iniziali aggiornate con la classe 2008 del vivaio nelle Under 20. Il Viareggio è una Coppa Nazionale.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix64
 
 ## English

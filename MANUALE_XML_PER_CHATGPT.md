@@ -6,7 +6,9 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base corrente: Fix64 — tabellone anticipato e lista dedicata della Coppa Italia Primavera.** Usare l’XML canonico del repository. Le sezioni 31–40 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
+**Base precedente: Fix64 — tabellone anticipato e lista dedicata della Coppa Italia Primavera.** Usare l’XML canonico del repository. Le sezioni 31–40 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
+
+**Base corrente: Fix65 del 4 dicembre 2026.** La sezione 41 documenta le affiliate Under 18 giocabili, la destinazione della classe 2008, il Viareggio e i materiali Workshop preparati per questa versione.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -866,3 +868,24 @@ XML approvato SHA-256 `42216BCD8BDD21095508C2E820F6ABDB58F341993C1E47FC7F09A17FF
 ## 40. Fix64 — Coppa Italia Primavera
 
 - Tutti e cinque i sorteggi usano la data del preliminare a fine agosto. Lista dedicata dal 5 al 9 settembre, minimo 15 e massimo 25 giocatori, con esenzione Under 18. Configurazione verificata in gioco.
+
+## 41. Under 18 giocabili e rose iniziali 2026/27
+
+Il file di test è `FM27_Test_Classe_2008_Under_20.xml`. I nomi dei file in questa sezione si riferiscono alla cartella di lavoro `outputs`. Fix64 rimane il riferimento del repository per la Coppa Italia Primavera.
+
+### Club e gironi
+
+Il Campionato Allievi A/B comprende i gironi A, B e C. Il modello verificato dall’autore sulla Lazio usa un club affiliato Under 18 di tipo C e un’Under 20 come seconda squadra. Per riprodurlo, selezionare direttamente l’affiliata tramite `get_specific_team`. Nel club madre rimuovere la riga della riserva giovanile interna duplicata e l’opzione che crea la riserva Under 17. Conservare i legami delle eventuali Under 23. Il controllo eseguito sulla Lazio consiste nell’aprire la rosa dalla prima squadra e verificare che compaia una sola Under 18, accanto all’Under 20.
+
+### Assegnazione iniziale dei giocatori
+
+- Per la stagione 2026/27, il confine tra Under 18 e Under 20 è il **1° gennaio 2009**. I giocatori del vivaio nati dal 1° gennaio al 31 dicembre 2008 vanno alla Under 20 anche se hanno ancora 17 anni il 21 luglio. Per le Under 18 il test include i quindicenni, i sedicenni e i diciassettenni nati dal 2009, usando il 21 luglio 2026 come data di riferimento per l’età.
+- Prima di assegnare un giocatore alla Primavera, confrontare club di contratto, prestiti e rose della prima squadra e delle seconde squadre senior. Kerim Alajbegović, ID persona `2000330855`, resta alla Juventus prima squadra. Per Catania manca un’affiliata Under 20 nel salvataggio di prova. Per Union Brescia il salvataggio identifica «Brescia Under 20» come affiliata.
+- Usare il modello esportato dall’Editor per Duje Slatina. Il record persona ha `database_table_type=1` e `property=1348695145`. In `new_value`, `Ttea` contiene l’identificativo completo dell’affiliata e `DBID` il suo ID database. Usare il campo persona `unique_id` dell’export, verificare l’identificativo completo nel database e aggiornare l’eventuale record di assegnazione già presente. Ogni giocatore deve avere una sola destinazione.
+- Nel file di test finale risultano **719 assegnazioni dirette alle Under 18 e 888 alle Under 20**, di cui **661 per la classe 2008**. Sono conteggi dei record XML per le rose iniziali. Il comportamento nelle stagioni successive richiede una verifica in carriera.
+
+### Torneo di Viareggio e Workshop
+
+Il Torneo di Viareggio, DBID `43131832`, è classificato come **Coppa Nazionale**. Nel database competizioni il campo `dbty` ha valore `4` (`database_table_type=25`, `property=1684173945`). Nelle regole avanzate il tipo è `cup`. La categoria della competizione e i requisiti d’età dei partecipanti sono impostazioni distinte.
+
+Titolo preparato per Steam Workshop: **FM27 – Italian Youth Revolution | Playable U23, U20 & U18 Leagues**. La copertina è `Italian_Youth_Revolution_U23_U20_U18.jpg`; il testo inglese e italiano è in `Workshop_U23_U20_U18.txt`. Per questa versione sono stati controllati i record XML e predisposti i materiali. Il 4 dicembre 2026 l’autore ha confermato il funzionamento e approvato il rilascio Fix65.
