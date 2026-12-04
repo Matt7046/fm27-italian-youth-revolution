@@ -64,7 +64,7 @@ Preservare piramide A–D, affiliazioni, statistiche individuali, nomi reali (no
 
 | Ruolo | Percorso |
 |---|---|
-| **Release (repo + gioco)** | `Desktop\FM\FM27 – Italian Youth Revolution - Playable U23 & U20 Leagues.xml` |
+| **Release (repo + gioco)** | `Desktop\FM\FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` |
 | Copia editor data | `Documents\Sports Interactive\Football Manager 27\editor data\` (stesso nome `.xml` + `.fmf`) |
 | Questo manuale | `MANUALE_XML_PER_CHATGPT.md` (stesso repo) |
 
@@ -896,3 +896,4 @@ Titolo preparato per Steam Workshop: **FM27 – Italian Youth Revolution | Playa
 - Il Fix69 mantiene i 37 collegamenti e compila 67 campi Città mancanti; corregge inoltre la città di Como Under 20 e Monza Under 20.
 - XML approvato: SHA-256 `b812bbfc63d91872cf152f6db68590e8757fce136f6dcce2ff2c4230432d47a5`.
 - FMF confermato dall'autore: salvataggio del 4 dicembre 2026 alle 14:07:20 (+01:00), SHA-256 `358f98159e80faef3d1871f11257382f10224996eefdb43c17668302858b31ce`.
+- Rilascio Fix69 con il nuovo nome FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League: XML invariato. FMF risalvato il 4 dicembre 2026 alle 14:54:37 (+01:00), SHA-256 f6214f723551d0dabbe5a563d84bb35cfbb4c743446656a363c8a3598d40ec57.
