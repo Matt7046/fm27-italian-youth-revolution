@@ -889,3 +889,10 @@ Il Campionato Allievi A/B comprende i gironi A, B e C. Il modello verificato dal
 Il Torneo di Viareggio, DBID `43131832`, è classificato come **Coppa Nazionale**. Nel database competizioni il campo `dbty` ha valore `4` (`database_table_type=25`, `property=1684173945`). Nelle regole avanzate il tipo è `cup`. La categoria della competizione e i requisiti d’età dei partecipanti sono impostazioni distinte.
 
 Titolo preparato per Steam Workshop: **FM27 – Italian Youth Revolution | Playable U23, U20 & U18 Leagues**. La copertina è `Italian_Youth_Revolution_U23_U20_U18.jpg`; il testo inglese e italiano è in `Workshop_U23_U20_U18.txt`. Per questa versione sono stati controllati i record XML e predisposti i materiali. Il 4 dicembre 2026 l’autore ha confermato il funzionamento e approvato il rilascio Fix65.
+
+## Fix69 (4 dicembre 2026): affiliazioni e città
+
+- Il Fix68 estende il modello Lazio del Fix67 a 37 coppie Under 20–Under 18. L'Under 20 è il club principale; affiliazione diretta permanente e passaggio libero attivo. Trento, Catania e Crotone non ricevono un nuovo collegamento.
+- Il Fix69 mantiene i 37 collegamenti e compila 67 campi Città mancanti; corregge inoltre la città di Como Under 20 e Monza Under 20.
+- XML approvato: SHA-256 `b812bbfc63d91872cf152f6db68590e8757fce136f6dcce2ff2c4230432d47a5`.
+- FMF confermato dall'autore: salvataggio del 4 dicembre 2026 alle 14:07:20 (+01:00), SHA-256 `358f98159e80faef3d1871f11257382f10224996eefdb43c17668302858b31ce`.

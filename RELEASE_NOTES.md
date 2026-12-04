@@ -1,3 +1,15 @@
+# FM27 – Italian Youth Revolution | Fix69
+
+## English
+
+Added 37 direct, permanent U20–U18 affiliations with free player movement. Trento, Catania and Crotone remain unchanged because no corresponding U20 affiliate is available in this database. Filled 67 missing home cities (40 U18 and 27 U20) and corrected the U20 home cities for Como and Monza.
+
+## Italiano
+
+Aggiunti 37 collegamenti diretti e permanenti tra Under 20 e Under 18, con passaggio libero dei giocatori. Trento, Catania e Crotone restano invariati perché nel database manca la rispettiva affiliata Under 20. Completati 67 campi Città mancanti (40 Under 18 e 27 Under 20) e corrette le città di Como e Monza Under 20.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix65
 
 ## English

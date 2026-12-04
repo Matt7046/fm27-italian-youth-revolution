@@ -1479,58 +1479,7 @@
 					<boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
 					<integer id="competition" value="831597"/>
 				</record>
-				<record>
-					<string id="name" value="Youth League U20 - registration (U18 exempt)"/>
-					<boolean id="use_squad_numbers" value="true"/>
-					<list id="squad_selection_rules">
-						<record>
-							<string id="type" value="over_20_players_in_match_squad"/>
-							<string id="compare_type" value="less_than"/>
-							<integer id="value" value="0"/>
-						</record>
-					</list>
-					<record id="squad_number_registration_periods">
-						<unsigned id="id" value="1936618096"/>
-						<record id="squad_numbers_start_date_auto">
-							<unsigned id="id" value="1936614497"/>
-							<integer id="max_squad_size" value="25"/>
-							<string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
-						</record>
-						<list id="squad_numbers_date_range">
-							<record>
-								<integer id="max_squad_size" value="25"/>
-								<string id="squad_number_flags" value="allow_any_numbers, free_transfers_can_be_registered"/>
-								<record id="squad_numbers_date_range_start_date">
-									<unsigned id="id" value="1936880484"/>
-									<null id="day_of_week"/>
-									<integer id="day_of_month" value="2"/>
-									<string id="month" value="sep"/>
-									<integer id="year" value="2000"/>
-								</record>
-								<record id="squad_numbers_date_range_end_date">
-									<unsigned id="id" value="1936876900"/>
-									<null id="day_of_week"/>
-									<integer id="day_of_month" value="7"/>
-									<string id="month" value="sep"/>
-									<integer id="year" value="2000"/>
-								</record>
-								<list id="squad_selection_rules"/>
-							</record>
-						</list>
-					</record>
-					<string id="squad_selection_value" value="domestic_cup"/>
-					<boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
-					<list id="squad_selection_eligibility_new">
-						<string value="player_ineligible_for_b_team_if_played_majority_of_games_for_first_team"/>
-						<string value="player_ineligible_for_first_team_or_reserve_youth_within_three_days"/>
-						<string value="under_18_players_are_always_selected"/>
-					</list>
-					<record id="competition">
-						<unsigned id="id" value="1668246896"/>
-						<large id="competition" value="920858168345988"/>
-						<integer id="DBID" value="214404"/>
-					</record>
-				</record>
+				<record/>
 				<record>
 					<string id="name" value="Viareggio U18"/>
 					<boolean id="use_squad_numbers" value="false"/>
@@ -25337,8 +25286,8 @@
 			<unsigned id="property" value="1130591353"/>
 			<record id="new_value">
 				<unsigned id="id" value="1853322860"/>
-				<large id="city" value="2284922602004"/>
-				<integer id="DBID" value="532"/>
+				<large id="city" value="2108828942827"/>
+				<integer id="DBID" value="491"/>
 			</record>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="211530106"/>
@@ -28150,8 +28099,8 @@
 			<unsigned id="property" value="1130591353"/>
 			<record id="new_value">
 				<unsigned id="id" value="1853322860"/>
-				<large id="city" value="2469606195775"/>
-				<integer id="DBID" value="575"/>
+				<large id="city" value="2280627634707"/>
+				<integer id="DBID" value="531"/>
 			</record>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="836690352"/>
@@ -49706,6 +49655,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1918609584440295779"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000010"/>
@@ -49803,6 +49786,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1291021335286847242"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -49920,6 +49937,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="780708568310038882"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000024"/>
@@ -50017,6 +50068,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="217882971371815268"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -50134,6 +50219,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1895563163592103688"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000038"/>
@@ -50231,6 +50350,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3811015584292356449"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -50348,6 +50501,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="4055854279515272228"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000052"/>
@@ -50445,6 +50632,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1925962362292606736"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -50562,6 +50783,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="2550447068078502966"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000066"/>
@@ -50669,6 +50924,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3255760416969684006"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000073"/>
@@ -50766,6 +51055,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3181396176385163616"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -50990,6 +51313,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1796256862509823018"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000094"/>
@@ -51087,6 +51444,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="888494517814630166"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -51204,6 +51595,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1854700844737970525"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000108"/>
@@ -51301,6 +51726,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1258816059888703244"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -51418,6 +51877,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="2417364727567554319"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000122"/>
@@ -51515,6 +52008,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3084918648138200120"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -51632,6 +52159,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1023706681067509515"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000136"/>
@@ -51729,6 +52290,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="2404304324725905165"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -51846,6 +52441,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="4167478314874246932"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000150"/>
@@ -51943,6 +52572,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1456196620621280316"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -52060,6 +52723,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1629873999876027427"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000164"/>
@@ -52157,6 +52854,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="4214206068701623339"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -52274,6 +53005,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="573955590074210071"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000178"/>
@@ -52371,6 +53136,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="2424432920886843153"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -52488,6 +53287,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3672459325143610419"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000192"/>
@@ -52585,6 +53418,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="2924060994642188057"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -52702,6 +53569,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3551934197695846168"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000206"/>
@@ -52809,6 +53710,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1586354346101142589"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000213"/>
@@ -52906,6 +53841,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1488306796853008146"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -53130,6 +54099,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="2171926115608237850"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000234"/>
@@ -53227,6 +54230,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1803502253294842924"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -53344,6 +54381,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="2291211303177516077"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000248"/>
@@ -53441,6 +54512,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3967650417352995887"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -53558,6 +54663,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1064990250314045193"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000262"/>
@@ -53665,6 +54804,40 @@
 					<boolean id="promotion_fate_place_ranking" value="false"/>
 					<integer id="pwgp" value="0"/>
 				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="1542522319354282335"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
 			</list>
 			<integer id="version" value="3756"/>
 			<integer id="db_random_id" value="12000269"/>
@@ -53762,6 +54935,40 @@
 					<boolean id="mrrl" value="false"/>
 					<boolean id="scks" value="false"/>
 					<boolean id="cpsd" value="true"/>
+					<boolean id="ualf" value="false"/>
+					<boolean id="lpfs" value="false"/>
+					<boolean id="ustf" value="false"/>
+					<null id="fri%"/>
+					<null id="msls"/>
+					<boolean id="yout" value="false"/>
+					<boolean id="rsrv" value="false"/>
+					<boolean id="promotion_fate_place_ranking" value="false"/>
+					<integer id="pwgp" value="0"/>
+				</record>
+				<record>
+					<record id="affl">
+						<unsigned id="id" value="1634100844"/>
+						<large id="Cclu" value="3204836815101564691"/>
+					</record>
+					<boolean id="ismc" value="false"/>
+					<date id="start_date" day="1" month="1" year="1900" time="0"/>
+					<date id="end_date" day="1" month="1" year="1900" time="0"/>
+					<integer id="type" value="1"/>
+					<boolean id="frly" value="true"/>
+					<boolean id="golo" value="false"/>
+					<boolean id="UsSK" value="false"/>
+					<boolean id="fotb" value="false"/>
+					<boolean id="plfr" value="false"/>
+					<boolean id="smbo" value="false"/>
+					<boolean id="fnhl" value="false"/>
+					<integer id="yfee" value="-1"/>
+					<boolean id="perm" value="true"/>
+					<boolean id="yutr" value="false"/>
+					<boolean id="block_team_type_from_other_reserves" value="false"/>
+					<boolean id="hlwf" value="false"/>
+					<boolean id="mrrl" value="false"/>
+					<boolean id="scks" value="false"/>
+					<boolean id="cpsd" value="false"/>
 					<boolean id="ualf" value="false"/>
 					<boolean id="lpfs" value="false"/>
 					<boolean id="ustf" value="false"/>
@@ -77844,6 +79051,810 @@
 			<record id="odvl">
 				<large id="Ttea" value="3006734805937820"/>
 			</record>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1629873999876027427"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2164663517688"/>
+				<integer id="DBID" value="504"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000000"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="4055854279515272228"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2121713844718"/>
+				<integer id="DBID" value="494"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000001"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3103140308884485157"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="6069819582812280"/>
+				<integer id="DBID" value="1413240"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000002"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3255760416969684006"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2478196130369"/>
+				<integer id="DBID" value="577"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000003"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3882396738161570855"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2482491097666"/>
+				<integer id="DBID" value="578"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000004"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="737998777863992360"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="34287488436129866"/>
+				<integer id="DBID" value="7983178"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000005"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="4275095716977800233"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2220498092549"/>
+				<integer id="DBID" value="517"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000006"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1796256862509823018"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2469606195775"/>
+				<integer id="DBID" value="575"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000007"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="4214206068701623339"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2272037700113"/>
+				<integer id="DBID" value="529"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000008"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1803502253294842924"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2027224564184"/>
+				<integer id="DBID" value="472"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000009"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2291211303177516077"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2083059139045"/>
+				<integer id="DBID" value="485"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000010"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2258391104426701870"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2495375999557"/>
+				<integer id="DBID" value="581"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000011"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3967650417352995887"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2018634629590"/>
+				<integer id="DBID" value="470"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000012"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3683028818752271408"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="34287922227826863"/>
+				<integer id="DBID" value="7983279"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000013"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="733960018252100657"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2005749727699"/>
+				<integer id="DBID" value="467"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000014"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1674856583936439346"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="3006936669400779"/>
+				<integer id="DBID" value="700107"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000015"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3672459325143610419"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2284922602004"/>
+				<integer id="DBID" value="532"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000016"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2707342528344060980"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2104533975530"/>
+				<integer id="DBID" value="490"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000017"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="149553563566175285"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="3007318921490212"/>
+				<integer id="DBID" value="700196"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000018"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2550447068078502966"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2306397438489"/>
+				<integer id="DBID" value="537"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000019"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1398972915910800439"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2353642078756"/>
+				<integer id="DBID" value="548"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000020"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3084918648138200120"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2362232013350"/>
+				<integer id="DBID" value="550"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000021"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1799319015278081081"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="34287123363909621"/>
+				<integer id="DBID" value="7983093"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000022"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2727265872312890426"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="1992864825808"/>
+				<integer id="DBID" value="464"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000023"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1636037290830689339"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2113123910124"/>
+				<integer id="DBID" value="492"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000024"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1456196620621280316"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2327872274974"/>
+				<integer id="DBID" value="542"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000025"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1586354346101142589"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2383706849835"/>
+				<integer id="DBID" value="555"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000026"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="541380814345172027"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2186138354173"/>
+				<integer id="DBID" value="509"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000027"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1122038445481489468"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2108828942827"/>
+				<integer id="DBID" value="491"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000028"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="721323812150408253"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="1997159793105"/>
+				<integer id="DBID" value="465"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000029"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="692076472139084862"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2186138354173"/>
+				<integer id="DBID" value="509"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000030"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1774073356425983039"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2203318223361"/>
+				<integer id="DBID" value="513"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000031"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="4246244398720971840"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2181843386876"/>
+				<integer id="DBID" value="508"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000032"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="290199444564046913"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2121713844718"/>
+				<integer id="DBID" value="494"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000033"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1396951493847905346"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2280627634707"/>
+				<integer id="DBID" value="531"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000034"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2938995364730074179"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2306397438489"/>
+				<integer id="DBID" value="537"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000035"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="4110863529152705604"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2478196130369"/>
+				<integer id="DBID" value="577"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000036"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="571603824897258565"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2044404433372"/>
+				<integer id="DBID" value="476"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000037"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="522335980166935622"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="3006898014695106"/>
+				<integer id="DBID" value="700098"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000038"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3314358433905472583"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2469606195775"/>
+				<integer id="DBID" value="575"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000039"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1302426724021138504"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2143188681203"/>
+				<integer id="DBID" value="499"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000040"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1353251958252729417"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2164663517688"/>
+				<integer id="DBID" value="504"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000041"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="235947470675342410"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="16321966650293438"/>
+				<integer id="DBID" value="3800254"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000042"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="18058380975371339"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2310692405786"/>
+				<integer id="DBID" value="538"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000043"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3001895701945873484"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2362232013350"/>
+				<integer id="DBID" value="550"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000044"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="970525932152517709"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2087354106342"/>
+				<integer id="DBID" value="486"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000045"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2625959254636459086"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2035814498778"/>
+				<integer id="DBID" value="474"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000046"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="4293983166374442063"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2203318223361"/>
+				<integer id="DBID" value="513"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000047"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1920550402852484176"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2327872274974"/>
+				<integer id="DBID" value="542"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000048"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1010182804010529873"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2164663517688"/>
+				<integer id="DBID" value="504"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000049"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="813536399218275410"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2272037700113"/>
+				<integer id="DBID" value="529"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000050"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1756460911020831827"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2126008812015"/>
+				<integer id="DBID" value="495"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000051"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="325231830645175380"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2375116915241"/>
+				<integer id="DBID" value="553"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000052"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1989359210613273685"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2284922602004"/>
+				<integer id="DBID" value="532"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000053"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="294180728923583574"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2048699400669"/>
+				<integer id="DBID" value="477"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000054"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3497455763067073623"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2100239008233"/>
+				<integer id="DBID" value="489"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000055"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1405812586905171032"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2383706849835"/>
+				<integer id="DBID" value="555"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000056"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2679172847166911577"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2375116915241"/>
+				<integer id="DBID" value="553"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000057"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1098376572999660634"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2001454760402"/>
+				<integer id="DBID" value="466"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000058"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1785856947094910043"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2216203125252"/>
+				<integer id="DBID" value="516"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000059"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="864239531824608348"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2027224564184"/>
+				<integer id="DBID" value="472"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000060"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1465845058493314141"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2083059139045"/>
+				<integer id="DBID" value="485"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000061"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1060001443936826462"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2018634629590"/>
+				<integer id="DBID" value="470"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000062"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3987362427456025695"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2319282340380"/>
+				<integer id="DBID" value="540"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000063"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="2173446568391308384"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2422361555508"/>
+				<integer id="DBID" value="564"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000064"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="3238168093486314593"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="2160368550391"/>
+				<integer id="DBID" value="503"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000065"/>
+		</record>
+		<record>
+			<integer id="database_table_type" value="3"/>
+			<large id="db_unique_id" value="1669532886073701474"/>
+			<unsigned id="property" value="1130591353"/>
+			<record id="new_value">
+				<unsigned id="id" value="1853322860"/>
+				<large id="city" value="3039355082558535"/>
+				<integer id="DBID" value="707655"/>
+			</record>
+			<integer id="version" value="3756"/>
+			<integer id="db_random_id" value="19000066"/>
 		</record>
 	</list>
 </record>
