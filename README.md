@@ -16,6 +16,19 @@ This is the only rules file to edit and load. Do not recreate `test.xml` for ong
 2. Open it in the FM27 editor and save (creates the `.fmf`)
 3. Start a new career with the data file enabled
 
+## Optional club logos
+
+Copy the desired folders from [Graphics](Graphics) into
+`Documents\Sports Interactive\Football Manager 27\graphics\logos\`, then reload the skin or restart FM27.
+
+- **Under 18:** 40 affiliated clubs.
+- **Under 20:** 52 entries from the existing Under 20 logo pack.
+
+The folders contain the PNGs and their FM graphics mappings. The logos come from
+[FMG Vapour Logos](https://footballmanagergraphics.com/files/category/187-fmg-vapour-logos/)
+and the official sites of [Union Brescia](https://unionbrescia.com/),
+[AC Trento](https://www.actrento.com/) and [FC Crotone](https://www.fccrotone.it/).
+
 ## Baseline
 
 - Primavera 1 (`43344138`): type `division` (selectable affiliates)

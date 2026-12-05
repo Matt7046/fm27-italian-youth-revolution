@@ -1,0 +1,46 @@
+<record>
+  <boolean id="preload" value="false" />
+  <boolean id="amap" value="false" />
+  <list id="maps">
+    <record from="iyr_fix69_u18_2000778299" to="graphics/pictures/club/2000778299/logo" />
+    <record from="iyr_fix69_u18_2000778300" to="graphics/pictures/club/2000778300/logo" />
+    <record from="iyr_fix69_u18_2000778301" to="graphics/pictures/club/2000778301/logo" />
+    <record from="iyr_fix69_u18_2000778302" to="graphics/pictures/club/2000778302/logo" />
+    <record from="iyr_fix69_u18_2000778303" to="graphics/pictures/club/2000778303/logo" />
+    <record from="iyr_fix69_u18_2000778304" to="graphics/pictures/club/2000778304/logo" />
+    <record from="iyr_fix69_u18_2000778305" to="graphics/pictures/club/2000778305/logo" />
+    <record from="iyr_fix69_u18_2000778306" to="graphics/pictures/club/2000778306/logo" />
+    <record from="iyr_fix69_u18_2000778307" to="graphics/pictures/club/2000778307/logo" />
+    <record from="iyr_fix69_u18_2000778308" to="graphics/pictures/club/2000778308/logo" />
+    <record from="iyr_fix69_u18_2000778309" to="graphics/pictures/club/2000778309/logo" />
+    <record from="iyr_fix69_u18_2000778310" to="graphics/pictures/club/2000778310/logo" />
+    <record from="iyr_fix69_u18_2000778311" to="graphics/pictures/club/2000778311/logo" />
+    <record from="iyr_fix69_u18_2000778312" to="graphics/pictures/club/2000778312/logo" />
+    <record from="iyr_fix69_u18_2000778313" to="graphics/pictures/club/2000778313/logo" />
+    <record from="iyr_fix69_u18_2000778314" to="graphics/pictures/club/2000778314/logo" />
+    <record from="iyr_fix69_u18_2000778315" to="graphics/pictures/club/2000778315/logo" />
+    <record from="iyr_fix69_u18_2000778316" to="graphics/pictures/club/2000778316/logo" />
+    <record from="iyr_fix69_u18_2000778317" to="graphics/pictures/club/2000778317/logo" />
+    <record from="iyr_fix69_u18_2000778318" to="graphics/pictures/club/2000778318/logo" />
+    <record from="iyr_fix69_u18_2000778319" to="graphics/pictures/club/2000778319/logo" />
+    <record from="iyr_fix69_u18_2000778320" to="graphics/pictures/club/2000778320/logo" />
+    <record from="iyr_fix69_u18_2000778321" to="graphics/pictures/club/2000778321/logo" />
+    <record from="iyr_fix69_u18_2000778322" to="graphics/pictures/club/2000778322/logo" />
+    <record from="iyr_fix69_u18_2000778323" to="graphics/pictures/club/2000778323/logo" />
+    <record from="iyr_fix69_u18_2000778324" to="graphics/pictures/club/2000778324/logo" />
+    <record from="iyr_fix69_u18_2000778325" to="graphics/pictures/club/2000778325/logo" />
+    <record from="iyr_fix69_u18_2000778326" to="graphics/pictures/club/2000778326/logo" />
+    <record from="iyr_fix69_u18_2000778327" to="graphics/pictures/club/2000778327/logo" />
+    <record from="iyr_fix69_u18_2000778328" to="graphics/pictures/club/2000778328/logo" />
+    <record from="iyr_fix69_u18_2000778329" to="graphics/pictures/club/2000778329/logo" />
+    <record from="iyr_fix69_u18_2000778330" to="graphics/pictures/club/2000778330/logo" />
+    <record from="iyr_fix69_u18_2000778331" to="graphics/pictures/club/2000778331/logo" />
+    <record from="iyr_fix69_u18_2000778332" to="graphics/pictures/club/2000778332/logo" />
+    <record from="iyr_fix69_u18_2000778333" to="graphics/pictures/club/2000778333/logo" />
+    <record from="iyr_fix69_u18_2000778334" to="graphics/pictures/club/2000778334/logo" />
+    <record from="iyr_fix69_u18_2000778335" to="graphics/pictures/club/2000778335/logo" />
+    <record from="iyr_fix69_u18_2000778336" to="graphics/pictures/club/2000778336/logo" />
+    <record from="iyr_fix69_u18_2000778337" to="graphics/pictures/club/2000778337/logo" />
+    <record from="iyr_fix69_u18_2000778338" to="graphics/pictures/club/2000778338/logo" />
+  </list>
+</record>
