@@ -8,7 +8,7 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 **Base precedente: Fix64 — tabellone anticipato e lista dedicata della Coppa Italia Primavera.** Usare l’XML canonico del repository. Le sezioni 31–40 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
 
-**Base corrente: Fix65 del 4 dicembre 2026.** La sezione 41 documenta le affiliate Under 18 giocabili, la destinazione della classe 2008, il Viareggio e i materiali Workshop preparati per questa versione.
+**Base corrente: Fix79 del 5 dicembre 2026.** Il Fix79 corregge la Coppa Italia Primavera dalla seconda stagione. Le affiliate Under 18 giocabili sono documentate nella sezione 41.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -897,3 +897,7 @@ Titolo preparato per Steam Workshop: **FM27 – Italian Youth Revolution | Playa
 - XML approvato: SHA-256 `b812bbfc63d91872cf152f6db68590e8757fce136f6dcce2ff2c4230432d47a5`.
 - FMF confermato dall'autore: salvataggio del 4 dicembre 2026 alle 14:07:20 (+01:00), SHA-256 `358f98159e80faef3d1871f11257382f10224996eefdb43c17668302858b31ce`.
 - Rilascio Fix69 con il nuovo nome FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League: XML invariato. FMF risalvato il 4 dicembre 2026 alle 14:54:37 (+01:00), SHA-256 f6214f723551d0dabbe5a563d84bb35cfbb4c743446656a363c8a3598d40ec57.
+
+## Fix79 — Coppa Italia Primavera dalla seconda stagione
+
+La fase di coppa seleziona le 20 affiliate di Primavera 1. È stato rimosso il requisito che la faceva attendere i playoff di Primavera 2 e la selezione delle squadre dipende dalla divisione corrente. Nel calendario la finale usa il nome fase standard dell’Editor. Il sorteggio resta a fine agosto e le liste si chiudono il 9 settembre.

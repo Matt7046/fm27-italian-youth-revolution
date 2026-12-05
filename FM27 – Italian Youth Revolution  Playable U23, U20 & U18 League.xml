@@ -12768,17 +12768,7 @@
 					<string id="id" value="cup "/>
 					<integer id="index" value="0"/>
 					<string id="type" value="cup"/>
-					<list id="requirements">
-						<record>
-							<boolean id="process_early_finish" value="false"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="186161659521622283"/>
-								<integer id="DBID" value="43344139"/>
-							</record>
-							<string id="stage" value="1"/>
-						</record>
-					</list>
+					<list id="requirements" />
 					<boolean id="allow_opt_out" value="false"/>
 					<list id="teams">
 						<record>
@@ -12790,30 +12780,6 @@
 							</record>
 							<string id="seeding_method" value="same_seeding"/>
 							<integer id="seeding" value="4"/>
-						</record>
-						<record>
-							<string id="id" value="get_league_stage_teams"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="186161655226654986"/>
-								<integer id="DBID" value="43344138"/>
-							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="0"/>
-							<string id="stage" value="2"/>
-							<integer id="reserve_type_1" value="18"/>
-							<string id="use_higher_team_type" value="no_fallback"/>
-						</record>
-						<record>
-							<string id="id" value="get_stage_teams"/>
-							<record id="competition">
-								<unsigned id="id" value="1668246896"/>
-								<large id="competition" value="186161659521622283"/>
-								<integer id="DBID" value="43344139"/>
-							</record>
-							<string id="seeding_method" value="same_seeding"/>
-							<integer id="seeding" value="1"/>
-							<string id="stage" value="2"/>
 						</record>
 					</list>
 					<record id="shared_round_data">
@@ -12953,6 +12919,7 @@
 								<integer id="time" value="1500"/>
 								<string id="match_rules" value="pen"/>
 								<string id="stadium_rules" value="neutral"/>
+								<integer id="main_stage_name" value="20" />
 								<string id="day_of_week" value="wed"/>
 								<integer id="day_of_month" value="11"/>
 								<string id="month" value="apr"/>
@@ -12965,8 +12932,8 @@
 					</list>
 					<list id="fate_actions"/>
 					<boolean id="reverse_teams" value="true"/>
-					<integer id="minimum_number_teams" value="2"/>
-					<integer id="maximum_number_teams" value="42"/>
+					<integer id="minimum_number_teams" value="20"/>
+					<integer id="maximum_number_teams" value="20"/>
 				</record>
 			</list>
 			<record id="age_check_date">

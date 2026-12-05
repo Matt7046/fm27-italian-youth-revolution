@@ -1,3 +1,16 @@
+# FM27 – Italian Youth Revolution | Fix79
+
+## English
+
+The Coppa Italia Primavera now starts from the second season onward. The draw uses the 20 Primavera 1 affiliates and can run before the September registration deadline. The final is labelled in the fixture calendar.
+
+## Italiano
+
+Corretta la mancata partenza della Coppa Italia Primavera dalla seconda stagione. Il sorteggio coinvolge le 20 affiliate di Primavera 1 e può svolgersi prima della scadenza delle liste di settembre. L’ultima partita è indicata come Finale nel calendario.
+
+---
+
+
 # FM27 – Italian Youth Revolution | Fix69
 
 ## English
