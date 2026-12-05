@@ -1,3 +1,15 @@
+# FM27 – Italian Youth Revolution | Fix80
+
+## English
+
+The final of the Primavera 2 promotion playoffs is now labelled Final in the competition and fixture calendar. The playoff winner earns promotion to Primavera 1.
+
+## Italiano
+
+L’ultimo turno dei playoff di Primavera 2 ora compare come Finale nella competizione e nel calendario. Il vincitore della finale è promosso in Primavera 1.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix79
 
 ## English

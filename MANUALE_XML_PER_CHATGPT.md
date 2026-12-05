@@ -8,7 +8,7 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 **Base precedente: Fix64 — tabellone anticipato e lista dedicata della Coppa Italia Primavera.** Usare l’XML canonico del repository. Le sezioni 31–40 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
 
-**Base corrente: Fix79 del 5 dicembre 2026.** Il Fix79 corregge la Coppa Italia Primavera dalla seconda stagione. Le affiliate Under 18 giocabili sono documentate nella sezione 41.
+**Base corrente: Fix80 del 5 dicembre 2026.** Il Fix80 corregge il nome della finale playoff di Primavera 2 e include la correzione della Coppa Italia Primavera del Fix79.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -901,3 +901,7 @@ Titolo preparato per Steam Workshop: **FM27 – Italian Youth Revolution | Playa
 ## Fix79 — Coppa Italia Primavera dalla seconda stagione
 
 La fase di coppa seleziona le 20 affiliate di Primavera 1. È stato rimosso il requisito che la faceva attendere i playoff di Primavera 2 e la selezione delle squadre dipende dalla divisione corrente. Nel calendario la finale usa il nome fase standard dell’Editor. Il sorteggio resta a fine agosto e le liste si chiudono il 9 settembre.
+
+## Fix80 — Finale playoff Primavera 2
+
+Nel file `ita_u20_1`, fase `prom`, l’ultimo turno usa l’ID 20 (Finale) nel nome del turno, nella data della partita e nei due esiti del turno. Il vincitore è promosso in Primavera 1.

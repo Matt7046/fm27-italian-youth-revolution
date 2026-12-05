@@ -12636,7 +12636,7 @@
 							</record>
 						</record>
 						<record>
-							<integer id="stage_name" value="28"/>
+							<integer id="stage_name" value="20"/>
 							<integer id="number_teams" value="2"/>
 							<integer id="number_matches" value="1"/>
 							<integer id="number_extra_teams" value="0"/>
@@ -12647,7 +12647,7 @@
 								<unsigned id="id" value="1684108389"/>
 								<integer id="time" value="1500"/>
 								<string id="match_rules" value="extra_time, pen"/>
-								<integer id="main_stage_name" value="28"/>
+								<integer id="main_stage_name" value="20"/>
 								<integer id="day_of_month" value="29"/>
 								<string id="month" value="may"/>
 							</record>
@@ -12656,7 +12656,7 @@
 					<list id="fate_actions">
 						<record>
 							<string id="type" value="set_league_fate"/>
-							<integer id="stage_name" value="28"/>
+							<integer id="stage_name" value="20"/>
 							<string id="team" value="winner"/>
 							<string id="new_fate" value="promoted"/>
 							<boolean id="search_child_comps" value="false"/>
@@ -12664,7 +12664,7 @@
 						</record>
 						<record>
 							<string id="type" value="set_league_fate"/>
-							<integer id="stage_name" value="28"/>
+							<integer id="stage_name" value="20"/>
 							<string id="team" value="loser"/>
 							<string id="new_fate" value="none"/>
 							<boolean id="search_child_comps" value="false"/>
