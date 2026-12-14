@@ -12990,7 +12990,7 @@
 						</record>
 					</list>
 				</record>
-				<string id="squad_selection_value" value="custom_competition"/>
+				<string id="squad_selection_value" value="domestic_cup"/>
 				<boolean id="trialists_can_play_in_competitive_fixtures" value="false"/>
 				<list id="squad_selection_eligibility_new">
 					<string value="player_ineligible_for_first_team_or_reserve_youth_within_three_days"/>

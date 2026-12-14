@@ -1,3 +1,15 @@
+# FM27 – Italian Youth Revolution | Fix81
+
+## English
+
+The Coppa Italia Primavera now uses the domestic cup squad registration category. This fixes the registration list disappearing after reloading a save in the reported test.
+
+## Italiano
+
+La Coppa Italia Primavera usa ora la categoria di registrazione Coppa nazionale. Nel test, la lista della rosa resta visibile dopo aver ricaricato il salvataggio.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix80
 
 ## English

@@ -905,3 +905,9 @@ La fase di coppa seleziona le 20 affiliate di Primavera 1. È stato rimosso il r
 ## Fix80 — Finale playoff Primavera 2
 
 Nel file `ita_u20_1`, fase `prom`, l’ultimo turno usa l’ID 20 (Finale) nel nome del turno, nella data della partita e nei due esiti del turno. Il vincitore è promosso in Primavera 1.
+
+## Fix81 — Registrazione Coppa Primavera
+
+La Coppa Primavera (DBID 43344160) usa `domestic_cup` per la selezione della rosa. L’XML cambia esclusivamente questa impostazione rispetto al Fix80. Nel test riferito dall’autore, la lista della Coppa Primavera resta visibile dopo aver ricaricato il salvataggio.
+
+SHA-256 del FMF fornito dall’autore: `c30d2420203fc6720d691a5627647eb7c07d948a2df6ad652e8296b43f99adc8`.
