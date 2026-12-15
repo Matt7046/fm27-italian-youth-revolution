@@ -8,7 +8,7 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 **Base precedente: Fix64 — tabellone anticipato e lista dedicata della Coppa Italia Primavera.** Usare l’XML canonico del repository. Le sezioni 31–40 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
 
-**Base corrente: Fix80 del 5 dicembre 2026.** Il Fix80 corregge il nome della finale playoff di Primavera 2 e include la correzione della Coppa Italia Primavera del Fix79.
+**Base corrente: Fix82.** Il Fix82 corregge i collegamenti delle affiliate Under 23, Under 20 e Under 18 e il calendario della Youth League a 36 squadre. Il Fix81 è il riferimento precedente nel repository.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -911,3 +911,9 @@ Nel file `ita_u20_1`, fase `prom`, l’ultimo turno usa l’ID 20 (Finale) nel n
 La Coppa Primavera (DBID 43344160) usa `domestic_cup` per la selezione della rosa. L’XML cambia esclusivamente questa impostazione rispetto al Fix80. Nel test riferito dall’autore, la lista della Coppa Primavera resta visibile dopo aver ricaricato il salvataggio.
 
 SHA-256 del FMF fornito dall’autore: `c30d2420203fc6720d691a5627647eb7c07d948a2df6ad652e8296b43f99adc8`.
+
+## Fix82 — Affiliate e calendario UEFA Youth League
+
+- Nel nuovo salvataggio controllato dall’autore, Under 23 e Under 20 non mostrano più gli stessi giocatori; l’Under 18 ha una rosa distinta. I collegamenti dei club madre e delle affiliate sono stati corretti usando i modelli Roma e Inter secondo la presenza dell’Under 23.
+- La fase campionato della UEFA Youth League ha 36 squadre e un piano di sei giornate con 18 partite ciascuna. Ogni squadra incontra sei avversarie diverse, tre in casa e tre fuori. Restano 22 posti dalla fase campionato e 10 dal percorso campioni per la fase successiva. L’autore ha confermato in carriera il funzionamento del passaggio.
+- XML sorgente del 15 dicembre 2026 alle 20:55:14 (+01:00), SHA-256 `249e523a2d65a767b36abde89ff96c620bc85e18cdf2e691b58d522df2d472c8`. FMF salvato dall’Editor il 15 dicembre 2026 alle 21:04:51 (+01:00), SHA-256 `08f8d47dab7c341b8cc22f33546bdf860531a5ca3cd468b5bf6cf42c2b83bfa9`.

@@ -1,3 +1,17 @@
+# FM27 – Italian Youth Revolution | Fix82
+
+## English
+
+- **Affiliated teams and squads.** Corrected the links between parent clubs and their playable U23, U20 and U18 teams, placing players in the intended club squads. In the reported in-game check, the U23 and U20 views no longer show the same players; the U18 team also has its own squad.
+- **UEFA Youth League.** Corrected the 36-team league fixture plan: each of the six rounds now contains 18 matches, giving every team six distinct opponents, three home and three away. The author confirmed that the competition progresses to the next stage in a new career.
+
+## Italiano
+
+- **Squadre affiliate e rose.** Corretti i collegamenti tra i club e le rispettive Under 23, Under 20 e Under 18 giocabili, in modo che i giocatori compaiano nelle rose dei club corretti. Nel controllo in gioco riferito dall’autore, Under 23 e Under 20 non mostrano più gli stessi giocatori; anche l’Under 18 ha una rosa distinta.
+- **UEFA Youth League.** Corretto il calendario della fase campionato a 36 squadre: ognuna delle sei giornate prevede 18 partite e ogni squadra affronta sei avversarie diverse, tre in casa e tre in trasferta. L’autore ha confermato il passaggio alla fase successiva in una nuova carriera.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix81
 
 ## English
