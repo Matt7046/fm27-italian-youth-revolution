@@ -24,7 +24,7 @@ Features
 
 🇪🇺 Rebuilt UEFA Youth League, featuring:
 
-26-team league phase.
+36-team league phase.
 
 Six matches per team.
 
@@ -78,7 +78,7 @@ Caratteristiche principali
 
 🇪🇺 UEFA Youth League rinnovata:
 
-Fase campionato con 26 squadre.
+Fase campionato con 36 squadre.
 
 Sei partite per squadra.
 

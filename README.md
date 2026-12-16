@@ -1,6 +1,6 @@
 # FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League
 
-Editor rules for Football Manager 27: playable U23, U20 and U18 teams, including the three Allievi A/B groups, Primavera 1 and 2, UEFA Youth League and the Viareggio domestic cup.
+Editor rules for Football Manager 27: playable U23, U20 and U18 teams, including the three Allievi A/B groups, Primavera 1 and 2, a 36-team UEFA Youth League league phase, and the Viareggio domestic cup.
 
 **Download the editor data and optional logo pack:** [GitHub repository](https://github.com/Matt7046/fm27-italian-youth-revolution)
 
