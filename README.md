@@ -4,6 +4,8 @@ Editor rules for Football Manager 27: playable U23, U20 and U18 teams, including
 
 **Download the editor data and optional logo pack:** [GitHub repository](https://github.com/Matt7046/fm27-italian-youth-revolution)
 
+**XML manuals for future Football Manager editions:** [English](MANUALE_XML_PER_CHATGPT_EN.md) · [Italiano](MANUALE_XML_PER_CHATGPT.md)
+
 ![Italian Youth Revolution – playable U23, U20 and U18](WorkshopMedia/Italian_Youth_Revolution_U23_U20_U18.jpg)
 
 ## Canonical file
