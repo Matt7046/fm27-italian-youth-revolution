@@ -6,9 +6,27 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base precedente: Fix64 — tabellone anticipato e lista dedicata della Coppa Italia Primavera.** Usare l’XML canonico del repository. Le sezioni 31–40 hanno precedenza sulle indicazioni storiche. Il Fix60 è il riferimento di rollback in Git.
+**Base corrente e pubblicata: Fix82.** Usare l’XML canonico del repository. Il Fix82 corregge i collegamenti delle affiliate Under 23, Under 20 e Under 18 e il calendario della Youth League a 36 squadre. Il Fix81 è il riferimento precedente in Git. Le sezioni sui Fix precedenti descrivono esperimenti e configurazioni storiche; non sovrascrivono lo stato corrente.
 
-**Base corrente: Fix82.** Il Fix82 corregge i collegamenti delle affiliate Under 23, Under 20 e Under 18 e il calendario della Youth League a 36 squadre. Il Fix81 è il riferimento precedente nel repository.
+### Stato per chi riprenderà il progetto con FM28 — 16 dicembre 2026
+
+| Tema | Stato e prova disponibile |
+|---|---|
+| Release FM27 | Fix82 pubblicato su GitHub e Steam Workshop. XML e FMF locali hanno gli SHA-256 riportati nella sezione Fix82. La fase `leag` dell’XML canonico ha `number_teams=36`; `chrt` e `cup ` restano nella stessa Youth League. |
+| Calendario Youth League | Sei giornate da 18 partite, sei avversarie distinte per club, tre gare in casa e tre fuori. L’autore ha riferito un test in carriera con passaggio alla fase successiva. |
+| Affiliate e rose | L’autore ha controllato in un nuovo salvataggio che Under 23, Under 20 e Under 18 non mostrino più le stesse rose. La verifica riguarda i club osservati, non tutte le stagioni future. |
+| Campionati Primavera | Primavera 1 e 2 giocabili nella release. Fix80 corregge la finale dei playoff di promozione della Primavera 2; il manuale conserva ID, calendario e regole rosa FM27 da rivalidare in FM28. |
+| Coppe giovanili | Coppa e Supercoppa Primavera hanno regole di rosa dedicate. Fix79 corregge la partenza della Coppa Primavera dalla seconda stagione; Fix81 mantiene visibile la lista della Coppa dopo il caricamento, nel test riferito dall’autore. |
+| Under 18 e Viareggio | Affiliate Under 18 giocabili nei tre gironi Allievi A/B; Viareggio classificato come Coppa Nazionale nel database FM27. I controlli storici sono nelle sezioni 40–41 e Fix69. |
+| Registrazione Youth League | Fix59–62 documentano la lista separata e le correzioni delle finestre e dell’avviso «Non registrato». Gli esiti sono riferiti dall’autore nei test descritti più avanti; rivalidare all’inizio e dopo il cambio stagione. |
+| Corrispondenza Champions → Youth League | **Aperta.** Le 36 partecipanti della fase campionato non sono ancora state dimostrate essere esattamente le giovanili delle 36 qualificate alla Champions League della stessa stagione. Il Fix82 usa ancora selettori Primavera e riserve per nazione nella fase 0. |
+| Porting FM28 e durata | **Da fare.** Nessun ID o comportamento FM28 è stato ancora validato. Non c’è una verifica completa di tutte le competizioni e di tutte le 36 corrispondenze per più stagioni consecutive. |
+
+Priorità FM28: costruire e verificare **prima** una corrispondenza di 36 club Champions → 36 affiliate giovanili, una per club, senza prime squadre e senza duplicati. L’autore ha accettato come traguardo intermedio **32 club recuperati dalla Champions**, con le quattro italiane da aggiungere separatamente; anche questo traguardo non è stato raggiunto in modo riproducibile. Solo dopo intervenire su calendario o altre quote. I test su XML alternativi di dicembre 2026 hanno prodotto conteggi diversi, tra cui 27/36, e in un test in carriera alcune prime squadre sono entrate nella Youth League: nessuna di queste varianti sostituisce Fix82. La causa esatta dei club mancanti non è stata isolata; non attribuirla alle quattro italiane, a Porto/LASK/PSG/Shakhtar, al tempo di selezione o all’indice della fase senza una lista comparata dei 36 club sorgente e dei 36 club di destinazione.
+
+Nell’Editor FM27 è stata osservata la fase campionato Champions `leag` con indice **2**; un nome fase o un indice apparentemente corretto non prova che il selettore recuperi i 36 club nel momento richiesto. Per un nuovo test esportare l’XML dall’Editor, confrontare un solo selettore alla volta con Fix82 e registrare data di selezione, elenco dei club Champions, numero di club trovati, tipo di squadra restituito e risultati in una carriera nuova. Provare separatamente il filtro di nazione e la conversione prima squadra → affiliata. Non creare un XML combinando varianti non verificate.
+
+La Crimea è stata una **diagnosi separata**: l’Editor ha segnalato un blocco su club/qualificazioni della Crimea; sono stati provati campi nazione, residenza e qualificazione alle coppe su club crimeani, e il campo di qualificazione vuoto non è rimasto tale in un export. Non c’è una correzione isolata e verificata che risolva la corrispondenza Champions → Youth League. Non trasportare nel porting FM28 modifiche sperimentali alla Crimea o ai 105 club filtrati per nazione senza nuovo export e test mirato.
 
 ## 0. Obiettivo del progetto (invariante tra versioni)
 
@@ -64,7 +82,7 @@ Preservare piramide A–D, affiliazioni, statistiche individuali, nomi reali (no
 
 | Ruolo | Percorso |
 |---|---|
-| **Release (repo + gioco)** | `Desktop\FM\FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` |
+| **Release sorgente nel repository** | `D:\progetti\fm27-italian-youth-revolution\FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` |
 | Copia editor data | `Documents\Sports Interactive\Football Manager 27\editor data\` (stesso nome `.xml` + `.fmf`) |
 | Questo manuale | `MANUALE_XML_PER_CHATGPT.md` (stesso repo) |
 
@@ -245,7 +263,9 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 ---
 
-## 10. Youth League — architettura storica (registrazione aggiornata nelle sezioni 31–33)
+## 10. Youth League — architettura storica Fix59 (non usare i conteggi come stato Fix82)
+
+I 26 posti del percorso lega descritti qui sotto appartengono alla configurazione storica. **Fix82 ha 36 squadre in `leag`**. La corrispondenza esatta con i 36 club Champions resta aperta, come indicato nello stato per FM28 in testa al manuale.
 
 ### Architettura (una sola competizione)
 
@@ -532,7 +552,7 @@ Test richiesto: nuova carriera, controllare date di almeno una squadra Europa Le
 
 ## 27. Pubblicazione e checklist FM28
 
-Steam FM27: appid `4530370`, publishedfileid `3847441908`; `Aggiorna_FM27_Fix33.vdf` è il riferimento corrente per il commento (vedere §30). Il VDF punta alla cartella contenuti locale dell’autore: aggiornare il percorso sul PC reale e includere il `.fmf` verificato, non solo XML. Non riusare appid/item FM27 per FM28 senza verifica. Non dichiarare pubblicato un file senza conferma Steam.
+Questa checklist è storica; per la base corrente e il problema aperto della corrispondenza Champions → Youth League vale lo stato FM28 in testa al manuale. Steam FM27: appid `4530370`, publishedfileid `3847441908`; il VDF corrente è `Aggiorna_FM27.vdf`. Verificare sempre percorso e `.fmf` prima di pubblicare. Non riusare appid/item FM27 per FM28 senza verifica.
 
 Sequenza FM28:
 
@@ -541,7 +561,7 @@ Sequenza FM28:
 3. Riprodurre Primavera 1/2, playoff e playout, regole rosa 7/8/23/26/27, Coppa e Supercoppa, Viareggio, YL unificata. Aggiornare vincitori iniziali Supercoppa e posti europei. Replicare registrazione U23 C/B senza riattivare limiti falliti.
 4. Preservare domenica 20:45, registrazione 27 e torneo estivo a 8 giornate. Non riportare i Fix 23–28 falliti.
 5. Verificare sintassi XML, diff mirato, Verifica regole editor e salvare `.fmf`; nuova carriera da inizio stagione. Testare fino ad almeno due cambi stagione, compreso calendario e qualificazioni YL fino alla finale.
-6. Matrice di test: U23 selezionabile e giocabile C/B e relative coppe; club normali Gubbio/Alessandria e Milan Futuro o equivalenti; Primavera 1/2 giocabili con zero fuoriquota e statistiche; Coppa finale unica/trofeo; Supercoppa U20 primo e secondo anno/trofeo; Viareggio sorteggio e finale; YL 26 + campioni → 32 → 16 → 8 → finale; torneo estivo annuale (8 giornate, 4 casa/4 trasferta), amichevoli autonome residue, confronto presenze senior/giovanili; nessun crash. Registrare date, club, esito e file esatto. Pubblicare solo dopo verifica.
+6. Matrice di test: U23 selezionabile e giocabile C/B e relative coppe; club normali Gubbio/Alessandria e Milan Futuro o equivalenti; Primavera 1/2 giocabili con zero fuoriquota e statistiche; Coppa finale unica/trofeo; Supercoppa U20 primo e secondo anno/trofeo; Viareggio sorteggio e finale; **YL fase campionato 36 squadre**, con confronto nominativo tra club Champions e affiliate Youth League, poi 32 → 16 → 8 → finale; torneo estivo annuale e amichevoli autonome residue; confronto presenze senior/giovanili; nessun crash. Registrare date, club, esito e file esatto. Pubblicare solo dopo verifica.
 
 Il manuale è una memoria tecnica da allegare insieme all’XML stabile e all’eventuale ramo sperimentale quando si inizierà FM28: non sostituisce i file sorgente né dimostra compatibilità con la futura versione.
 
@@ -816,7 +836,7 @@ Dopo il blocco: `<integer id="max_squad_size" value="25"/>`. Validazione effettu
 
 ## 35. Porting FM28 e successivi: procedura di verifica
 
-1. Salvare questo manuale insieme all'XML canonico Fix60; recuperare il Fix59 dallo storico quando necessario. Esportare le regole vanilla della nuova versione. Prima verificare ID reali, tipi comp, tipi squadra, indici locali e campi disponibili nell'Editor. Non dare per garantita compatibilità XML/FM27→FM28.
+1. Salvare questo manuale insieme all'XML canonico **Fix82**; recuperare i Fix precedenti dallo storico solo per una diagnosi circoscritta. Esportare le regole vanilla della nuova versione. Prima verificare ID reali, tipi comp, tipi squadra, indici locali e campi disponibili nell'Editor. Non dare per garantita compatibilità XML/FM27→FM28.
 2. Riprodurre il progetto per blocchi: U23 senior, Primavera 1/2 e indice nazionale 27 (o equivalente), coppe giovanili, Viareggio, Youth League, torneo estivo. Verificare prima la base italiana e poi l'intero file. Non rimuovere i record vuoti nelle liste indicizzate; non modificare altre coppe UEFA. Usare il file unico come riferimento, non concatenare XML nazionali e continentali a mano.
 3. Per la Youth League mantenere le tre fasi e le qualificazioni interne; preservare la registrazione `custom_competition` incorporata con identificatore del record riconosciuto dalla nuova build. Non imporre `setup_date` del 5 luglio. Verificare che il primo turno abbia una rosa selezionata e il passaggio al luglio successivo avvenga senza errore.
 4. Importare XML, verificare regole con l'Editor; solo l'Editor può scrivere lo stato `verf`. Salvare FMF, avviare nuova carriera (non un save precedente). Testare più stagioni e soprattutto il 9 settembre e il passaggio alla stagione successiva. Controllare calendario, risultati, statistiche, partecipanti, schermate di registrazione e possibilità di usare giocatori U18 esenti, con attenzione a un giocatore U19/U20 stabilmente in prima squadra. Confermare che i giovani legittimamente registrati disputino le gare, non soltanto che un senior abbia zero presenze.
@@ -830,12 +850,12 @@ Dopo il blocco: `<integer id="max_squad_size" value="25"/>`. Validazione effettu
 | `FM27_Italian_Youth_Revolution_59_Test_Data_Creazione_Automatica.xml` | `2b7add1c6927d9475b1ee4e6762fd460df2ca476386446a6236a74858379d3ed` |
 | `FM27_Italian_Youth_Revolution_60_Registrazione_Torneo_Estivo.xml` | `6f6801cab71879f7bfd0ca966b3d7d4253f660cb3897a67eb118aae026dae75b` |
 
-Stato: Fix60 scelto e approvato dall'autore per il rilascio; Fix59 riferimento storico. Ultimo aggiornamento 1 dicembre 2026.
+Stato di questa sezione: i due file e hash qui sopra sono riferimenti **storici** del 1° dicembre 2026. La base corrente è Fix82, documentata in fondo al manuale e nello stato FM28 iniziale.
 
 
-## 36. Cartella FM, GitHub e pubblicazione Fix60
+## 36. Cartella FM, GitHub e pubblicazione Fix60 (storico)
 
-- Cartella di lavoro locale: `Desktop\FM`, non `Desktop\FM27_Mod`. Repository: https://github.com/Matt7046/fm27-italian-youth-revolution. Conservare `.git`, mantenere un solo XML canonico e salvare le revisioni con commit Git. Il ramo remoto, al momento del controllo, risulta aggiornato al commit `bca84a0ed3185738ad2d319e5edfca89b0246b67` del 28/11/2026; il contenuto locale non e' stato ispezionato.
+- Questa sezione fotografa la pubblicazione Fix60 del 1° dicembre. Il repository di lavoro corrente è `D:\progetti\fm27-italian-youth-revolution`, su `main`: https://github.com/Matt7046/fm27-italian-youth-revolution. Conservare `.git`, mantenere un solo XML canonico e salvare le revisioni con commit Git.
 - Fix60 definitivo per scelta dell'autore: rinominare l'XML senza cambiarne i byte. Il Fix59 resta il riferimento di rollback. Il manuale non impone di ricreare file intermedi nel repo.
 - `RELEASE_NOTES.md`: note in italiano e inglese. `Aggiorna_FM27.vdf`: aggiorna lo stesso articolo Steam (appid 4530370, publishedfileid 3847441908, da riconfermare in caso di cambio versione del gioco). Il percorso contenuti e' `Desktop\FM\Workshop`, non l'intero repository. Pubblicare solo l'FMF definitivo generato dal pre-game editor; non includere `.git`, sorgenti, manuali o file di test nel payload Workshop.
 - Il VDF riprende il profilo Windows del precedente VDF (`C:\Users\matte\Desktop`); verificare il percorso effettivo prima della pubblicazione. Non rimuovere la vecchia cartella finche' non sono stati conservati gli eventuali file utili non tracciati da Git, soprattutto gli FMF.
