@@ -16,6 +16,11 @@ Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.t
 
 This is the only rules file to edit and load. Do not recreate `test.xml` for ongoing work.
 
+The published `Workshop/` FMF remains the tested Fix82 release. Earlier
+`Pubblica_FM27_Fix*.bat` scripts, their VDF manifest and local save dumps were
+archived outside this repository. Prepare a new upload manifest only after a
+changed XML passes Editor verification and a new FMF has been tested in game.
+
 ## Install
 
 1. Copy the `.xml` into `Documents\Sports Interactive\Football Manager 27\editor data\`

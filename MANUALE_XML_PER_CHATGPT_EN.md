@@ -73,7 +73,7 @@ The intended counts and dates are FM27 behavior, not FM28 constants. Validate th
 
 The game uses the Editor-saved **`.fmf`**, not a raw XML file. After changing XML, open that exact file in the corresponding pre-game Editor, verify the rules, save the FMF, and start a **new** career. An Editor window that was already open can overwrite a newer XML with older in-memory rules; reload the changed XML before saving.
 
-For FM27 the Steam Workshop app ID is `4530370` and the existing item ID is `3847441908`. `Aggiorna_FM27.vdf` describes the FM27 upload. Confirm the real content folder and FMF before publishing. Do not reuse the FM27 app or item ID for FM28 without checking it. The manuals and test XMLs are repository documentation, not Workshop game payload.
+For FM27 the Steam Workshop app ID is `4530370` and the existing item ID is `3847441908`. The old `Aggiorna_FM27.vdf` and Fix61–82 upload scripts were archived outside the repository on 17 December 2026; recreate the manifest for a verified new FMF. Confirm the real content folder and FMF before publishing. Do not reuse the FM27 app or item ID for FM28 without checking it. The manuals and test XMLs are repository documentation, not Workshop game payload.
 
 ## 5. XML model and version-dependent IDs
 

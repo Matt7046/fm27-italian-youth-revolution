@@ -552,7 +552,7 @@ Test richiesto: nuova carriera, controllare date di almeno una squadra Europa Le
 
 ## 27. Pubblicazione e checklist FM28
 
-Questa checklist è storica; per la base corrente e il problema aperto della corrispondenza Champions → Youth League vale lo stato FM28 in testa al manuale. Steam FM27: appid `4530370`, publishedfileid `3847441908`; il VDF corrente è `Aggiorna_FM27.vdf`. Verificare sempre percorso e `.fmf` prima di pubblicare. Non riusare appid/item FM27 per FM28 senza verifica.
+Questa checklist è storica; per la base corrente e il problema aperto della corrispondenza Champions → Youth League vale lo stato FM28 in testa al manuale. Steam FM27: appid `4530370`, publishedfileid `3847441908`; il vecchio `Aggiorna_FM27.vdf` è stato archiviato fuori dal repository il 17 dicembre 2026. Preparare un nuovo VDF solo dopo verifica del nuovo FMF. Non riusare appid/item FM27 per FM28 senza verifica.
 
 Sequenza FM28:
 
@@ -857,7 +857,7 @@ Stato di questa sezione: i due file e hash qui sopra sono riferimenti **storici*
 
 - Questa sezione fotografa la pubblicazione Fix60 del 1° dicembre. Il repository di lavoro corrente è `D:\progetti\fm27-italian-youth-revolution`, su `main`: https://github.com/Matt7046/fm27-italian-youth-revolution. Conservare `.git`, mantenere un solo XML canonico e salvare le revisioni con commit Git.
 - Fix60 definitivo per scelta dell'autore: rinominare l'XML senza cambiarne i byte. Il Fix59 resta il riferimento di rollback. Il manuale non impone di ricreare file intermedi nel repo.
-- `RELEASE_NOTES.md`: note in italiano e inglese. `Aggiorna_FM27.vdf`: aggiorna lo stesso articolo Steam (appid 4530370, publishedfileid 3847441908, da riconfermare in caso di cambio versione del gioco). Il percorso contenuti e' `Desktop\FM\Workshop`, non l'intero repository. Pubblicare solo l'FMF definitivo generato dal pre-game editor; non includere `.git`, sorgenti, manuali o file di test nel payload Workshop.
+- `RELEASE_NOTES.md`: note in italiano e inglese. Il vecchio `Aggiorna_FM27.vdf` è archiviato fuori dal repository; per un nuovo rilascio usare lo stesso articolo Steam (appid 4530370, publishedfileid 3847441908, da riconfermare in caso di cambio versione del gioco) con un VDF aggiornato. Il percorso contenuti deve contenere solo l'FMF definitivo generato dal pre-game editor, non l'intero repository; non includere `.git`, sorgenti, manuali o file di test nel payload Workshop.
 - Il VDF riprende il profilo Windows del precedente VDF (`C:\Users\matte\Desktop`); verificare il percorso effettivo prima della pubblicazione. Non rimuovere la vecchia cartella finche' non sono stati conservati gli eventuali file utili non tracciati da Git, soprattutto gli FMF.
 - Non dichiarare effettuati push, pubblicazioni o salvataggi nel PC senza riscontro effettivo. Il pacchetto preparato il 01/12/2026 contiene l'XML Fix60 rinominato, questo manuale, note e VDF; non un FMF verificato.
 
