@@ -16,7 +16,12 @@ Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.t
 
 This is the only rules file to edit and load. Do not recreate `test.xml` for ongoing work.
 
-The published `Workshop/` FMF remains the tested Fix82 release. Earlier
+The canonical XML contains Fix83. Its Youth League selection follows Champions
+League qualifiers more closely. In a 2029/30 save, all 32 non-Italian parent
+clubs matched; 34 of 36 clubs matched overall. The six-round league fixture
+plan and progression to the knockout stage were checked in that save.
+
+The `Workshop/` FMF contains Fix83. Earlier
 `Pubblica_FM27_Fix*.bat` scripts, their VDF manifest and local save dumps were
 archived outside this repository. Prepare a new upload manifest only after a
 changed XML passes Editor verification and a new FMF has been tested in game.

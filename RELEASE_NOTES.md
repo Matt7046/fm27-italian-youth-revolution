@@ -1,3 +1,21 @@
+# FM27 – Italian Youth Revolution | Fix83
+
+## English
+
+- **UEFA Youth League.** Qualification is tied more closely to the clubs reaching the Champions League league phase. The Youth League waits for Champions League qualification to finish before its own selection and draw. In the 2029/30 save, all 32 non-Italian parent clubs matched; 34 of the 36 clubs matched overall. The remaining differences were Italian: Milan and Napoli reached the Champions League, while Atalanta U20 and Juventus U20 appeared in the Youth League.
+- **Competition progression.** In the 2029/30 save, all 36 teams played six distinct opponents, with three home matches each. The 22 league qualifiers and 10 champions-path qualifiers formed a 32-team knockout round without duplicates; the round of 16 was played. The 2028/29 season reached its final.
+- **Italian youth clubs.** Set all 54 Under 20 and 40 Under 18 clubs in this rules file to semi-professional status.
+- **Club names.** Repaired the corrupted Südtirol Under 20 names and the Bologna and Cagliari nicknames.
+
+## Italiano
+
+- **UEFA Youth League.** La qualificazione delle giovanili segue più da vicino i club arrivati alla fase campionato della Champions League. La Youth League aspetta la conclusione delle qualificazioni della Champions prima di selezionare le squadre ed effettuare il sorteggio. Nel salvataggio 2029/30 coincidevano tutti i 32 club non italiani, 34 su 36 in totale. Restavano due differenze italiane: Milan e Napoli erano in Champions, mentre Atalanta U20 e Juventus U20 erano in Youth League.
+- **Avanzamento della competizione.** Nel 2029/30 le 36 squadre hanno affrontato sei avversarie distinte, con tre partite casalinghe ciascuna. Le prime 22 della classifica e dieci qualificate dal percorso campioni hanno formato i sedicesimi a 32 senza duplicati; gli ottavi sono stati giocati. La stagione 2028/29 è arrivata alla finale.
+- **Giovanili italiane.** Impostate come semiprofessionistiche tutte le 54 Under 20 e le 40 Under 18 presenti nel file.
+- **Nomi dei club.** Corretti i nomi illeggibili del Südtirol Under 20 e i soprannomi di Bologna e Cagliari.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix82
 
 ## English

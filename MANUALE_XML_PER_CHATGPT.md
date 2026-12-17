@@ -6,25 +6,25 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base corrente e pubblicata: Fix82.** Usare l’XML canonico del repository. Il Fix82 corregge i collegamenti delle affiliate Under 23, Under 20 e Under 18 e il calendario della Youth League a 36 squadre. Il Fix81 è il riferimento precedente in Git. Le sezioni sui Fix precedenti descrivono esperimenti e configurazioni storiche; non sovrascrivono lo stato corrente.
+**Base corrente: Fix83.** Usare l’XML canonico del repository. La Youth League prende le giovanili delle qualificate alla Champions per nazione e aggiunge separatamente le italiane della Primavera. Il calendario mantiene 36 squadre e sei giornate. Le sezioni sui Fix precedenti descrivono esperimenti e configurazioni storiche; non sovrascrivono lo stato corrente.
 
-### Stato per chi riprenderà il progetto con FM28 — 16 dicembre 2026
+### Stato per chi riprenderà il progetto con FM28 — 17 dicembre 2026
 
 | Tema | Stato e prova disponibile |
 |---|---|
-| Release FM27 | Fix82 pubblicato su GitHub e Steam Workshop. XML e FMF locali hanno gli SHA-256 riportati nella sezione Fix82. La fase `leag` dell’XML canonico ha `number_teams=36`; `chrt` e `cup ` restano nella stessa Youth League. |
-| Calendario Youth League | Sei giornate da 18 partite, sei avversarie distinte per club, tre gare in casa e tre fuori. L’autore ha riferito un test in carriera con passaggio alla fase successiva. |
+| Release FM27 | Fix83 è la base corrente. XML e FMF hanno gli SHA-256 riportati nella sezione Fix83. La fase `leag` ha `number_teams=36`; `chrt` e `cup ` restano nella stessa Youth League. |
+| Calendario Youth League | Nel salvataggio 2029/30 risultano sei giornate da 18 partite, sei avversarie distinte per club, tre gare in casa e tre fuori. La classifica coincide con i 108 risultati. Le prime 22 e dieci qualificate dal percorso campioni formano i sedicesimi a 32 senza duplicati. La stagione 2028/29 è arrivata alla finale. |
 | Affiliate e rose | L’autore ha controllato in un nuovo salvataggio che Under 23, Under 20 e Under 18 non mostrino più le stesse rose. La verifica riguarda i club osservati, non tutte le stagioni future. |
 | Campionati Primavera | Primavera 1 e 2 giocabili nella release. Fix80 corregge la finale dei playoff di promozione della Primavera 2; il manuale conserva ID, calendario e regole rosa FM27 da rivalidare in FM28. |
 | Coppe giovanili | Coppa e Supercoppa Primavera hanno regole di rosa dedicate. Fix79 corregge la partenza della Coppa Primavera dalla seconda stagione; Fix81 mantiene visibile la lista della Coppa dopo il caricamento, nel test riferito dall’autore. |
 | Under 18 e Viareggio | Affiliate Under 18 giocabili nei tre gironi Allievi A/B; Viareggio classificato come Coppa Nazionale nel database FM27. I controlli storici sono nelle sezioni 40–41 e Fix69. |
 | Registrazione Youth League | Fix59–62 documentano la lista separata e le correzioni delle finestre e dell’avviso «Non registrato». Gli esiti sono riferiti dall’autore nei test descritti più avanti; rivalidare all’inizio e dopo il cambio stagione. |
-| Corrispondenza Champions → Youth League | **Aperta.** Le 36 partecipanti della fase campionato non sono ancora state dimostrate essere esattamente le giovanili delle 36 qualificate alla Champions League della stessa stagione. Il Fix82 usa ancora selettori Primavera e riserve per nazione nella fase 0. |
+| Corrispondenza Champions → Youth League | **Parziale.** Nel 2029/30 coincidono tutti i 32 club non italiani; tra le italiane coincidono Inter e Roma. Milan e Napoli giocano la Champions, mentre Atalanta U20 e Juventus U20 compaiono nella Youth League. Risultato complessivo: 34 club corrispondenti su 36. |
 | Porting FM28 e durata | **Da fare.** Nessun ID o comportamento FM28 è stato ancora validato. Non c’è una verifica completa di tutte le competizioni e di tutte le 36 corrispondenze per più stagioni consecutive. |
 
-Priorità FM28: costruire e verificare **prima** una corrispondenza di 36 club Champions → 36 affiliate giovanili, una per club, senza prime squadre e senza duplicati. L’autore ha accettato come traguardo intermedio **32 club recuperati dalla Champions**, con le quattro italiane da aggiungere separatamente; anche questo traguardo non è stato raggiunto in modo riproducibile. Solo dopo intervenire su calendario o altre quote. I test su XML alternativi di dicembre 2026 hanno prodotto conteggi diversi, tra cui 27/36, e in un test in carriera alcune prime squadre sono entrate nella Youth League: nessuna di queste varianti sostituisce Fix82. La causa esatta dei club mancanti non è stata isolata; non attribuirla alle quattro italiane, a Porto/LASK/PSG/Shakhtar, al tempo di selezione o all’indice della fase senza una lista comparata dei 36 club sorgente e dei 36 club di destinazione.
+Priorità FM28: completare la corrispondenza di 36 club Champions → 36 affiliate giovanili, una per club. Il traguardo intermedio dei 32 club non italiani è stato raggiunto nel salvataggio 2029/30; le quattro italiane sono selezionate separatamente e due non corrispondono. I test storici su XML alternativi di dicembre 2026 avevano prodotto conteggi diversi, tra cui 27/36 e prime squadre nella Youth League: non descrivono la Fix83. Per modificare la selezione italiana, confrontare sempre i 36 club sorgente e le 36 giovanili nello stesso anno.
 
-Nell’Editor FM27 è stata osservata la fase campionato Champions `leag` con indice **2**; un nome fase o un indice apparentemente corretto non prova che il selettore recuperi i 36 club nel momento richiesto. Per un nuovo test esportare l’XML dall’Editor, confrontare un solo selettore alla volta con Fix82 e registrare data di selezione, elenco dei club Champions, numero di club trovati, tipo di squadra restituito e risultati in una carriera nuova. Provare separatamente il filtro di nazione e la conversione prima squadra → affiliata. Non creare un XML combinando varianti non verificate.
+Nell’Editor FM27 è stata osservata la fase campionato Champions `leag` con indice **2**. Per un nuovo test esportare l’XML dall’Editor, confrontare un solo selettore alla volta con Fix83 e registrare data di selezione, elenco dei club Champions, tipo di squadra restituito e risultati in una carriera nuova. Provare separatamente il filtro di nazione e la conversione prima squadra → affiliata.
 
 La Crimea è stata una **diagnosi separata**: l’Editor ha segnalato un blocco su club/qualificazioni della Crimea; sono stati provati campi nazione, residenza e qualificazione alle coppe su club crimeani, e il campo di qualificazione vuoto non è rimasto tale in un export. Non c’è una correzione isolata e verificata che risolva la corrispondenza Champions → Youth League. Non trasportare nel porting FM28 modifiche sperimentali alla Crimea o ai 105 club filtrati per nazione senza nuovo export e test mirato.
 
@@ -263,9 +263,9 @@ Oggetti da non confondere: shell u20 / rename sbagliati con stesso low DBID e hi
 
 ---
 
-## 10. Youth League — architettura storica Fix59 (non usare i conteggi come stato Fix82)
+## 10. Youth League — architettura storica Fix59 (non usare i conteggi come stato Fix83)
 
-I 26 posti del percorso lega descritti qui sotto appartengono alla configurazione storica. **Fix82 ha 36 squadre in `leag`**. La corrispondenza esatta con i 36 club Champions resta aperta, come indicato nello stato per FM28 in testa al manuale.
+I 26 posti del percorso lega descritti qui sotto appartengono alla configurazione storica. **Fix83 ha 36 squadre in `leag`**. La corrispondenza è 34/36 nel salvataggio 2029/30; le due differenze sono italiane.
 
 ### Architettura (una sola competizione)
 
@@ -836,7 +836,7 @@ Dopo il blocco: `<integer id="max_squad_size" value="25"/>`. Validazione effettu
 
 ## 35. Porting FM28 e successivi: procedura di verifica
 
-1. Salvare questo manuale insieme all'XML canonico **Fix82**; recuperare i Fix precedenti dallo storico solo per una diagnosi circoscritta. Esportare le regole vanilla della nuova versione. Prima verificare ID reali, tipi comp, tipi squadra, indici locali e campi disponibili nell'Editor. Non dare per garantita compatibilità XML/FM27→FM28.
+1. Salvare questo manuale insieme all'XML canonico **Fix83**; recuperare i Fix precedenti dallo storico solo per una diagnosi circoscritta. Esportare le regole vanilla della nuova versione. Prima verificare ID reali, tipi comp, tipi squadra, indici locali e campi disponibili nell'Editor. Non dare per garantita compatibilità XML/FM27→FM28.
 2. Riprodurre il progetto per blocchi: U23 senior, Primavera 1/2 e indice nazionale 27 (o equivalente), coppe giovanili, Viareggio, Youth League, torneo estivo. Verificare prima la base italiana e poi l'intero file. Non rimuovere i record vuoti nelle liste indicizzate; non modificare altre coppe UEFA. Usare il file unico come riferimento, non concatenare XML nazionali e continentali a mano.
 3. Per la Youth League mantenere le tre fasi e le qualificazioni interne; preservare la registrazione `custom_competition` incorporata con identificatore del record riconosciuto dalla nuova build. Non imporre `setup_date` del 5 luglio. Verificare che il primo turno abbia una rosa selezionata e il passaggio al luglio successivo avvenga senza errore.
 4. Importare XML, verificare regole con l'Editor; solo l'Editor può scrivere lo stato `verf`. Salvare FMF, avviare nuova carriera (non un save precedente). Testare più stagioni e soprattutto il 9 settembre e il passaggio alla stagione successiva. Controllare calendario, risultati, statistiche, partecipanti, schermate di registrazione e possibilità di usare giocatori U18 esenti, con attenzione a un giocatore U19/U20 stabilmente in prima squadra. Confermare che i giovani legittimamente registrati disputino le gare, non soltanto che un senior abbia zero presenze.
@@ -850,7 +850,7 @@ Dopo il blocco: `<integer id="max_squad_size" value="25"/>`. Validazione effettu
 | `FM27_Italian_Youth_Revolution_59_Test_Data_Creazione_Automatica.xml` | `2b7add1c6927d9475b1ee4e6762fd460df2ca476386446a6236a74858379d3ed` |
 | `FM27_Italian_Youth_Revolution_60_Registrazione_Torneo_Estivo.xml` | `6f6801cab71879f7bfd0ca966b3d7d4253f660cb3897a67eb118aae026dae75b` |
 
-Stato di questa sezione: i due file e hash qui sopra sono riferimenti **storici** del 1° dicembre 2026. La base corrente è Fix82, documentata in fondo al manuale e nello stato FM28 iniziale.
+Stato di questa sezione: i due file e hash qui sopra sono riferimenti **storici** del 1° dicembre 2026. La base corrente è Fix83, documentata in fondo al manuale e nello stato FM28 iniziale.
 
 
 ## 36. Cartella FM, GitHub e pubblicazione Fix60 (storico)
@@ -937,3 +937,11 @@ SHA-256 del FMF fornito dall’autore: `c30d2420203fc6720d691a5627647eb7c07d948a
 - Nel nuovo salvataggio controllato dall’autore, Under 23 e Under 20 non mostrano più gli stessi giocatori; l’Under 18 ha una rosa distinta. I collegamenti dei club madre e delle affiliate sono stati corretti usando i modelli Roma e Inter secondo la presenza dell’Under 23.
 - La fase campionato della UEFA Youth League ha 36 squadre e un piano di sei giornate con 18 partite ciascuna. Ogni squadra incontra sei avversarie diverse, tre in casa e tre fuori. Restano 22 posti dalla fase campionato e 10 dal percorso campioni per la fase successiva. L’autore ha confermato in carriera il funzionamento del passaggio.
 - XML sorgente del 15 dicembre 2026 alle 20:55:14 (+01:00), SHA-256 `249e523a2d65a767b36abde89ff96c620bc85e18cdf2e691b58d522df2d472c8`. FMF salvato dall’Editor il 15 dicembre 2026 alle 21:04:51 (+01:00), SHA-256 `08f8d47dab7c341b8cc22f33546bdf860531a5ca3cd468b5bf6cf42c2b83bfa9`.
+
+## Fix83 — Selezione Youth League più vicina alla Champions
+
+- La fase campionato recupera le giovanili dei club qualificati alla Champions attraverso selettori per nazione; le italiane della Primavera sono aggiunte separatamente. La selezione e il sorteggio aspettano la conclusione delle qualificazioni della Champions. Il limite dei selettori per nazione è sette, salvo il caso finale dell’Austria senza limite. Non confondere le regole di qualificazione con i selettori della fase 0.
+- Nel salvataggio del 7 marzo 2030, la stagione 2029/30 mostra 36 squadre, sei giornate da 18 partite, sei avversarie distinte e tre gare in casa per squadra. La classifica coincide con i 108 risultati. Le prime 22 della classifica e dieci qualificate dal percorso campioni formano i sedicesimi a 32 senza duplicati; gli ottavi sono stati giocati. La stagione 2028/29 è arrivata alla finale.
+- Il confronto 2029/30 con la Champions è **34/36**: tutti i 32 club non italiani coincidono. In Italia coincidono Inter e Roma; Milan e Napoli sono in Champions, Atalanta Under 20 e Juventus Under 20 in Youth League. Questo è il limite noto della Fix83, da non descrivere come una corrispondenza esatta.
+- I 54 club Under 20 e i 40 Under 18 nominati nell’XML hanno valore semiprofessionistico `2`. Corretti i nomi illeggibili del Südtirol Under 20 e i soprannomi di Bologna e Cagliari già corrotti nel file precedente alle modifiche alla Crimea.
+- XML canonico SHA-256: `f4dedc8e72e44f6afd217cbf45781a6863aea2ce2a06b7fbe5bcecdfdcde5c6d`. FMF esportato dall’Editor SHA-256: `3b4314578abbbe36da38790c7797ccad3bdf1b7aa0bf13c3d0943e94fe09aa0c`.

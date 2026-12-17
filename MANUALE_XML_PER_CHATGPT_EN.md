@@ -1,39 +1,39 @@
 # XML Manual — Italian Youth Revolution (FM27 and future editions)
 
-This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix82 XML and the most recent verified Editor and career tests.
+This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix83 XML and the most recent verified Editor and career tests.
 
 Project author: **Matt7046**. Never invent database IDs, unique IDs, packed `large` values, nations, clubs, or editor enum values. Read them from the target Editor export.
 
-## 1. Current baseline and evidence — 16 December 2026
+## 1. Current baseline and evidence — 17 December 2026
 
-**Fix82 is the current FM27 baseline published on GitHub and Steam Workshop.** Its canonical XML and Workshop FMF are in this repository. Fix81 is the preceding Git revision. Fix59–64 and Fix69–80 remain useful diagnostic history; they are not the current release.
+**Fix83 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
 
 | Area | Current status and evidence |
 |---|---|
 | UEFA Youth League structure | The canonical XML has one Youth League competition, DBID `214404`, with league stage `leag` (index 0, `number_teams=36`), champions path `chrt` (index 1), and knockout stage `cup ` (index 2). The trailing space in `cup ` is part of the stage ID. |
-| Youth League fixtures | Fix82 has six league matchdays of 18 fixtures each. Every team faces six distinct opponents: three home and three away. The author reported that a new career progressed to the following stage. |
+| Youth League fixtures | The 2029/30 save has six league matchdays of 18 fixtures. All 36 teams faced six distinct opponents, three home and three away. Its table agrees with all 108 league results; the 22 league qualifiers and 10 champions-path qualifiers formed a 32-team knockout round without duplicates. The 2028/29 season reached its final. |
 | U23, U20 and U18 affiliations | Fix82 corrects parent club and affiliate links. In the author's new-save check, U23 and U20 no longer displayed the same players and the U18 side had its own squad. This does not establish that every club and future season was tested. |
 | Primavera leagues | Primavera 1 and 2 are playable. Fix80 corrected the Primavera 2 promotion playoff final; the winner is promoted to Primavera 1. |
 | Youth cups | The Primavera Cup and Super Cup use dedicated squad registration. Fix79 addressed the Cup starting in the second season; in the Fix81 test, the Cup registration list remained visible after reloading the save. |
 | U18 and Viareggio | U18 affiliates are playable in all three Allievi A/B groups. The Viareggio Tournament is classified as a domestic cup in the FM27 database. |
 | Youth League squad registration | Fix59–62 introduced and corrected the independent list, registration windows, and misleading “Unregistered” warning. These are author-reported tests, not blanket validation across all clubs or seasons. |
-| Exact Champions-to-Youth-League participants | **Open.** Having 36 Youth League teams does not prove that they are the youth affiliates of the 36 Champions League clubs in that season. The published Fix82 stage still uses a Primavera selector and nation-based reserve selectors. |
+| Exact Champions-to-Youth-League participants | **Partly resolved.** In the 2029/30 save, all 32 non-Italian parent clubs match the Champions League league phase. Two of four Italian clubs match: Inter and Roma. Champions League clubs Milan and Napoli are replaced by Atalanta U20 and Juventus U20 in the Youth League. The exact 36-for-36 mapping remains open. |
 | FM28 port and long-run behavior | **Not yet tested.** IDs, enums, dates, selection order, affiliation mapping, and behavior over several seasons must be checked in the FM28 Editor and a new career. |
 
-Canonical Fix82 SHA-256 values:
+Canonical Fix83 SHA-256 values:
 
 | Artifact | SHA-256 |
 |---|---|
-| `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` | `249e523a2d65a767b36abde89ff96c620bc85e18cdf2e691b58d522df2d472c8` |
-| `Workshop/FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.fmf` | `08f8d47dab7c341b8cc22f33546bdf860531a5ca3cd468b5bf6cf42c2b83bfa9` |
+| `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` | `f4dedc8e72e44f6afd217cbf45781a6863aea2ce2a06b7fbe5bcecdfdcde5c6d` |
+| `Workshop/FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.fmf` | `3b4314578abbbe36da38790c7797ccad3bdf1b7aa0bf13c3d0943e94fe09aa0c` |
 
 These hashes identify the files checked for this manual. A later release must record its own hashes and test evidence.
 
 ## 2. Open Champions League participant problem
 
-The desired first result is **36 Champions League clubs mapped one-to-one to 36 youth affiliates** in the Youth League league stage, with no senior sides and no duplicates. The author accepted an intermediate result of **32 clubs sourced from the Champions League**, then four Italian youth clubs added separately. That intermediate result has not been reached reproducibly either.
+The target remains **36 Champions League clubs mapped one-to-one to 36 youth affiliates** in the Youth League league stage. Fix83 reached the intermediate result in the tested 2029/30 season: all 32 non-Italian clubs match, with four Italian Under 20 teams selected separately. Two of those four Italians do not match their Champions League parents.
 
-Alternative FM27 XML tests returned different counts, including 27 of 36. A career test also put some senior sides in the Youth League. No isolated comparison established the cause of the missing clubs. Do not assume the missing four were the Italian clubs or Porto, LASK, PSG and Shakhtar; those names were hypotheses, not a confirmed missing-club list.
+Earlier experimental XMLs returned different counts, including 27 of 36, and sometimes selected senior sides. Those results are historical; they do not describe Fix83. In the 2029/30 save, the exact remaining mismatch is Milan and Napoli versus Atalanta U20 and Juventus U20.
 
 The FM27 Editor showed the Champions League league stage `leag` at **index 2**. A correct-looking stage ID or index does not prove that the selector can retrieve all 36 clubs on the Youth League selection date. Test these questions separately:
 
@@ -43,11 +43,11 @@ The FM27 Editor showed the Champions League league stage `leag` at **index 2**. 
 4. Does the reserve-team conversion return an affiliate, a different age group, the parent senior club, or no club? Record the parent and selected team IDs.
 5. Are any clubs duplicated, already assigned to another Youth League path, or displaced by the four Italian Primavera choices?
 
-For each trial, export the Editor XML and diff one selector change against Fix82. Record the exact file, selection date, source list, selected list, team type, Editor result, and new-career result. A rule-verification pass alone cannot establish that the 36 participants are the intended teams.
+For each trial, export the Editor XML and diff one selector change against Fix83. Record the exact file, selection date, source list, selected list, team type, Editor result, and new-career result. A rule-verification pass alone cannot establish that the 36 participants are the intended teams.
 
 ### Crimea investigation is separate
 
-The FM27 Editor reported a Crimea-related club/qualification error during experimental work. Nation, nation of residence, and cup qualification nation fields were tested on Crimean clubs; an empty cup qualification field did not persist as an empty value in an Editor export. The alternative Crimea edits have **not** been isolated as a solution to Champions-to-Youth-League selection. Do not carry those edits, or a mass change to the 105 clubs shown by the Crimea nation filter, into FM28 without a targeted fresh export and test. Preserve the Fix82 release while investigating.
+The FM27 Editor reported a Crimea-related club/qualification error during experimental work. Nation, nation of residence, and cup qualification nation fields were tested on Crimean clubs; an empty cup qualification field did not persist as an empty value in an Editor export. Do not carry Crimea changes into FM28 without a targeted fresh export and test. Preserve the Fix83 baseline while investigating.
 
 ## 3. Project goals that must survive a port
 
@@ -144,7 +144,7 @@ Do not add `reserve_type` or an ignore list to a known affiliate pointer without
 
 ## 7. Youth League rules and tested limits
 
-Fix82 uses one competition with the following FM27 stages:
+Fix83 uses one competition with the following FM27 stages:
 
 | Stage | Index | Current role |
 |---|---|
@@ -156,7 +156,7 @@ The FM27 qualification plan has 22 places from the league stage and 10 from the 
 
 `dont_add_stage_if_not_enough_teams=true` skipped the stage in the author's test; it did not repair verification. Keep the current `false` values for the champions path and Youth League round of 32 unless a new isolated test proves a change. A temporary Editor shortage while qualifying stages remain unfinished is different from an absent stage in the career.
 
-Fix82's league-stage team list has one Primavera division selector followed by nation-based reserve selectors. **It does not yet provide the required one-to-one Champions participant mapping.** The old 26-team league description in the Italian manual belongs to Fix59 history. Never use that 26-team quota as the current FM27 or FM28 target.
+Fix83's league-stage selectors draw youth teams from Champions League qualifiers by nation and add Italian Primavera teams separately. The tested result is 34 matching parent clubs out of 36, including every non-Italian club. **The one-to-one mapping remains incomplete for Italy.** The old 26-team league description in the Italian manual belongs to Fix59 history.
 
 The separate Youth League squad-registration sequence matters when porting:
 
@@ -205,7 +205,7 @@ Parsing XML proves only well-formed syntax. Editor rule verification proves rule
 
 ## 10. FM28 porting procedure
 
-1. Start from the exact canonical Fix82 XML and this manual. Keep the old Italian chronology as reference for specific failures. Export FM28 vanilla Italian and UEFA rules before editing.
+1. Start from the exact canonical Fix83 XML and this manual. Keep the old Italian chronology as reference for specific failures. Export FM28 vanilla Italian and UEFA rules before editing.
 2. Build an FM28 ID map from the Editor: competition DBID and unique/`large`, parent and affiliate team IDs, stage IDs and indexes, squad-rule indexes, database properties, age categories and relevant enum values. Do not copy FM27 `orvs`, `svvs`, `version`, `rule_group_version`, `EdBr` or packed IDs blindly.
 3. Import the old XML only if the FM28 Editor accepts it without changing unrelated rules. Otherwise rebuild by component: senior U23 pyramid; Primavera 1/2; youth cups; Viareggio; Youth League; summer tournament. Preserve indexed blank records and current competition boundaries.
 4. For the Champions-to-Youth-League problem, first demonstrate 32 externally sourced youth affiliates if using the author's accepted intermediate approach, then account for four Italian affiliates; finally compare all 36 Youth League entries one by one to the 36 Champions clubs. Check the first season and subsequent seasons separately.
@@ -224,6 +224,7 @@ Parsing XML proves only well-formed syntax. Editor rule verification proves rule
 | Fix63–64 | Super Cup/Cup eligibility and Primavera Cup scheduling and registration work. |
 | Fix65 and Fix69 | Playable U18 affiliates, initial youth assignments, direct U20–U18 links and city corrections. |
 | Fix79–81 | Primavera Cup second-season start, Primavera 2 promotion final and Cup registration persistence. |
-| **Fix82** | **Current published baseline**: affiliate/squad corrections and 36-team Youth League six-match fixture plan. |
+| Fix82 | Affiliate/squad corrections and 36-team Youth League six-match fixture plan. |
+| **Fix83** | **Current published baseline**: Champions-linked Youth League selection for all 32 non-Italian clubs in the tested 2029/30 season; 34/36 parent clubs match overall. Italian U20 and U18 clubs are semi-professional. |
 
-For exact historic XML fragments, older hashes and rejected approaches, read [the Italian manual](MANUALE_XML_PER_CHATGPT.md) and [release notes](RELEASE_NOTES.md). Use those records to diagnose a specific problem, not to replace the current Fix82 baseline.
+For exact historic XML fragments, older hashes and rejected approaches, read [the Italian manual](MANUALE_XML_PER_CHATGPT.md) and [release notes](RELEASE_NOTES.md). Use those records to diagnose a specific problem, not to replace the current Fix83 baseline.
