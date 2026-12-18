@@ -16,11 +16,14 @@ Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.t
 
 This is the only rules file to edit and load. Do not recreate `test.xml` for ongoing work.
 
-The canonical XML and `Workshop/` FMF contain **Fix85**. The author reported that
-squad registration for the Campionato Nazionale Allievi, UEFA Youth League and
-Viareggio Tournament now survives saving and reloading a career. The final
-file passed the Editor's 7/7 competition check on 18 December 2026. Fix84's
-Under 20 affiliation corrections remain included.
+The canonical XML and `Workshop/` FMF contain **Fix86**. The author confirmed
+the corrected U23 affiliations for Juventus, Milan and Atalanta, automatic
+placement of new youth players in U18 teams at clubs without a U23, and U20
+teams in the Primavera Super Cup. The reputations of 37 matching U20/U18 pairs
+were exchanged; the updated rules passed the Editor's 7/7 competition check
+on 18 December 2026. The Premier Division International Cup U21 rules are
+included with Arsenal and Liverpool replacing the Juventus/Zebre and Milan
+registrations. Start a new career to apply the database changes.
 
 Earlier
 `Pubblica_FM27_Fix*.bat` scripts, their VDF manifest and local save dumps were

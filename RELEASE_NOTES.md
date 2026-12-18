@@ -1,3 +1,23 @@
+# FM27 – Italian Youth Revolution | Fix86
+
+## English
+
+- Corrected the U23 affiliations of Juventus, Milan and Atalanta in the author's latest Editor export.
+- In the author's career test, the computer assigned new youth players to the U18 team for clubs without a U23 team. The Primavera Super Cup field also consisted of U20 teams.
+- Exchanged reputation values across 37 matching Italian U20/U18 pairs: each U20 now has reputation 1000 and its U18 counterpart has the U20 club's previous value. The Editor passed all 7 competition checks after this change; its longer-term in-game effect remains to be tested.
+- Added the Premier Division International Cup U21 rules to the Italian rules file. Arsenal and Liverpool replace the Juventus/Zebre and Milan registrations in that reserve competition. The author observed that registering Juventus had created a synthetic Juventus U21; the manual documents this behavior.
+- Start a new career with the updated FMF. Use only one version of the mod at a time.
+
+## Italiano
+
+- Corrette le affiliazioni delle Under 23 di Juventus, Milan e Atalanta nell'ultimo export dell'Editor dell'autore.
+- Nella prova in carriera riferita dall'autore, la CPU ha assegnato i nuovi giovani alle Under 18 dei club senza Under 23. La Supercoppa Primavera è stata disputata dalle Under 20.
+- Scambiate le reputazioni di 37 coppie italiane Under 20/Under 18: ogni Under 20 ha ora reputazione 1000 e la rispettiva Under 18 ha il precedente valore della Under 20. Dopo questa modifica l'Editor ha verificato tutti e 7 i campionati; gli effetti in gioco nelle stagioni successive restano da provare.
+- Aggiunte le regole della Premier Division International Cup U21 al file delle regole italiane. Arsenal e Liverpool sostituiscono le iscrizioni di Juventus/Zebre e Milan in questo torneo riserve. L'autore ha osservato che l'iscrizione della Juventus creava una Juventus Under 21 fittizia; il manuale documenta il comportamento.
+- Avviare una nuova carriera con l'FMF aggiornato e attivare una sola versione della mod.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix85
 
 ## English
