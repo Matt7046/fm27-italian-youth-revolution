@@ -1,3 +1,19 @@
+# FM27 – Italian Youth Revolution | Fix84
+
+## English
+
+- Corrected the parent affiliation recorded for 23 Italian Under 20 clubs. Earlier Fix82 and Fix83 files could attach those clubs to an unrelated parent even when a later XML field patch named the intended club.
+- Linked Brescia Under 20 to Union Brescia rather than the former Brescia club. The Union Brescia Under 18 link to the same Under 20 club remains in place.
+- The author verified all 7 competition rule sets in the FM27 Editor and saved a new FMF on 18 December 2026. A new-career test of these affiliations has not yet been reported. Start a new career to apply database changes.
+
+## Italiano
+
+- Corretta l’affiliazione al club madre di 23 Under 20 italiane. Nei file Fix82 e Fix83 queste squadre potevano risultare affiliate a un club estraneo, anche se una successiva modifica di campo nell’XML indicava quello voluto.
+- Brescia Under 20 ora è affiliata a Union Brescia, anziché alla vecchia società Brescia. Rimane il collegamento tra Union Brescia Under 18 e la stessa Under 20.
+- L’autore ha verificato tutti e 7 i campionati nell’Editor FM27 e salvato un nuovo FMF il 18 dicembre 2026. Il comportamento delle affiliazioni in una nuova carriera resta da controllare. Le modifiche al database richiedono una nuova carriera.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix83
 
 ## English

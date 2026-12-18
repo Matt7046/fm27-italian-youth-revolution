@@ -6,15 +6,15 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base corrente: Fix83.** Usare l’XML canonico del repository. La Youth League prende le giovanili delle qualificate alla Champions per nazione e aggiunge separatamente le italiane della Primavera. Il calendario mantiene 36 squadre e sei giornate. Le sezioni sui Fix precedenti descrivono esperimenti e configurazioni storiche; non sovrascrivono lo stato corrente.
+**Base corrente: Fix84.** Usare l’XML canonico del repository. La Youth League prende le giovanili delle qualificate alla Champions per nazione e aggiunge separatamente le italiane della Primavera. Il calendario mantiene 36 squadre e sei giornate. Fix84 corregge 23 affiliazioni Under 20, inclusa Brescia Under 20 → Union Brescia. Le sezioni sui Fix precedenti descrivono esperimenti e configurazioni storiche; non sovrascrivono lo stato corrente.
 
-### Stato per chi riprenderà il progetto con FM28 — 17 dicembre 2026
+### Stato per chi riprenderà il progetto con FM28 — 18 dicembre 2026
 
 | Tema | Stato e prova disponibile |
 |---|---|
-| Release FM27 | Fix83 è la base corrente. XML e FMF hanno gli SHA-256 riportati nella sezione Fix83. La fase `leag` ha `number_teams=36`; `chrt` e `cup ` restano nella stessa Youth League. |
+| Release FM27 | Fix84 è la base corrente. XML e FMF hanno gli SHA-256 riportati nella sezione Fix84. La fase `leag` ha `number_teams=36`; `chrt` e `cup ` restano nella stessa Youth League. |
 | Calendario Youth League | Nel salvataggio 2029/30 risultano sei giornate da 18 partite, sei avversarie distinte per club, tre gare in casa e tre fuori. La classifica coincide con i 108 risultati. Le prime 22 e dieci qualificate dal percorso campioni formano i sedicesimi a 32 senza duplicati. La stagione 2028/29 è arrivata alla finale. |
-| Affiliate e rose | L’autore ha controllato in un nuovo salvataggio che Under 23, Under 20 e Under 18 non mostrino più le stesse rose. La verifica riguarda i club osservati, non tutte le stagioni future. |
+| Affiliate e rose | Fix84 corregge 23 Under 20 il cui elenco di affiliazioni indicava un club madre errato in Fix82/83. Brescia Under 20 punta a Union Brescia. L’Editor ha verificato 7/7 campionati; il comportamento in una nuova carriera resta da controllare. |
 | Campionati Primavera | Primavera 1 e 2 giocabili nella release. Fix80 corregge la finale dei playoff di promozione della Primavera 2; il manuale conserva ID, calendario e regole rosa FM27 da rivalidare in FM28. |
 | Coppe giovanili | Coppa e Supercoppa Primavera hanno regole di rosa dedicate. Fix79 corregge la partenza della Coppa Primavera dalla seconda stagione; Fix81 mantiene visibile la lista della Coppa dopo il caricamento, nel test riferito dall’autore. |
 | Under 18 e Viareggio | Affiliate Under 18 giocabili nei tre gironi Allievi A/B; Viareggio classificato come Coppa Nazionale nel database FM27. I controlli storici sono nelle sezioni 40–41 e Fix69. |
@@ -850,7 +850,7 @@ Dopo il blocco: `<integer id="max_squad_size" value="25"/>`. Validazione effettu
 | `FM27_Italian_Youth_Revolution_59_Test_Data_Creazione_Automatica.xml` | `2b7add1c6927d9475b1ee4e6762fd460df2ca476386446a6236a74858379d3ed` |
 | `FM27_Italian_Youth_Revolution_60_Registrazione_Torneo_Estivo.xml` | `6f6801cab71879f7bfd0ca966b3d7d4253f660cb3897a67eb118aae026dae75b` |
 
-Stato di questa sezione: i due file e hash qui sopra sono riferimenti **storici** del 1° dicembre 2026. La base corrente è Fix83, documentata in fondo al manuale e nello stato FM28 iniziale.
+Stato di questa sezione: i due file e hash qui sopra sono riferimenti **storici** del 1° dicembre 2026. La base corrente è Fix84, documentata in fondo al manuale e nello stato FM28 iniziale.
 
 
 ## 36. Cartella FM, GitHub e pubblicazione Fix60 (storico)
@@ -945,3 +945,10 @@ SHA-256 del FMF fornito dall’autore: `c30d2420203fc6720d691a5627647eb7c07d948a
 - Il confronto 2029/30 con la Champions è **34/36**: tutti i 32 club non italiani coincidono. In Italia coincidono Inter e Roma; Milan e Napoli sono in Champions, Atalanta Under 20 e Juventus Under 20 in Youth League. Questo è il limite noto della Fix83, da non descrivere come una corrispondenza esatta.
 - I 54 club Under 20 e i 40 Under 18 nominati nell’XML hanno valore semiprofessionistico `2`. Corretti i nomi illeggibili del Südtirol Under 20 e i soprannomi di Bologna e Cagliari già corrotti nel file precedente alle modifiche alla Crimea.
 - XML canonico SHA-256: `f4dedc8e72e44f6afd217cbf45781a6863aea2ce2a06b7fbe5bcecdfdcde5c6d`. FMF esportato dall’Editor SHA-256: `3b4314578abbbe36da38790c7797ccad3bdf1b7aa0bf13c3d0943e94fe09aa0c`.
+
+## Fix84 — Affiliazioni dei club Under 20 (18 dicembre 2026)
+
+- Nei file Fix82 e Fix83, 23 Under 20 avevano nei due record completi `property=1130456684` un club madre errato. Le modifiche successive dei singoli campi indicavano il club corretto, ma nell’Editor prevalevano i record completi: il caso Lazio Under 20 → Pescara è stato osservato direttamente dall’autore.
+- I record completi ora puntano al club madre previsto per Pescara, Como, Cesena, Sassuolo, Bologna, SPAL, Parma, Monza, Roma, Lazio, Frosinone, Torino, Novara, Fiorentina, Empoli, Palermo, Cagliari, Lecce, Genoa, AlbinoLeffe, Spezia, Brescia e Hellas Verona Under 20. Per Brescia Under 20 il club madre è **Union Brescia**, non il vecchio Brescia; il collegamento della Union Brescia Under 18 alla stessa Under 20 resta presente.
+- Modificati solo i riferimenti di affiliazione interessati rispetto alla Fix83. L’autore ha verificato **7/7 campionati** nell’Editor e salvato l’FMF il 18 dicembre 2026. La verifica in una nuova carriera e nelle stagioni successive rimane da eseguire.
+- XML canonico SHA-256: `58345ce611ffde9cbaf8f51a4fe84b91513b08588ec21a2d70f3d63f9c6131f1`. FMF Workshop SHA-256: `0e0f17459a98e46ae5e130d96f15d7f30e7f4b3ad823edbb24f16a737efde99b`.
