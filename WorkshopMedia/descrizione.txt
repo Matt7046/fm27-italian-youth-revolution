@@ -1,5 +1,11 @@
 FM27 – Italian Youth Revolution | Playable U23, U20 & U18 Leagues
 
+Fix85 (18 December 2026): Fixed squad registration for the Campionato Nazionale Allievi, UEFA Youth League and Viareggio Tournament after saving and reloading a career, as reported in the author's test. The FM27 Editor verified all 7 competition rule sets. Start a new career with this update.
+
+Optional logos for the new Youth League and Viareggio competition records are available on GitHub:
+https://github.com/Matt7046/fm27-italian-youth-revolution/tree/main/Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni
+Copy the entire "Italian Youth Revolution - Loghi Competizioni" folder, including config.xml and both PNG files, into Documents\Sports Interactive\Football Manager 27\graphics\logos\, then reload the skin or restart FM27. These logos are separate from the Workshop FMF.
+
 Manage the future. Develop the next generation. Conquer Europe.
 
 Discover a new way to experience Italian football in Football Manager 2027.
@@ -53,6 +59,12 @@ Donations
 Thank you for your support.
 
 https://www.paypal.com/paypalme/Matt7046
+
+Fix85 (18 dicembre 2026): corrette le registrazioni del Campionato Nazionale Allievi, della UEFA Youth League e del Torneo di Viareggio dopo salvataggio e caricamento della carriera, secondo la prova riferita dall'autore. L'Editor FM27 ha verificato tutti e 7 i campionati. Avvia una nuova carriera con questo aggiornamento.
+
+I loghi facoltativi per le nuove competizioni Youth League e Viareggio sono su GitHub:
+https://github.com/Matt7046/fm27-italian-youth-revolution/tree/main/Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni
+Copia l'intera cartella "Italian Youth Revolution - Loghi Competizioni", inclusi config.xml ed entrambi i PNG, in Documents\Sports Interactive\Football Manager 27\graphics\logos\, poi ricarica la skin o riavvia FM27. I loghi sono separati dal file FMF del Workshop.
 
 Allena il futuro. Cresci nuovi talenti. Conquista l'Europa.
 

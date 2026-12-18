@@ -6,20 +6,21 @@ Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o c
 
 ---
 
-**Base corrente: Fix84.** Usare l’XML canonico del repository. La Youth League prende le giovanili delle qualificate alla Champions per nazione e aggiunge separatamente le italiane della Primavera. Il calendario mantiene 36 squadre e sei giornate. Fix84 corregge 23 affiliazioni Under 20, inclusa Brescia Under 20 → Union Brescia. Le sezioni sui Fix precedenti descrivono esperimenti e configurazioni storiche; non sovrascrivono lo stato corrente.
+**Base corrente: Fix85.** Usare l’XML canonico del repository. Youth League e Viareggio giocabili usano nuovi record di competizione; la Youth League originale non ha fasi nelle regole avanzate. Secondo il test riferito dall’autore, le registrazioni del Campionato Nazionale Allievi, della Youth League e del Viareggio funzionano dopo salvataggio e caricamento. Restano incluse le correzioni Fix84 delle 23 affiliazioni Under 20. Le sezioni sui Fix precedenti sono storiche e non sovrascrivono lo stato corrente.
 
 ### Stato per chi riprenderà il progetto con FM28 — 18 dicembre 2026
 
 | Tema | Stato e prova disponibile |
 |---|---|
-| Release FM27 | Fix84 è la base corrente. XML e FMF hanno gli SHA-256 riportati nella sezione Fix84. La fase `leag` ha `number_teams=36`; `chrt` e `cup ` restano nella stessa Youth League. |
+| Release FM27 | Fix85 è la base corrente. XML e FMF hanno gli SHA-256 riportati nella sezione Fix85. La nuova Youth League (DBID `2000590546`) ha le fasi `leag`, `chrt` e `cup `; la Youth League originale (DBID `214404`) non ha fasi avanzate. |
 | Calendario Youth League | Nel salvataggio 2029/30 risultano sei giornate da 18 partite, sei avversarie distinte per club, tre gare in casa e tre fuori. La classifica coincide con i 108 risultati. Le prime 22 e dieci qualificate dal percorso campioni formano i sedicesimi a 32 senza duplicati. La stagione 2028/29 è arrivata alla finale. |
 | Affiliate e rose | Fix84 corregge 23 Under 20 il cui elenco di affiliazioni indicava un club madre errato in Fix82/83. Brescia Under 20 punta a Union Brescia. L’Editor ha verificato 7/7 campionati; il comportamento in una nuova carriera resta da controllare. |
 | Campionati Primavera | Primavera 1 e 2 giocabili nella release. Fix80 corregge la finale dei playoff di promozione della Primavera 2; il manuale conserva ID, calendario e regole rosa FM27 da rivalidare in FM28. |
 | Coppe giovanili | Coppa e Supercoppa Primavera hanno regole di rosa dedicate. Fix79 corregge la partenza della Coppa Primavera dalla seconda stagione; Fix81 mantiene visibile la lista della Coppa dopo il caricamento, nel test riferito dall’autore. |
-| Under 18 e Viareggio | Affiliate Under 18 giocabili nei tre gironi Allievi A/B; Viareggio classificato come Coppa Nazionale nel database FM27. I controlli storici sono nelle sezioni 40–41 e Fix69. |
+| Under 18 e Viareggio | Affiliate Under 18 giocabili nei tre gironi Allievi A/B; il Viareggio giocabile usa il nuovo DBID `2000590545`. I controlli storici sono nelle sezioni 40–41 e Fix69. |
+| Registrazioni dopo ricaricamento | Nel test riferito dall'autore, le registrazioni di Campionato Nazionale Allievi, nuova Youth League e nuovo Viareggio funzionano dopo salvataggio e caricamento. L'Editor ha verificato 7/7 campionati sul file Fix85. |
 | Registrazione Youth League | Fix59–62 documentano la lista separata e le correzioni delle finestre e dell’avviso «Non registrato». Gli esiti sono riferiti dall’autore nei test descritti più avanti; rivalidare all’inizio e dopo il cambio stagione. |
-| Corrispondenza Champions → Youth League | **Parziale.** Nel 2029/30 coincidono tutti i 32 club non italiani; tra le italiane coincidono Inter e Roma. Milan e Napoli giocano la Champions, mentre Atalanta U20 e Juventus U20 compaiono nella Youth League. Risultato complessivo: 34 club corrispondenti su 36. |
+| Corrispondenza Champions → Youth League | La prova storica Fix83 del 2029/30 aveva 34 club madre corrispondenti su 36. La nuova competizione Fix85 va confrontata club per club con la Champions in più stagioni. |
 | Porting FM28 e durata | **Da fare.** Nessun ID o comportamento FM28 è stato ancora validato. Non c’è una verifica completa di tutte le competizioni e di tutte le 36 corrispondenze per più stagioni consecutive. |
 
 Priorità FM28: completare la corrispondenza di 36 club Champions → 36 affiliate giovanili, una per club. Il traguardo intermedio dei 32 club non italiani è stato raggiunto nel salvataggio 2029/30; le quattro italiane sono selezionate separatamente e due non corrispondono. I test storici su XML alternativi di dicembre 2026 avevano prodotto conteggi diversi, tra cui 27/36 e prime squadre nella Youth League: non descrivono la Fix83. Per modificare la selezione italiana, confrontare sempre i 36 club sorgente e le 36 giovanili nello stesso anno.
@@ -952,3 +953,11 @@ SHA-256 del FMF fornito dall’autore: `c30d2420203fc6720d691a5627647eb7c07d948a
 - I record completi ora puntano al club madre previsto per Pescara, Como, Cesena, Sassuolo, Bologna, SPAL, Parma, Monza, Roma, Lazio, Frosinone, Torino, Novara, Fiorentina, Empoli, Palermo, Cagliari, Lecce, Genoa, AlbinoLeffe, Spezia, Brescia e Hellas Verona Under 20. Per Brescia Under 20 il club madre è **Union Brescia**, non il vecchio Brescia; il collegamento della Union Brescia Under 18 alla stessa Under 20 resta presente.
 - Modificati solo i riferimenti di affiliazione interessati rispetto alla Fix83. L’autore ha verificato **7/7 campionati** nell’Editor e salvato l’FMF il 18 dicembre 2026. La verifica in una nuova carriera e nelle stagioni successive rimane da eseguire.
 - XML canonico SHA-256: `58345ce611ffde9cbaf8f51a4fe84b91513b08588ec21a2d70f3d63f9c6131f1`. FMF Workshop SHA-256: `0e0f17459a98e46ae5e130d96f15d7f30e7f4b3ad823edbb24f16a737efde99b`.
+
+## Fix85 — Registrazioni dopo salvataggio e caricamento (18 dicembre 2026)
+
+- File canonico: export Editor delle 13:58, con **26 file di regole avanzate** e **8.722 modifiche al database**. L'FMF è stato salvato alle 13:55. L'Editor mostrava **7/7 campionati verificati** sul file consueto.
+- La Youth League giocabile usa il nuovo DBID `2000590546`, con tre fasi; il Torneo di Viareggio giocabile usa il nuovo DBID `2000590545`, con due fasi. La Youth League originale, DBID `214404`, non ha più fasi nelle regole avanzate. Non ripristinare per errore le fasi del vecchio record.
+- Secondo la prova riferita dall'autore, le liste di registrazione del Campionato Nazionale Allievi, della UEFA Youth League e del Torneo di Viareggio restano funzionanti dopo aver salvato e ricaricato la carriera. La verifica 7/7 dell'Editor non sostituisce questa prova in gioco.
+- I loghi facoltativi per le due nuove competizioni sono in `Graphics/Italian Youth Revolution - Loghi Competizioni/` con un `config.xml` che mappa entrambi i nuovi ID. Copiare la cartella in `Documents\Sports Interactive\Football Manager 27\graphics\logos\`, quindi ricaricare la skin o riavviare FM27.
+- SHA-256 XML canonico: `191d0670e3274e23ecfae089f4f69d92f1d1f84733d437371e8790bb372a84aa`. SHA-256 FMF Workshop: `d8b895e4bbc4432bf351bf1d9e7a708148a38d3a1580593986f6fe893b5b8241`.

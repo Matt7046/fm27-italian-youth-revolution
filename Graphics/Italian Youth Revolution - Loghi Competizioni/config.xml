@@ -1,0 +1,8 @@
+<record>
+  <boolean id="preload" value="false" />
+  <boolean id="amap" value="false" />
+  <list id="maps">
+    <record from="viareggio_2000590545" to="graphics/pictures/comp/2000590545/logo" />
+    <record from="youth_league_2000590546" to="graphics/pictures/comp/2000590546/logo" />
+  </list>
+</record>

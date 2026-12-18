@@ -16,16 +16,13 @@ Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.t
 
 This is the only rules file to edit and load. Do not recreate `test.xml` for ongoing work.
 
-The canonical XML contains Fix84. Its Youth League selection follows Champions
-League qualifiers more closely. In a 2029/30 save, all 32 non-Italian parent
-clubs matched; 34 of 36 clubs matched overall. The six-round league fixture
-plan and progression to the knockout stage were checked in that save.
+The canonical XML and `Workshop/` FMF contain **Fix85**. The author reported that
+squad registration for the Campionato Nazionale Allievi, UEFA Youth League and
+Viareggio Tournament now survives saving and reloading a career. The final
+file passed the Editor's 7/7 competition check on 18 December 2026. Fix84's
+Under 20 affiliation corrections remain included.
 
-Fix84 also corrects the parent affiliation of 23 Italian Under 20 clubs. Brescia
-Under 20 is linked to Union Brescia. The updated rules passed the Editor's 7/7
-competition check on 18 December 2026; a new-career test is still needed.
-
-The `Workshop/` FMF contains Fix84. Earlier
+Earlier
 `Pubblica_FM27_Fix*.bat` scripts, their VDF manifest and local save dumps were
 archived outside this repository. Prepare a new upload manifest only after a
 changed XML passes Editor verification. Test the new FMF in a new career.
@@ -43,6 +40,9 @@ Copy the desired folders from [Graphics](Graphics) into
 
 - **Under 18:** 40 affiliated clubs.
 - **Under 20:** 52 entries from the existing Under 20 logo pack.
+- **Competitions:** the new Viareggio and UEFA Youth League records (IDs
+  `2000590545` and `2000590546`). The two PNGs and their `config.xml` are in
+  [Italian Youth Revolution - Loghi Competizioni](Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni).
 
 The folders contain the PNGs and their FM graphics mappings. The logos come from
 [FMG Vapour Logos](https://footballmanagergraphics.com/files/category/187-fmg-vapour-logos/)

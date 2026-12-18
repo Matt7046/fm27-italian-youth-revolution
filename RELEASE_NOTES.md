@@ -1,3 +1,21 @@
+# FM27 – Italian Youth Revolution | Fix85
+
+## English
+
+- Fixed squad registration for the Campionato Nazionale Allievi, UEFA Youth League and Viareggio Tournament after saving and reloading a career, as reported in the author's test.
+- Rebuilt the Youth League and Viareggio competitions under new database IDs while preserving their rules and history. The original Youth League has no advanced stages; the playable versions use the new competition records.
+- Added optional logos for the two new competition IDs to the GitHub repository. Copy the competition logo folder into `Documents\Sports Interactive\Football Manager 27\graphics\logos\`, then reload the skin or restart the game.
+- The final file passed all 7 competition checks in the FM27 Editor on 18 December 2026. Start a new career with the updated FMF.
+
+## Italiano
+
+- Corretta la registrazione delle rose del Campionato Nazionale Allievi, della UEFA Youth League e del Torneo di Viareggio dopo il salvataggio e il caricamento della carriera, secondo la prova riferita dall'autore.
+- Ricreate Youth League e Viareggio con nuovi ID, conservando regole e storia. La Youth League originale non ha fasi nelle regole avanzate; le versioni giocabili usano i nuovi record.
+- Aggiunti al repository GitHub i loghi facoltativi per gli ID delle due nuove competizioni. Copiare la cartella dei loghi delle competizioni in `Documents\Sports Interactive\Football Manager 27\graphics\logos\`, poi ricaricare la skin o riavviare il gioco.
+- Il file finale ha superato la verifica di tutti e 7 i campionati nell'Editor FM27 il 18 dicembre 2026. Avviare una nuova carriera con il nuovo FMF.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix84
 
 ## English
