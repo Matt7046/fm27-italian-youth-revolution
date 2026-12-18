@@ -1,3 +1,19 @@
+# FM27 – Italian Youth Revolution | Fix87
+
+## English
+
+- Updated historical club references to the created U20 teams in Primavera 1 and the Primavera Super Cup, and to the created U18 teams in the Allievi A/B championship, Allievi Super Cup and Viareggio Tournament. The existing Primavera Cup history changes were audited and retained.
+- Updated the Allievi Super Cup selection to use the Allievi championship for both places, as configured by the author. Existing fixture dates and match rules remain in place. The Champions League first-match date was adjusted to 8 September 2026 in the final export.
+- Temporary competitions used to recover the historical records are absent. The final XML passed all 7 Editor competition checks on 18 December 2026; the FMF was saved again after verification. Start a new career with this FMF.
+
+## Italiano
+
+- Aggiornati i riferimenti storici alle Under 20 create nella Primavera 1 e nella Supercoppa Primavera, e alle Under 18 create nel Campionato Allievi A/B, nella Supercoppa Allievi e nel Torneo di Viareggio. Le modifiche già presenti nella storia della Coppa Primavera sono state controllate e conservate.
+- La Supercoppa Allievi usa il Campionato Allievi come sorgente per entrambi i posti, secondo la configurazione scelta dall’autore. Date e regole delle partite restano quelle esistenti. Nell’export finale, la data della prima partita della Champions League è stata anticipata all’8 settembre 2026.
+- Le competizioni temporanee usate per recuperare la storia non sono presenti. L’XML finale ha superato la verifica di tutti e 7 i campionati nell’Editor il 18 dicembre 2026; l’FMF è stato salvato nuovamente dopo la verifica. Avviare una nuova carriera con questo FMF.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix86
 
 ## English
