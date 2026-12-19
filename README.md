@@ -16,21 +16,21 @@ Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.t
 
 This is the only rules file to edit and load. Do not recreate `test.xml` for ongoing work.
 
-The canonical XML and `Workshop/` FMF contain **Fix87**. The author confirmed
+The canonical XML and `Workshop/` FMF contain **Fix88**. The author confirmed
 the corrected U23 affiliations for Juventus, Milan and Atalanta, automatic
 placement of new youth players in U18 teams at clubs without a U23, and U20
 teams in the Primavera Super Cup. The reputations of 37 matching U20/U18 pairs
 were exchanged; the updated rules passed the Editor's 7/7 competition check
-on 18 December 2026. The Premier Division International Cup U21 rules are
-included with Arsenal and Liverpool replacing the Juventus/Zebre and Milan
-registrations. Start a new career to apply the database changes.
+on 18 December 2026. Fix88 directly registers the created Juventus Under 20
+and Milan Under 20 teams in the Premier Division International Cup U21.
+The discontinued Allievi Super Cup is inactive; its historical results remain.
+Start a new career to apply the database changes.
 
-Fix87 updates the historical results of Primavera 1, Primavera Super Cup,
+Fix87 updated the historical results of Primavera 1, Primavera Super Cup,
 Allievi A/B, Allievi Super Cup and Viareggio to reference the created U20
-or U18 clubs. The Allievi Super Cup
-uses the Allievi championship as the source for both places, as chosen by
-the author. The Champions League first-match date was also adjusted. The
-final XML passed the Editor's 7/7 checks and the FMF was saved afterward.
+or U18 clubs. Its Allievi Super Cup selector is historical because that
+competition is inactive in Fix88. The Champions League first-match date was
+also adjusted in Fix87.
 See the [release notes](RELEASE_NOTES.md).
 
 Earlier

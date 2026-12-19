@@ -1,3 +1,19 @@
+# FM27 – Italian Youth Revolution | Fix88
+
+## English
+
+- Disabled the discontinued Allievi Super Cup while retaining its historical records.
+- The Premier Division International Cup U21 now directly registers the created Juventus Under 20 and Milan Under 20 clubs in place of the temporary English entries.
+- Based on the author's latest saved and exported Editor file. Start a new career with one version of the mod enabled.
+
+## Italiano
+
+- Disattivata la Supercoppa Allievi, non più esistente, conservandone la storia.
+- La Premier Division International Cup U21 iscrive direttamente le Juventus Under 20 e Milan Under 20 create, al posto delle iscrizioni inglesi temporanee.
+- Rilascio basato sull'ultimo file salvato ed esportato dall'autore nell'Editor. Avviare una nuova carriera con una sola versione della mod attiva.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix87
 
 ## English
