@@ -1,12 +1,14 @@
 # XML Manual — Italian Youth Revolution (FM27 and future editions)
 
-This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix88 XML and the most recent verified Editor and career tests.
+This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix89 XML and the most recent verified Editor and career tests.
 
 Project author: **Matt7046**. Never invent database IDs, unique IDs, packed `large` values, nations, clubs, or editor enum values. Read them from the target Editor export.
 
 ## 1. Current baseline and evidence — 19 December 2026
 
-**Fix88 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
+**Fix89 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
+
+**Fix89:** removes the 74 reputation overrides introduced in Fix86 for 37 matching U20/U18 pairs. U20 clubs regain their previous reputation values; the U18 clubs return to 1000. Inter U20 is 1950 and Inter U18 is 1000. The Editor passed 7/7 checks on 19 December 2026, and the FMF was saved afterward. The XML has 27 rule files and 9,050 database changes.
 
 **Fix88:** the discontinued Allievi Super Cup is inactive but retains its historical records. The Premier Division International Cup U21 directly registers the created Juventus Under 20 (DBID `2000230152`) and Milan Under 20 (DBID `2000240996`) clubs instead of the temporary English entries. The author's latest saved Editor export contains 27 rule files and 9,124 database changes. A new career is needed for these database changes.
 
@@ -23,15 +25,15 @@ Project author: **Matt7046**. Never invent database IDs, unique IDs, packed `lar
 | Registration after save and reload | In the author's reported test, the Campionato Nazionale Allievi, UEFA Youth League and Viareggio Tournament registration lists remained functional after saving and reloading. The final Fix85 rules passed the Editor's 7/7 checks. |
 | Youth League squad registration | Fix59–62 introduced and corrected the independent list, registration windows, and misleading “Unregistered” warning. These are author-reported tests, not blanket validation across all clubs or seasons. |
 | Exact Champions-to-Youth-League participants | The historical Fix83 test matched 34/36 parent clubs in 2029/30. The new Fix86 competition has not been compared club by club with the Champions League across multiple seasons. |
-| U18/U20 reputations and U21 reserve cup | Fix86 swaps the reputations of 37 matching U20/U18 pairs: U20 becomes 1000 and U18 receives the prior U20 value. The Editor passed 7/7 checks; long-run player assignment after this swap remains to be tested. Fix88 directly registers Juventus Under 20 and Milan Under 20 in the Premier Division International Cup U21. |
+| U18/U20 reputations and U21 reserve cup | Fix89 reverses the Fix86 reputation exchange for 37 pairs: U20 regains its prior value and U18 returns to 1000. Fix88 directly registers Juventus Under 20 and Milan Under 20 in the Premier Division International Cup U21. |
 | FM28 port and long-run behavior | **Not yet tested.** IDs, enums, dates, selection order, affiliation mapping, and behavior over several seasons must be checked in the FM28 Editor and a new career. |
 
-Canonical Fix88 SHA-256 values:
+Canonical Fix89 SHA-256 values:
 
 | Artifact | SHA-256 |
 |---|---|
-| `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` | `f1e3e3a6a2ca1789b56d22b5791986d2593684be202f9dbaa2e2fe3bbfe18f93` |
-| `Workshop/FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.fmf` | `892cc650b1fa7e76a7598e4c1b6b3cec58a0625d75f05340d4a03088f5cdc20b` |
+| `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` | `61f2863a846a0c1b4c741f08a0fec5d7a9d7e7687525a7935235534c375ac43e` |
+| `Workshop/FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.fmf` | `497fbed7378341533777daa8d702e1f266daa41f93d964d98170c38830e54117` |
 
 These hashes identify the files checked for this manual. A later release must record its own hashes and test evidence.
 
@@ -240,7 +242,7 @@ Parsing XML proves only well-formed syntax. Editor rule verification proves rule
 | Fix84 | Corrected 23 U20 parent affiliations, including Brescia U20 to Union Brescia. |
 | Fix85 | New Youth League and Viareggio records; reported registration persistence after save and reload for these competitions and the national U18 league. |
 
-For exact historic XML fragments, older hashes and rejected approaches, read [the Italian manual](MANUALE_XML_PER_CHATGPT.md) and [release notes](RELEASE_NOTES.md). Use those records to diagnose a specific problem, not to replace the current Fix88 baseline.
+For exact historic XML fragments, older hashes and rejected approaches, read [the Italian manual](MANUALE_XML_PER_CHATGPT.md) and [release notes](RELEASE_NOTES.md). Use those records to diagnose a specific problem, not to replace the current Fix89 baseline.
 
 ## Fix84 affiliation correction
 

@@ -16,12 +16,13 @@ Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.t
 
 This is the only rules file to edit and load. Do not recreate `test.xml` for ongoing work.
 
-The canonical XML and `Workshop/` FMF contain **Fix88**. The author confirmed
+The canonical XML and `Workshop/` FMF contain **Fix89**. The author confirmed
 the corrected U23 affiliations for Juventus, Milan and Atalanta, automatic
 placement of new youth players in U18 teams at clubs without a U23, and U20
-teams in the Primavera Super Cup. The reputations of 37 matching U20/U18 pairs
-were exchanged; the updated rules passed the Editor's 7/7 competition check
-on 18 December 2026. Fix88 directly registers the created Juventus Under 20
+teams in the Primavera Super Cup. Fix89 restores the original reputation of
+37 matching U20 clubs and leaves their U18 counterparts at 1000; Inter U20 is
+1950 and Inter U18 is 1000. The updated rules passed the Editor's 7/7
+competition check on 19 December 2026. Fix88 directly registers the created Juventus Under 20
 and Milan Under 20 teams in the Premier Division International Cup U21.
 The discontinued Allievi Super Cup is inactive; its historical results remain.
 Start a new career to apply the database changes.

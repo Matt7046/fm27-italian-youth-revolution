@@ -1,3 +1,19 @@
+# FM27 – Italian Youth Revolution | Fix89
+
+## English
+
+- Restored the original reputation values of the 37 matching Italian Under 20 clubs after the Fix86 exchange. Their Under 18 counterparts are again at reputation 1000. For example, Inter Under 20 is 1950 and Inter Under 18 is 1000.
+- No competition rule, affiliation, name, or history record changed from Fix88. This correction removes only the 74 later reputation overrides introduced in Fix86.
+- The updated file passed all 7 competition checks in the FM27 Editor on 19 December 2026; the FMF was saved again afterward. Start a new career with one version of the mod enabled.
+
+## Italiano
+
+- Ripristinati i valori originari di reputazione delle 37 Under 20 italiane abbinate dopo lo scambio del Fix86. Le rispettive Under 18 tornano a reputazione 1000. Per esempio, Inter Under 20 è 1950 e Inter Under 18 è 1000.
+- Rispetto al Fix88 non cambiano regole delle competizioni, affiliazioni, nomi o storia. La correzione rimuove soltanto i 74 record successivi di reputazione introdotti nel Fix86.
+- Il file aggiornato ha superato la verifica di tutti e 7 i campionati nell’Editor FM27 il 19 dicembre 2026; l’FMF è stato salvato nuovamente dopo la verifica. Avviare una nuova carriera con una sola versione della mod attiva.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix88
 
 ## English
