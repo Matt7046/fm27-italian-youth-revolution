@@ -1,12 +1,14 @@
 # XML Manual — Italian Youth Revolution (FM27 and future editions)
 
-This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix89 XML and the most recent verified Editor and career tests.
+This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix90 XML and the most recent verified Editor and career tests.
 
 Project author: **Matt7046**. Never invent database IDs, unique IDs, packed `large` values, nations, clubs, or editor enum values. Read them from the target Editor export.
 
 ## 1. Current baseline and evidence — 19 December 2026
 
-**Fix89 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
+**Fix90 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
+
+**Fix90:** bundles 27 Italian and 14 Spanish advanced rule records. The Spanish rules use U19 reserve teams. Viareggio no longer requests Spanish U18 teams, which had caused a fictional U18 to appear; the remaining foreign reserve selectors use the closest available youth team. The author reports that Spanish U19 teams now participate correctly in game. The Italian rule group passed 7/7 Editor checks and the FMF was saved after the latest XML export. The Editor does not independently verify the Spanish group when Italy is primary. The XML has 41 rule files and 9,050 database changes. SHA-256 XML: `b3942b77d36fced949a4701ca84874c6e3745a9129af6c3622ecce555b17e561`; FMF: `c95c8444d6440b8f490da372851f472646b21b36e205681daa3f12d9d8a5cfc4`.
 
 **Fix89:** removes the 74 reputation overrides introduced in Fix86 for 37 matching U20/U18 pairs. U20 clubs regain their previous reputation values; the U18 clubs return to 1000. Inter U20 is 1950 and Inter U18 is 1000. The Editor passed 7/7 checks on 19 December 2026, and the FMF was saved afterward. The XML has 27 rule files and 9,050 database changes.
 
@@ -21,19 +23,19 @@ Project author: **Matt7046**. Never invent database IDs, unique IDs, packed `lar
 | U23, U20 and U18 affiliations | Fix84 corrects the parent affiliations of 23 Italian U20 clubs. Fix86 adds the author's corrected U23 affiliations for Juventus, Milan and Atalanta. In the author's career test, the computer assigned new youth players to U18 teams at clubs without a U23. |
 | Primavera leagues | Primavera 1 and 2 are playable. Fix80 corrected the Primavera 2 promotion playoff final; the winner is promoted to Primavera 1. |
 | Youth cups | The Primavera Cup and Super Cup use dedicated squad registration. Fix79 addressed the Cup starting in the second season; in the Fix81 test, the Cup registration list remained visible after reloading the save. |
-| U18 and Viareggio | U18 affiliates are playable in all three Allievi A/B groups. The playable Viareggio Tournament uses the new record, DBID `2000590545`. |
+| U18 and Viareggio | U18 affiliates are playable in all three Allievi A/B groups. The playable Viareggio Tournament uses the new record, DBID `2000590545`. Fix90 removes its Spanish U18 selector and uses the closest available youth team for the remaining foreign selectors. In the author's game test, Spanish clubs use U19 without a fictional U18. |
 | Registration after save and reload | In the author's reported test, the Campionato Nazionale Allievi, UEFA Youth League and Viareggio Tournament registration lists remained functional after saving and reloading. The final Fix85 rules passed the Editor's 7/7 checks. |
 | Youth League squad registration | Fix59–62 introduced and corrected the independent list, registration windows, and misleading “Unregistered” warning. These are author-reported tests, not blanket validation across all clubs or seasons. |
 | Exact Champions-to-Youth-League participants | The historical Fix83 test matched 34/36 parent clubs in 2029/30. The new Fix86 competition has not been compared club by club with the Champions League across multiple seasons. |
 | U18/U20 reputations and U21 reserve cup | Fix89 reverses the Fix86 reputation exchange for 37 pairs: U20 regains its prior value and U18 returns to 1000. Fix88 directly registers Juventus Under 20 and Milan Under 20 in the Premier Division International Cup U21. |
 | FM28 port and long-run behavior | **Not yet tested.** IDs, enums, dates, selection order, affiliation mapping, and behavior over several seasons must be checked in the FM28 Editor and a new career. |
 
-Canonical Fix89 SHA-256 values:
+Canonical Fix90 SHA-256 values:
 
 | Artifact | SHA-256 |
 |---|---|
-| `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` | `61f2863a846a0c1b4c741f08a0fec5d7a9d7e7687525a7935235534c375ac43e` |
-| `Workshop/FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.fmf` | `497fbed7378341533777daa8d702e1f266daa41f93d964d98170c38830e54117` |
+| `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` | `b3942b77d36fced949a4701ca84874c6e3745a9129af6c3622ecce555b17e561` |
+| `Workshop/FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.fmf` | `c95c8444d6440b8f490da372851f472646b21b36e205681daa3f12d9d8a5cfc4` |
 
 These hashes identify the files checked for this manual. A later release must record its own hashes and test evidence.
 
@@ -242,7 +244,7 @@ Parsing XML proves only well-formed syntax. Editor rule verification proves rule
 | Fix84 | Corrected 23 U20 parent affiliations, including Brescia U20 to Union Brescia. |
 | Fix85 | New Youth League and Viareggio records; reported registration persistence after save and reload for these competitions and the national U18 league. |
 
-For exact historic XML fragments, older hashes and rejected approaches, read [the Italian manual](MANUALE_XML_PER_CHATGPT.md) and [release notes](RELEASE_NOTES.md). Use those records to diagnose a specific problem, not to replace the current Fix89 baseline.
+For exact historic XML fragments, older hashes and rejected approaches, read [the Italian manual](MANUALE_XML_PER_CHATGPT.md) and [release notes](RELEASE_NOTES.md). Use those records to diagnose a specific problem, not to replace the current Fix90 baseline.
 
 ## Fix84 affiliation correction
 

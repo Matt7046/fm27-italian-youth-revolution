@@ -1,3 +1,19 @@
+# FM27 – Italian Youth Revolution | Fix90
+
+## English
+
+- Spanish clubs now use their Under 19 teams instead of getting a fictional Under 18 team in the author's game test. The Viareggio Tournament no longer selects Spanish Under 18 teams, which had triggered the extra team; its remaining foreign selectors use the closest available youth team.
+- The release combines the Italian and Spanish advanced rules in one file: 41 rule records and 9,050 database changes. The Italian rule group passed all 7 Editor checks, and the FMF was saved afterward. The Spanish behavior was checked in game by the author.
+- Fix89's restored Italian Under 20 and Under 18 reputations are retained. Start a new career with one version of the mod enabled.
+
+## Italiano
+
+- Nel test in gioco dell'autore, i club spagnoli usano ora le Under 19 invece di vedersi creare una Under 18 fittizia. Il Torneo di Viareggio non seleziona più le Under 18 spagnole, che provocavano la creazione della squadra aggiuntiva; gli altri selettori esteri usano la giovanile disponibile più simile.
+- Il rilascio aggrega le regole avanzate italiane e spagnole in un unico file: 41 record di regole e 9.050 modifiche database. Il gruppo italiano ha superato tutte e 7 le verifiche dell'Editor, poi l'FMF è stato salvato. L'autore ha controllato nel gioco il comportamento spagnolo.
+- Restano le reputazioni Under 20 e Under 18 ripristinate nel Fix89. Avviare una nuova carriera con una sola versione della mod attiva.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix89
 
 ## English
