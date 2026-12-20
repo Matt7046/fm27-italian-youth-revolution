@@ -1,12 +1,14 @@
 # XML Manual — Italian Youth Revolution (FM27 and future editions)
 
-This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix90 XML and the most recent verified Editor and career tests.
+This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix91 XML and the most recent verified Editor and career tests.
 
 Project author: **Matt7046**. Never invent database IDs, unique IDs, packed `large` values, nations, clubs, or editor enum values. Read them from the target Editor export.
 
-## 1. Current baseline and evidence — 19 December 2026
+## 1. Current baseline and evidence — 20 December 2026
 
-**Fix90 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
+**Fix91 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
+
+**Fix91:** Viareggio now selects the eight highest-reputation clubs from the Allievi championship instead of eight fixed teams. Forty Italian U18 clubs have differentiated reputations from 1040 to 1500, below their matching U20 club where paired. The author's saved FMF and exported XML contain 41 advanced-rule records and 9,090 database changes. The export also moves the Champions League initial date to 9 September 2026 at 00:00. SHA-256 XML: `2ec99d3c946f2496f6ef374a998d2a166401c193447ff0760b94ef06279d5c4a`; FMF: `b4ff71df1a9533fa590542940f12263b07bf0e4596f83b2d2f50e69dab1d1c0a`. The dynamic selection still needs a new-career test.
 
 **Fix90:** bundles 27 Italian and 14 Spanish advanced rule records. The Spanish rules use U19 reserve teams. Viareggio no longer requests Spanish U18 teams, which had caused a fictional U18 to appear; the remaining foreign reserve selectors use the closest available youth team. The author reports that Spanish U19 teams now participate correctly in game. The Italian rule group passed 7/7 Editor checks and the FMF was saved after the latest XML export. The Editor does not independently verify the Spanish group when Italy is primary. The XML has 41 rule files and 9,050 database changes. SHA-256 XML: `b3942b77d36fced949a4701ca84874c6e3745a9129af6c3622ecce555b17e561`; FMF: `c95c8444d6440b8f490da372851f472646b21b36e205681daa3f12d9d8a5cfc4`.
 

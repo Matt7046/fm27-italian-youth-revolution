@@ -1,3 +1,19 @@
+# FM27 – Italian Youth Revolution | Fix91
+
+## English
+
+- The Viareggio Tournament now selects the eight highest-reputation clubs from the Allievi championship instead of eight fixed teams.
+- Set individual reputations for 40 Italian Under 18 clubs (1040–1500), below their corresponding Under 20 clubs where paired. These values also affect the new Viareggio selection.
+- The author's saved and exported files contain 41 advanced-rule records and 9,090 database changes. The export also moves the Champions League initial date from 8 September 2026 at 20:00 to 9 September at 00:00. Start a new career with one version of the mod enabled.
+
+## Italiano
+
+- Il Torneo di Viareggio seleziona ora le otto squadre con la reputazione più alta dal Campionato Allievi, al posto di otto squadre fisse.
+- Assegnate reputazioni differenziate a 40 Under 18 italiane (1040–1500), inferiori alle rispettive Under 20 dove abbinate. Questi valori incidono anche sulla nuova selezione del Viareggio.
+- I file salvati ed esportati dall'autore contengono 41 record di regole avanzate e 9.090 modifiche database. L'export sposta anche la data iniziale della Champions League dall'8 settembre 2026 alle 20:00 al 9 settembre alle 00:00. Avviare una nuova carriera con una sola versione della mod attiva.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix90
 
 ## English
