@@ -1,3 +1,29 @@
+# FM27 – Italian Youth Revolution | Fix92
+
+## Italiano
+
+- **Campionato Allievi.** La fase finale seleziona le U18 direttamente dalle classifiche dei tre gironi. Le prime due di ciascun girone entrano ai quarti. Terze, quarte e le due quinte qualificate si contendono gli ultimi due posti.
+- **Supercoppa Primavera.** Il criterio di selezione segue la Supercoppa italiana. Si affrontano le U20 vincitrici di Primavera 1 e Coppa Primavera. Se una squadra vince entrambe, subentra la finalista di Coppa. Se anche quel posto rimane libero, il criterio successivo è la seconda del campionato.
+- **Plugin facoltativo per Windows.** [Youth Intake Live](https://github.com/Matt7046/fm27-youth-intake-live) gestisce la leva nelle quattro società con U23 controllate dalla CPU e i passaggi del 2 luglio in tutte e 37 le società. Chi supera il limite della U20 passa alla U23 dove presente, altrimenti alla prima squadra. [Guida e limiti](https://colorsdev.tech/fm27-youth-intake-live/).
+- Verificati 7 campionati su 7 con l’Editor. Il file mantiene 41 blocchi di regole e 9.090 modifiche al database. L’Editor ha ricalcolato l’avvio della Champions League al giorno 8 settembre 2026 alle 20.00. Le regole della Youth League restano invariate.
+- Attiva una sola versione dell’FMF e avvia una nuova carriera. Il plugin si installa separatamente.
+
+## English
+
+- **Allievi.** The finals now draw U18 teams directly from all three group tables. The top two in each group enter the quarter-finals. The third- and fourth-placed teams and two qualifying fifth-placed teams compete for the last two places.
+- **Primavera Super Cup.** Selection follows the senior Italian Super Cup logic for the U20 competitions. The Primavera 1 champions face the Coppa Primavera winners. After a domestic double, the cup runners-up qualify. The league runners-up provide a further fallback.
+- **Optional Windows plugin.** [Youth Intake Live](https://github.com/Matt7046/fm27-youth-intake-live) helps AI-managed clubs with U23s place their March intake in the U18s. On 2 July it handles promotions at all 37 clubs. Players who age out of the U20s move to the U23s where available or to the first team elsewhere. [Setup and limitations](https://colorsdev.tech/fm27-youth-intake-live/).
+- The Editor verified all seven leagues. The file retains 41 rule blocks and 9,090 database changes. The Editor recalculated the Champions League start to 8 September 2026 at 20.00. Youth League rules remain unchanged.
+- Start a new career with one version of the FMF enabled. Install the plugin separately.
+
+## Downloads
+
+[Youth Intake Live 0.14.1 for Windows x64](https://github.com/Matt7046/fm27-youth-intake-live/releases/download/v0.14.1/Youth-Intake-Live-0.14.1-Windows-x64.zip) · [BepInEx 6 IL2CPP x64, build 785](https://builds.bepinex.dev/projects/bepinex_be/785/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.785+6abdba4.zip) · [Guida in italiano](https://github.com/Matt7046/fm27-youth-intake-live/blob/main/GUIDA-LOCALE.md) · [English instructions](https://github.com/Matt7046/fm27-youth-intake-live/blob/main/SETUP-EN.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908)
+
+Choose the FMF for editor data alone or the Fix92 package for the FMF, XML and graphics. The Workshop subscription also supplies the FMF. Install only one copy. Youth Intake Live is optional and available separately.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix91
 
 ## English
