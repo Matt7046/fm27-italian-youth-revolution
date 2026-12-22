@@ -2,7 +2,7 @@
 
 Editor rules for Football Manager 27: playable U23, U20 and U18 teams, including the three Allievi A/B groups, Primavera 1 and 2, a 36-team UEFA Youth League league phase, and the Viareggio domestic cup.
 
-**Fix92 downloads** · [Editor data and logos](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/Fix92) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908)
+**Version 0.93.2** · [GitHub downloads](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.93.2) · [Colors Dev downloads and load order](https://colorsdev.tech/fm27-italian-youth-revolution/#install)
 
 Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.tech/). Explore the [Italian Youth Revolution project page on Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/) for the mod overview, downloads and documentation.
 
@@ -24,7 +24,7 @@ Install [BepInEx 6 IL2CPP for Windows x64](https://builds.bepinex.dev/projects/b
 
 This is the only rules file to edit and load. Do not recreate `test.xml` for ongoing work.
 
-The canonical XML and Workshop FMF contain **Fix92**. Allievi finalists now come directly from the three U18 group tables. The Primavera Super Cup can select the Coppa Primavera runners-up after a domestic double. All seven leagues passed verification in the Editor.
+The **0.93.2** FMF in this repository uses the same rules as the canonical XML. The version prefix changes file ordering. The original Fix92 competition rules remain in place. Allievi finalists now come directly from the three U18 group tables. The Primavera Super Cup can select the Coppa Primavera runners-up after a domestic double. All seven leagues passed verification in the Editor.
 
 ## Previous updates
 
@@ -54,37 +54,26 @@ Earlier
 archived outside this repository. Prepare a new upload manifest only after a
 changed XML passes Editor verification. Test the new FMF in a new career.
 
-## Install
+## Install 0.93.2 · Load order and logos
 
-1. Copy the `.xml` into `Documents\Sports Interactive\Football Manager 27\editor data\`
-2. Open it in the FM27 editor and save (creates the `.fmf`)
-3. Start a new career with the data file enabled
+1. Download the [full package](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/download/V.0.93.2/FM27-Italian-Youth-Revolution-V.0.93.2-package.zip) or the standalone FMF. Copy one FMF to `Documents\Sports Interactive\Football Manager 27\editor data\`. Keep the `0.93.2` prefix. The XML is for editing.
+2. For the optional badges, copy the folders inside [Graphics](Graphics) to `graphics\logos\` in the same FM27 user folder. Replace any previous U18 and U20 configuration files and restart FM27 completely.
+3. Enable one copy of Italian Youth Revolution when starting a new career. Check that `0.93.2 - FM27 – Italian Youth Revolution` appears before `FM27 NextGen Wonderkids Database by Passion4FM` if you use both. Disable any other copy, including an older [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908) version.
 
-## Optional club logos
+**Italiano.** Copia un solo FMF da `Workshop` in `Documenti\Sports Interactive\Football Manager 27\editor data\`. Mantieni il prefisso `0.93.2` e copia le cartelle di `Graphics` in `graphics\logos\`. Sostituisci i precedenti `config.xml` U18 e U20, chiudi completamente FM27 e riaprilo. Quando crei la carriera controlla che la mod preceda Passion4FM, se lo usi. Attiva una sola copia della mod.
 
-Copy the desired folders from [Graphics](Graphics) into
-`Documents\Sports Interactive\Football Manager 27\graphics\logos\`, then reload the skin or restart FM27.
+### One badge pack with or without Passion4FM
 
-- **Under 18:** 40 affiliated clubs.
-- **Under 20:** 52 entries from the existing Under 20 logo pack.
-- **Competitions:** the new Viareggio and UEFA Youth League records (IDs
-  `2000590545` and `2000590546`). The two PNGs and their `config.xml` are in
-  [Italian Youth Revolution - Loghi Competizioni](Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni).
+The [youth badge ZIP](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/download/V.0.93.2/FM27-Italian-Youth-Revolution-V.0.93.2-logos.zip) includes 40 U18 and 52 U20 badges. The full package also includes [Viareggio and Youth League logos](Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni) for IDs `2000590545` and `2000590546`. Both downloads use the same youth IDs.
 
-### Club logo IDs with Passion4FM
+**Existing careers.** File order affects new careers. Check Inter U20 and U18 before changing graphics in an older save.
 
-Check the IDs of Inter's youth teams in your save. The standard pack uses
-`2000778270` for Inter U20 and `2000778299` for Inter U18. If you see
-`2000778272` and `2000778301`, install the standard folders first. Then copy
-the two [alternative configuration files](LogoConfigs/Passion4FM-ID-plus-2)
-over the matching `config.xml` files in the U20 and U18 folders. Restart FM27.
-The competition logos stay unchanged. Other data files can change the IDs again.
+| Inter U20 | Inter U18 | Graphics for this save |
+|---|---|---|
+| `2000778270` | `2000778299` | Standard 0.93.2 pack |
+| `2000778272` | `2000778301` | Keep the [legacy +2 configuration](LogoConfigs/Passion4FM-ID-plus-2) |
 
-**Italiano.** Se la tua carriera mostra Inter U20 `2000778272` e Inter U18
-`2000778301`, installa il pacchetto base e sostituisci i due `config.xml`
-nelle cartelle U20 e U18 con quelli per [gli ID spostati di due posizioni](LogoConfigs/Passion4FM-ID-plus-2).
-Riavvia FM27. Per gli ID `2000778270` e `2000778299` usa i file standard.
-Con altri ID occorre controllare gli abbinamenti della singola carriera.
+**Carriere esistenti.** Il pacchetto standard funziona con o senza Passion4FM quando gli ID coincidono con la prima riga. Se la tua partita usa gli ID della seconda riga, conserva i vecchi file +2. Altri database possono produrre ID diversi. Cambiare l’ordine dei file non modifica gli ID già salvati.
 
 Club badges come from [FMG Vapour Logos](https://footballmanagergraphics.com/files/category/187-fmg-vapour-logos/).
 

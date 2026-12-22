@@ -1,3 +1,27 @@
+# FM27 – Italian Youth Revolution | V.0.93.2
+
+## Italiano
+
+**La versione 0.93.2 usa un solo pacchetto di loghi per 52 Under 20 e 40 Under 18**, con o senza FM27 NextGen Wonderkids di Passion4FM. Il nome del file e il titolo nell’elenco di FM27 iniziano entrambi con `0.93.2`, così la mod compare prima di `FM27 NextGen` in ordine alfabetico. Le regole e i dati delle squadre sono invariati rispetto alla 0.93.1.
+
+1. Scarica lo ZIP `package` e copia l’FMF da `Workshop` in `Documenti\Sports Interactive\Football Manager 27\editor data`. Se scarichi il solo FMF, usa direttamente quel file. Conserva il prefisso.
+2. Copia le cartelle di `Graphics` in `graphics\logos` e sostituisci i due `config.xml` U18 e U20 se avevi installato quelli alternativi. Chiudi completamente FM27 e riaprilo.
+3. Per una nuova carriera attiva una sola copia di Italian Youth Revolution. Controlla che la voce `0.93.2` preceda Passion4FM se lo usi. Lascia disattivate le versioni precedenti, inclusa un’eventuale copia Steam.
+
+**Carriere esistenti.** Il nuovo ordine vale all’avvio di una carriera. Se vuoi solo gli stemmi, lo ZIP `logos` contiene le due cartelle da copiare in `graphics\logos`. Gli ID del salvataggio restano invariati. [Controlla gli ID e la compatibilità](https://colorsdev.tech/fm27-italian-youth-revolution/#logos) prima di cambiare la grafica.
+
+## English
+
+**Version 0.93.2 uses one badge pack for 52 U20 and 40 U18 teams**, with or without Passion4FM’s FM27 NextGen Wonderkids. Both the filename and the title shown in FM27 start with `0.93.2` so the mod sorts before `FM27 NextGen`. Competition rules and team data are unchanged from 0.93.1.
+
+1. Download the `package` ZIP and copy the FMF from `Workshop` to `Documents\Sports Interactive\Football Manager 27\editor data`. You can also use the standalone FMF. Keep its numeric prefix.
+2. Copy the folders inside `Graphics` to `graphics\logos`. Replace the U18 and U20 `config.xml` files if you used the alternate set. Fully quit and reopen FM27.
+3. Start a new career with one copy of Italian Youth Revolution enabled. Check that `0.93.2` appears before Passion4FM if you use it. Leave older copies disabled, including any Steam copy.
+
+**Existing saves.** File order applies when a career starts. The `logos` ZIP contains the two youth folders for `graphics\logos`. Changing graphics leaves saved IDs unchanged. [Check compatibility](https://colorsdev.tech/fm27-italian-youth-revolution/#logos) before replacing them.
+
+---
+
 # FM27 – Italian Youth Revolution | Fix92
 
 ## Italiano
