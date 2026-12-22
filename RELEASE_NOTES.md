@@ -1,3 +1,27 @@
+# FM27 – Italian Youth Revolution | V.0.94.0
+
+## Italiano
+
+La 0.94.0 collega 4.495 società italiane alla propria Under 20. Nel percorso Champions della Youth League le italiane qualificate portano la Primavera, anche quando il club ha una Under 23. Le regole per Azerbaigian, Albania, Armenia, Isole Fær Øer e Georgia aggiungono le giovanili interne ai club previsti. La nuova versione sostituisce la terza squadra del Pyunik con una U20 interna. L’XML contiene 89.694 modifiche.
+
+Avvia una nuova carriera. Attiva una sola copia dell’FMF e conserva il prefisso `094` nel nome del file. Se usi anche Passion4FM, verifica che Italian Youth Revolution venga prima nell’elenco. Lo ZIP completo comprende XML, FMF in `Workshop` e cartella `Graphics` con i loghi. I salvataggi esistenti conservano gli ID già assegnati.
+
+[Youth Intake Live 0.16.0 per Windows](https://github.com/Matt7046/fm27-youth-intake-live/releases/tag/v0.16.0) è un plugin separato e facoltativo. A marzo durante lo scambio delle squadre l’U20 delle quattro società seguite dalla CPU non può prelevare dall’U18. Dal 1° giugno, YIL controlla il primo salvataggio utile, anche automatico. Può chiedere lo svincolo dei giocatori di movimento dopo una stagione documentata senza presenze ufficiali in nessuna squadra. Nelle prime squadre di Serie A–D verifica anche i fuori età impiegati solo nelle proprie giovanili e i portieri inattivi, con soglie di abilità e potenziale diverse per serie. Protegge almeno tre portieri, i prestiti e tutta la società che alleni. Il 2 luglio il plugin gestisce i passaggi tra le rose. Prima di eseguire il BAT, salva in locale e chiudi completamente FM.
+
+## English
+
+Version 0.94.0 links 4,495 Italian clubs to their U20 teams. Italian qualifiers now enter their Primavera sides in the Champions League path of the Youth League, including clubs with U23s. Additional rules cover internal youth teams in Azerbaijan, Albania, Armenia, the Faroe Islands and Georgia. The new version replaces Pyunik’s third team with an internal U20 side. The XML contains 89,694 changes.
+
+Start a new career. Enable one FMF, keep the `094` filename prefix and load it before Passion4FM if using both. The full ZIP includes the XML, the FMF under `Workshop` and the optional logos under `Graphics`. Existing careers retain their original IDs.
+
+[Youth Intake Live 0.16.0 for Windows](https://github.com/Matt7046/fm27-youth-intake-live/releases/tag/v0.16.0) is an optional separate plugin. During the temporary March swap the affected AI-managed U20s cannot call up U18 players. From 1 June, YIL checks the first eligible save, including autosaves. It can request releases after one documented season without a competitive club appearance. In Serie A–D first teams it also checks overage outfield players used only in their own youth teams and inactive goalkeepers against division-specific ability and potential thresholds. It protects at least three senior goalkeepers, current loans and your entire club. The plugin handles age-group moves on July 2. Save locally and exit FM completely before running the BAT.
+
+[Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908)
+
+[Collaudo quinquennale / Five-season test](https://github.com/Matt7046/fm27-italian-youth-revolution/blob/V.0.94.0/TEST-2026-2031.md)
+
+---
+
 # FM27 – Italian Youth Revolution | V.0.93.2
 
 ## Italiano

@@ -1,10 +1,4 @@
-FM27 – Italian Youth Revolution | Playable U23, U20 & U18 Leagues
-
-Fix85 (18 December 2026): Fixed squad registration for the Campionato Nazionale Allievi, UEFA Youth League and Viareggio Tournament after saving and reloading a career, as reported in the author's test. The FM27 Editor verified all 7 competition rule sets. Start a new career with this update.
-
-Optional logos for the new Youth League and Viareggio competition records are available on GitHub:
-https://github.com/Matt7046/fm27-italian-youth-revolution/tree/main/Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni
-Copy the entire "Italian Youth Revolution - Loghi Competizioni" folder, including config.xml and both PNG files, into Documents\Sports Interactive\Football Manager 27\graphics\logos\, then reload the skin or restart FM27. These logos are separate from the Workshop FMF.
+FM27 – Italian Youth Revolution 0.94.0 | Playable U23, U20 & U18 Leagues
 
 Manage the future. Develop the next generation. Conquer Europe.
 
@@ -42,29 +36,45 @@ Road to the European final.
 
 Take control of a youth team, discover future wonderkids and begin your journey towards the highest levels of football management.
 
-Installation
+[h2]0.94.0 · Youth League[/h2]
+Italian Champions League qualifiers enter their U20 teams. The mod links 4,495 Italian clubs to their U20 sides. The new version replaces Pyunik’s third team with an internal U20 side. The XML contains 89,694 changes.
 
-Subscribe to this item, start a new FM27 career and enable the database.
+[h2]0.94.0 · Load order and club badges[/h2]
+Subscribe to download the FMF. Start a new career with one copy of Italian Youth Revolution enabled. Keep the 094 filename prefix for a manual installation. If you also use Passion4FM NextGen Wonderkids, check that Italian Youth Revolution appears first in the database list.
 
-A new save is required.
+The optional badge pack covers 52 U20 and 40 U18 teams, with or without Passion4FM. Download the logos below, copy both folders to graphics/logos in your FM27 user folder, then fully quit and restart FM27. Existing saves keep their club IDs. See the guide for older saves.
+https://colorsdev.tech/fm27-italian-youth-revolution/#logos
+
+Full release and XML
+https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.94.0
+
+[h2]Youth Intake Live 0.16.0 · optional Windows plugin[/h2]
+This Workshop subscription installs the FMF. Download the plugin separately for FM27 27.2.1 on Windows x64. You need BepInEx 6 Unity IL2CPP, build 785.
+
+AI-managed Inter, Milan, Atalanta and Juventus send their March intake to the U18s. U20 call-ups from the U18s pause during the swap, usually 4–26 March, sometimes into early April. The club you manage is exempt in March. On 2 July, age-based promotions apply to all 37 clubs, including yours. Players leaving the U20s join the U23s where available or the senior squad elsewhere. FM can reassign players later.
+
+From 1 June, YIL checks the first eligible save, including autosaves. It can request releases after one documented season without a competitive club appearance. In Serie A–D first teams it also checks overage outfield players used only in their own youth teams and inactive goalkeepers against division-specific ability and potential thresholds. It protects at least three senior goalkeepers, current loans and your entire club. Friendlies are ignored. Save locally, exit FM completely and run PreparaCarriera.bat. Keep a backup. Load the registered copy or its rotation files.
+
+Setup and BepInEx download
+https://colorsdev.tech/fm27-youth-intake-live/
+Plugin and release notes
+https://github.com/Matt7046/fm27-youth-intake-live/releases/latest
 
 If you enjoy the database, please leave a positive rating and add it to your favourites.
 
 Feedback and suggestions are welcome!
 
 The next generation starts with you.
-FM27 – Italian Youth Revolution | Playable U23, U20 & U18 Leagues
+
+Official Colors Dev page
+https://colorsdev.tech/fm27-italian-youth-revolution/
+
+FM27 – Italian Youth Revolution 0.94.0 | Playable U23, U20 & U18 Leagues
 
 Donations
 Thank you for your support.
 
 https://www.paypal.com/paypalme/Matt7046
-
-Fix85 (18 dicembre 2026): corrette le registrazioni del Campionato Nazionale Allievi, della UEFA Youth League e del Torneo di Viareggio dopo salvataggio e caricamento della carriera, secondo la prova riferita dall'autore. L'Editor FM27 ha verificato tutti e 7 i campionati. Avvia una nuova carriera con questo aggiornamento.
-
-I loghi facoltativi per le nuove competizioni Youth League e Viareggio sono su GitHub:
-https://github.com/Matt7046/fm27-italian-youth-revolution/tree/main/Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni
-Copia l'intera cartella "Italian Youth Revolution - Loghi Competizioni", inclusi config.xml ed entrambi i PNG, in Documents\Sports Interactive\Football Manager 27\graphics\logos\, poi ricarica la skin o riavvia FM27. I loghi sono separati dal file FMF del Workshop.
 
 Allena il futuro. Cresci nuovi talenti. Conquista l'Europa.
 
@@ -102,17 +112,38 @@ Percorso fino alla finale europea.
 
 Prendi il controllo di una squadra giovanile, scopri i campioni di domani e inizia la tua scalata verso i massimi livelli del calcio.
 
-Installazione
+[h2]0.94.0 · Youth League[/h2]
+Le italiane qualificate in Champions portano in Youth League la propria U20. La mod collega 4.495 società italiane alla propria U20. La nuova versione sostituisce la terza squadra del Pyunik con una U20 interna. L’XML contiene 89.694 modifiche.
 
-Sottoscrivi questo contenuto, avvia una nuova carriera su FM27 e attiva il database.
+[h2]0.94.0 · Ordine di caricamento e stemmi[/h2]
+Iscriviti per scaricare l’FMF. Avvia una nuova carriera con una sola copia di Italian Youth Revolution attiva. Se installi il file manualmente, mantieni il prefisso 094. Se usi anche NextGen Wonderkids di Passion4FM, verifica che Italian Youth Revolution compaia prima nell’elenco del database.
 
-È necessario iniziare una nuova partita.
+Il pacchetto facoltativo contiene 52 stemmi U20 e 40 U18, con o senza Passion4FM. Scarica i loghi dal link qui sotto, copia le due cartelle in graphics/logos nella cartella utente di FM27, poi chiudi completamente il gioco e riaprilo. Le carriere già iniziate conservano i propri ID. Per queste partite consulta la guida.
+https://colorsdev.tech/fm27-italian-youth-revolution/#logos
+
+Versione completa e XML
+https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.94.0
+
+[h2]Youth Intake Live 0.16.0 · plugin facoltativo per Windows[/h2]
+Il Workshop installa l’FMF. Il plugin si scarica separatamente e richiede FM27 27.2.1 per Windows x64 e BepInEx 6 Unity IL2CPP, build 785.
+
+La leva di marzo entra nelle U18 di Inter, Milan, Atalanta e Juventus gestite dalla CPU. Durante lo scambio l’U20 non può prelevare dall’U18, di solito dal 4 al 26 marzo e talvolta fino a inizio aprile. Il club che alleni è escluso dallo scambio di marzo. Il 2 luglio i passaggi per età riguardano tutte le 37 società, inclusa la tua. Chi supera il limite della Primavera passa in U23 dove presente, altrimenti in prima squadra. FM può modificare le rose in seguito.
+
+Dal 1° giugno, YIL controlla il primo salvataggio utile, anche automatico. Può chiedere lo svincolo dei giocatori di movimento dopo una stagione documentata senza presenze ufficiali in nessuna squadra. Nelle prime squadre di Serie A–D verifica anche i fuori età impiegati solo nelle proprie giovanili e i portieri inattivi, con soglie di abilità e potenziale diverse per serie. Protegge almeno tre portieri, i prestiti e tutta la società che alleni. Le amichevoli non contano. Salva in locale, chiudi del tutto FM, poi esegui PreparaCarriera.bat. Conserva un backup e carica la copia registrata o un suo salvataggio a rotazione.
+
+Guida e download di BepInEx
+https://colorsdev.tech/fm27-youth-intake-live/
+Plugin e note di rilascio
+https://github.com/Matt7046/fm27-youth-intake-live/releases/latest
 
 Se il database ti piace, lascia una valutazione positiva e aggiungilo ai preferiti.
 
 Feedback e suggerimenti sono sempre graditi!
 
 La prossima generazione parte da te.
+
+Pagina ufficiale Colors Dev
+https://colorsdev.tech/fm27-italian-youth-revolution/
 
 Donations
 Thank you for your support.
