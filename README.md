@@ -71,10 +71,22 @@ Copy the desired folders from [Graphics](Graphics) into
   `2000590545` and `2000590546`). The two PNGs and their `config.xml` are in
   [Italian Youth Revolution - Loghi Competizioni](Graphics/Italian%20Youth%20Revolution%20-%20Loghi%20Competizioni).
 
-The folders contain the PNGs and their FM graphics mappings. The logos come from
-[FMG Vapour Logos](https://footballmanagergraphics.com/files/category/187-fmg-vapour-logos/)
-and the official sites of [Union Brescia](https://unionbrescia.com/),
-[AC Trento](https://www.actrento.com/) and [FC Crotone](https://www.fccrotone.it/).
+### Club logo IDs with Passion4FM
+
+Check the IDs of Inter's youth teams in your save. The standard pack uses
+`2000778270` for Inter U20 and `2000778299` for Inter U18. If you see
+`2000778272` and `2000778301`, install the standard folders first. Then copy
+the two [alternative configuration files](LogoConfigs/Passion4FM-ID-plus-2)
+over the matching `config.xml` files in the U20 and U18 folders. Restart FM27.
+The competition logos stay unchanged. Other data files can change the IDs again.
+
+**Italiano.** Se la tua carriera mostra Inter U20 `2000778272` e Inter U18
+`2000778301`, installa il pacchetto base e sostituisci i due `config.xml`
+nelle cartelle U20 e U18 con quelli per [gli ID spostati di due posizioni](LogoConfigs/Passion4FM-ID-plus-2).
+Riavvia FM27. Per gli ID `2000778270` e `2000778299` usa i file standard.
+Con altri ID occorre controllare gli abbinamenti della singola carriera.
+
+Club badges come from [FMG Vapour Logos](https://footballmanagergraphics.com/files/category/187-fmg-vapour-logos/).
 
 ## Baseline
 
