@@ -6,11 +6,11 @@ Editor rules for Football Manager 27: playable U23, U20 and U18 teams, including
 
 ## Version and Fix numbering
 
-The `0.x` version follows the Fix sequence: `0.92` means **Fix92**. In a three-part version such as `0.93.2`, `0.93` identifies Fix93 and the final `.2` is patch 2 of that Fix.
+The numbered database updates use the **FixNN** labels: version **0.92** corresponds to **Fix92**. The **V.0.93.2** label above is a package and file-order revision; it still contains the Fix92 competition rules and is not Fix93.
 
 ## Numerazione versione e Fix
 
-La versione `0.x` segue la numerazione dei Fix: `0.92` corrisponde a **Fix92**. In una versione a tre componenti, come `0.93.2`, `0.93` identifica Fix93 e l’ultimo `.2` indica la revisione 2 dello stesso Fix.
+Gli aggiornamenti numerati del database usano le etichette **FixNN**: la versione **0.92** corrisponde a **Fix92**. La sigla **V.0.93.2** riportata sopra indica una revisione del pacchetto e dell’ordine dei file; mantiene le regole di Fix92 e non è Fix93.
 
 Created by [Colors Dev, Matteo Santangelo's software studio](https://colorsdev.tech/). Explore the [Italian Youth Revolution project page on Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/) for the mod overview, downloads and documentation.
 
