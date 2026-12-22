@@ -4,6 +4,8 @@ Editor rules for Football Manager 27: playable U23, U20 and U18 teams, including
 
 **Version 0.93.2** · [GitHub downloads](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.93.2) · [Colors Dev downloads and load order](https://colorsdev.tech/fm27-italian-youth-revolution/#install)
 
+**V.0.94.0 · Test build** · [10-season results and squad sizes](TEST-10-SEASONS.md) · [Collaudo di 10 stagioni e consistenza delle rose](COLLAUDO-10-STAGIONI.md) · [Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/#collaudo)
+
 ## Version and Fix numbering
 
 The numbered database updates use the **FixNN** labels: version **0.92** corresponds to **Fix92**. The **V.0.93.2** label above is a package and file-order revision; it still contains the Fix92 competition rules and is not Fix93.
