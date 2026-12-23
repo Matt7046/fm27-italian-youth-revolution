@@ -1,4 +1,32 @@
-# FM27 – Italian Youth Revolution | V.0.94.0
+# FM27 – Italian Youth Revolution · V.0.95.0
+
+[Report in italiano](https://github.com/Matt7046/fm27-italian-youth-revolution/blob/V.0.95.0/COLLAUDO-095-2026-2036.md) · [English report](https://github.com/Matt7046/fm27-italian-youth-revolution/blob/V.0.95.0/TEST-095-2026-2036.md) · [Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/#collaudo)
+
+## Italiano
+
+La V.0.95.0 introduce due campionati Under 18 giocabili. Le società di Serie A e B partecipano a tre gironi, quelle di Serie C a quattro. Se una Under 23 sale in Serie B, il suo club mantiene una sola Under 18 e i gironi si ridimensionano. La San Marino Academy partecipa alla classifica del torneo di C e resta esclusa dalle finali.
+
+Il database collega 4.496 U18 e 4.495 U20 alle rispettive società madri. Le affiliate sono predisposte fino alla Terza Categoria per seguire le promozioni nel tempo. La Serie D resta l’ultimo livello senior giocabile. Le italiane al Viareggio partecipano con le U18 e le qualificate in Champions entrano in Youth League con le U20. L’XML contiene 134.471 modifiche.
+
+Per giocare, avvia una nuova carriera con un solo FMF e carica l’Italia fino al Campionato Nazionale Under 18 Serie C. Se installi manualmente, mantieni il prefisso `095`. Attiva la mod prima di Passion4FM, se lo usi. Il pacchetto grafico facoltativo copre 52 U20 e 40 U18.
+
+[Youth Intake Live 0.16.1](https://github.com/Matt7046/fm27-youth-intake-live/releases/tag/v0.16.1) è facoltativo e separato per Windows x64. Il lettore ora riconosce i nuovi gironi e le promozioni delle U23. La revisione dei contratti parte dal primo salvataggio utile dal 1° giugno, anche automatico. Può chiedere svincoli nelle società CPU. Protegge il club che alleni, i prestiti e almeno tre portieri della prima squadra. Lo scambio di marzo per Inter, Milan, Atalanta e Juventus gestite dalla CPU impedisce temporaneamente alle U20 di prelevare dalle U18. Il 2 luglio il plugin gestisce i passaggi in 37 società. Conserva una copia indipendente, salva in locale e chiudi del tutto FM prima di preparare la carriera con il BAT.
+
+## English
+
+V.0.95.0 makes two Under 18 leagues playable. Serie A and B clubs play in three groups, while Serie C clubs play in four. When a U23 side reaches Serie B, its parent club keeps a single U18 team and the groups adjust in size. San Marino Academy counts in the Serie C standings and is excluded from the finals.
+
+The database links 4,496 U18 and 4,495 U20 sides to their parent clubs. Affiliates are set up through Terza Categoria for future promotions. Serie D remains the lowest playable senior level. Italian clubs enter U18 teams in Viareggio and U20 teams in the Champions League path of the Youth League. The XML contains 134,471 changes.
+
+Start a new career with one FMF enabled and load Italy through the Under 18 Serie C level. Keep the `095` prefix for manual installs. Load this mod before Passion4FM if you use both. The optional badge pack covers 52 U20 and 40 U18 teams.
+
+[Youth Intake Live 0.16.1](https://github.com/Matt7046/fm27-youth-intake-live/releases/tag/v0.16.1) is a separate, optional Windows x64 plugin. The reader now handles the new groups and promoted U23 teams. Contract reviews start with the first eligible save from 1 June, including autosaves. They can request releases at AI clubs and protect your club, current loans and at least three senior goalkeepers. During the March swap at AI-managed Inter, Milan, Atalanta and Juventus, the affected U20s temporarily cannot call up U18 players. The plugin handles 2 July moves at 37 clubs. Keep an independent backup. Save locally and exit FM completely before running the BAT.
+
+---
+
+## Archivio / Archive
+
+## V.0.94.0
 
 ## Italiano
 

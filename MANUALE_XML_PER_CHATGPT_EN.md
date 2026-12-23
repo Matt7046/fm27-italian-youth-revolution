@@ -1,12 +1,72 @@
-# XML Manual — Italian Youth Revolution (FM27 and future editions)
+# XML manual · Italian Youth Revolution
 
-This is the English operational manual for an AI assistant editing or porting the project's Football Manager editor rules. It is not official Sports Interactive documentation. The [Italian manual](MANUALE_XML_PER_CHATGPT.md) preserves the detailed history of earlier fixes and experiments. When historical instructions conflict with the current release, use the canonical Fix91 XML and the most recent verified Editor and career tests.
+Use Matt7046’s **V.0.95.0** as the starting point for the next update. This manual records tests by the project. Read IDs and packed `large` values from the Editor export for the target edition. The historical notes below document earlier experiments.
 
-Project author: **Matt7046**. Never invent database IDs, unique IDs, packed `large` values, nations, clubs, or editor enum values. Read them from the target Editor export.
+## FM27 · V.0.95.0 · Rules and verification
 
-## 1. Current baseline and evidence — 20 December 2026
+**Previous baseline V.0.94.0.** Pair the XML with its matching FMF. The [2026–2031 test for 0.94.0](TEST-2026-2031.md) recorded 180 out of 180 parent club matches between the Champions League and Youth League. Version 0.94.0 includes 4,495 Italian U20 affiliates, a parent club selector for Italian qualifiers even where a U23 exists, internal youth sides in Azerbaijan, Albania, Armenia, the Faroe Islands and Georgia, and an internal U20 side replacing Pyunik’s third team.
 
-**Fix91 is the current FM27 baseline.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
+### Under 18 competitions
+
+V.0.95.0 converts the two former Allievi U17 competitions and their seven groups to Under 18, using nine new competition IDs and preserving the originals for history. The group structure draws on the [FIGC U17 A and B competition](<https://files.figc.it/version/c%3AMjY3ZGQ2YTAtYTVkNi00%3ANTJjY2I4YmQtNzI0Yi00/c.u.012%20All.%202%20-%20Under%2017%20Serie%20A%20e%20B%20regolamento%202026-27.pdf>) and [U17 Serie C](https://www.figc.it/it/giovani/competizioni/under-17-serie-c). The mod uses U18 teams, retains the U18 → U20 pathway and keeps Italian U18 sides in Viareggio.
+
+| Competition | File, level and ID | Groups | Intended finals |
+| --- | --- | --- | --- |
+| Under 18 Serie A and B | `ita_u18_0`, 6, `2000590558` | A–C, `2000590561`–`2000590559`. 36–40 clubs, 12–14 per group | Top four in each group plus the two best fifth-placed sides. The top two in each group enter the quarter-finals. 14 clubs, 17 matches |
+| Under 18 Serie C | `ita_u18_1`, 7, `2000590557` | A–D, `2000590556`–`2000590553`. 54–61 clubs, 13–16 per group | Four eligible clubs per group. 16 clubs, 27 matches |
+
+Senior league membership determines each season’s entry list. Two promoted U23 sides in Serie B should leave 38 U18 affiliates in A/B. Forcing a total of 40 previously brought in the first teams of Olbia and Taranto in 2028/29 and carried them into Viareggio. Use `real_life_number_group_teams` as a reference, flexible limits, `larger_groups_at_end` for A/B and `north_to_south` for C.
+
+For each parent, check membership with `get_best_division_teams` restricted to that club in divisions `32` and `33` for A/B or `43127171` for C. The first pass of `get_teams_from_pool` with `ignore_teams` excludes affiliates whose parents are absent. The final pool contains only specific U18 teams. Skip the second teams of Atalanta, Inter, Juventus and Milan when creating affiliates. Count one U18 per parent even when two of its teams are in the senior pyramid.
+
+### Coverage, age and San Marino
+
+The original 40 U18 teams keep their IDs. The 4,456 new affiliates have `Cmag=18`, a type 7 `Cafl` link and a reputation generally based on 85% of the U20 reference. In the 58 initial replacements for C, remove only the internal type 12 side matching the original division and stadium record. Clubs down to Terza Categoria have an affiliate ready for a future promotion. Senior leagues below Serie D remain outside the playable setup.
+
+Both competitions use 1 January and `base_year_offset=2`. For 2026/27 check match sheets for birth years of 2009 onwards, independent of the age shown on match day. Separate assigned players, appearances and identifiable match sheet slots.
+
+- **AC San Marino Calcio** (`2000113410`) follows the Italian pyramid and has its own U20 and U18 affiliates.
+- **San Marino Academy** (`60021565`) enters the Serie C group stage with its own U18 team. It retains San Marino nationality and competes in Italy. The exception applies solely to this affiliate. Under the [2025/26 FIGC rules, page 2](<https://files.figc.it/version/c%3AMjg4ODZkMGItYjY1Zi00%3AYzc2YzgzYTEtN2FiNy00/cu012-all1-under-17-serie-c-regolamento-2025-26.pdf#page=2>), the Academy counts in the standings but is ineligible for the finals. If it finishes in the top four, the fifth-placed team in the same group takes its place. The reference edition is 2025/26.
+
+### Repeating the checks
+
+1. Start with the export for the correct release. Register both levels in `ita_comps`, including `division_levels`, and update `required_teams`. Keep the two finals separate and the Allievi Super Cup inactive.
+2. Import the XML, save under a separate name and choose **Rules → Test Rules → All**. Wait for **8/8** and save the FMF again. Repeat after any edits. A single-level check only validates the level selected.
+3. Start a fresh career with one FMF enabled and Italy playable through Under 18 Serie C. Check external name overrides if the UI still displays U17. For the optional plugin, save locally, exit the game, prepare the copy, restart FM and load that copy directly.
+4. After each league reset, compare parent IDs against actual participants and standings against finalists. Inspect the first season following a U23 promotion from C to B. Extend the test until one occurs. Counting entrants alone cannot verify their identities.
+5. Check the eight Italian entrants at Viareggio, the 36 European pairings, cups, squad sizes and youth hierarchies. Distinguish the XML IDs for Viareggio and the Youth League (`2000590545`, `2000590546`) from the references observed in this career (`51406560`, `736086135`). Recheck them when porting to a new edition.
+
+### Competition names and external overrides
+
+Test D keeps the original IDs. In local database 2700, `No Fake - Competizioni.lnc` sets both long and short U17 names for two competitions and seven groups. The new career setup displayed Under 18 but the save preview still showed U17 Serie C. Keep third-party name files untouched.
+
+V.0.95.0 uses **Database → Competitions → Duplicate** for all nine entries. Export the generated IDs and complete `large` values from the Editor. The new IDs apply to this export. Check the identifiers actually reported in each save.
+
+| Competition | Original IDs | Duplicate IDs in the Editor |
+| --- | --- | --- |
+| A and B | `43344143` | `2000590558` |
+| A and B groups A, B, C | `43344150`, `43344151`, `43344152` | `2000590561`, `2000590560`, `2000590559` |
+| Serie C | `43344153` | `2000590557` |
+| Serie C groups A, B, C, D | `43344154`, `43344155`, `43344156`, `43344157` | `2000590556`, `2000590555`, `2000590554`, `2000590553` |
+
+1. Keep the 52 history corrections before the nine `COPY` records. Apply 18 long and short names to the duplicates. Set the parent competition of each new group with `cpcm`.
+2. Redirect all 50 rule references, including Viareggio, and the 98 initial affiliate division assignments (`Cdvi`). The 99 reserve changes (`CSrs`) still need the old division ID in `olvl` to match their original records.
+3. Set `cext=true` on all nine original entries after copying and preserve their history. Check active competitions, fixtures and search results separately in a fresh career.
+4. **Advanced Rules → Supercoppa Allievi → General → Inactive** is checked. The database grid may still say “No” under “Extinct”. Also check that this competition has no stages or fixtures. The Primavera Cup and Super Cup remain active. The real [FIGC U18 competition](https://www.figc.it/it/giovani/competizioni/under-18-professionisti) follows a different structure. This mod borrows the U17 A/B and C split and adds no U18 national cup or super cup.
+
+### Verification of the distributed version
+
+The XML contains 134,471 changes and 51 advanced rules entries. The test file’s description was updated for distribution with no changes to the rules. Always repeat full verification after importing again. See the [ten-season test report](TEST-095-2026-2036.md).
+
+Youth Intake Live 0.16.1 is optional. Its contract review reads fixtures for the three U18 A/B groups and matches parent clubs against Serie A and B first teams. With zero to four second teams in Serie B, expect 36–40 U18 teams and 350–354 teams in scope. The competition audit includes Serie C U18 teams. The contract review excludes them. For future ports, recheck all IDs in the save and test at least one season change with a U23 side in Serie B.
+
+---
+
+## Technical archive through Fix91
+
+## 1. Historical baseline and evidence — 20 December 2026
+
+**Fix91 was the baseline for this archive.** Its canonical XML and Workshop FMF are in this repository. Earlier fixes remain useful diagnostic history; they are not the current release.
 
 **Fix91:** Viareggio now selects the eight highest-reputation clubs from the Allievi championship instead of eight fixed teams. Forty Italian U18 clubs have differentiated reputations from 1040 to 1500, below their matching U20 club where paired. The author's saved FMF and exported XML contain 41 advanced-rule records and 9,090 database changes. The export also moves the Champions League initial date to 9 September 2026 at 00:00. SHA-256 XML: `2ec99d3c946f2496f6ef374a998d2a166401c193447ff0760b94ef06279d5c4a`; FMF: `b4ff71df1a9533fa590542940f12263b07bf0e4596f83b2d2f50e69dab1d1c0a`. The dynamic selection still needs a new-career test.
 
@@ -77,7 +137,7 @@ The intended counts and dates are FM27 behavior, not FM28 constants. Validate th
 
 | Purpose | FM27 location |
 |---|---|
-| Rules source in the repository | `D:\progetti\fm27-italian-youth-revolution\FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` |
+| Rules source in the repository | `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` |
 | Workshop game payload | `Workshop/FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.fmf` |
 | Optional competition logos | `Graphics/Italian Youth Revolution - Loghi Competizioni/` (`config.xml` maps new competition IDs) |
 | Local Editor data | `Documents\Sports Interactive\Football Manager 27\editor data\` |

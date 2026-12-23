@@ -1,12 +1,70 @@
-# Manuale XML — Italian Youth Revolution (FM27 → futuri)
+# Manuale XML · Italian Youth Revolution
 
-Questo file è il contesto operativo per un’IA che deve scrivere o portare l’XML delle regole. Non è la guida ufficiale SI. Le regole storiche sono mantenute; le sezioni aggiornate distinguono configurazione XML verificata, test in carriera riferiti dall’autore e ipotesi. In caso di conflitto, prevalgono il file base stabile e i test più recenti, non una guida generica.
+La base per le prossime modifiche è la **V.0.95.0** di Matt7046. Questo manuale raccoglie le prove del progetto. Leggere gli identificatori e i valori `large` dall’esportazione dell’Editor della versione da modificare. Le schede storiche in fondo documentano i tentativi precedenti.
 
-Autore progetto: **Matt7046**. Non inventare DBID, unique ID, large, nazioni o club: leggerli dall’editor o da questo manuale.
+## FM27 · V.0.95.0 · Regole e verifica
+
+**Base precedente V.0.94.0.** Conservare l’XML e l’FMF della stessa versione. La [prova 2026–2031 della 0.94.0](TEST-2026-2031.md) documenta 180 corrispondenze tra Champions e Youth League su 180. La 0.94.0 comprende 4.495 affiliate U20, il selettore italiano per società madre anche in presenza di una U23, le giovanili interne in Azerbaigian, Albania, Armenia, Isole Fær Øer e Georgia e la correzione del Pyunik. Al Pyunik la U20 interna sostituisce la terza squadra.
+
+### Campionati Under 18
+
+Nella V.0.95.0 i due campionati e i sette gironi che in origine rappresentavano gli Allievi U17 diventano Under 18. La versione distribuita usa nove nuovi ID e conserva gli originali per lo storico. La formula si ispira ai [gironi federali U17 A e B](<https://files.figc.it/version/c%3AMjY3ZGQ2YTAtYTVkNi00%3ANTJjY2I4YmQtNzI0Yi00/c.u.012%20All.%202%20-%20Under%2017%20Serie%20A%20e%20B%20regolamento%202026-27.pdf>) e alla [Serie C U17](https://www.figc.it/it/giovani/competizioni/under-17-serie-c). La categoria U18 è la scelta di questa mod. Restano le età delle affiliate U18, il percorso U18 → U20 e il Viareggio con le U18 italiane.
+
+| Campionato | File, livello e ID | Gironi | Finali previste |
+| --- | --- | --- | --- |
+| Under 18 Serie A e B | `ita_u18_0`, 6, `2000590558` | A–C, `2000590561`–`2000590559`. Da 36 a 40 società, da 12 a 14 per girone | Prime quattro di ogni girone e due migliori quinte. Le prime due di ciascun girone entrano ai quarti. 14 partecipanti, 17 partite |
+| Under 18 Serie C | `ita_u18_1`, 7, `2000590557` | A–D, `2000590556`–`2000590553`. Da 54 a 61 società, da 13 a 16 per girone | Quattro ammesse per girone. 16 partecipanti, 27 partite |
+
+La classifica senior determina l’organico della stagione successiva. Con due U23 promosse in B, l’obiettivo è avere 38 U18 in A/B. Non completare il tabellone a 40 con prime squadre. Il precedente test a quota fissa aveva inserito Olbia e Taranto nel 2028/29 e le aveva portate anche al Viareggio. Usare `real_life_number_group_teams` come riferimento, limiti variabili, `larger_groups_at_end` per A/B e `north_to_south` per C.
+
+Per ciascuna madre verificare la divisione tramite `get_best_division_teams` sul club specifico, con le divisioni `32` e `33` per A/B o `43127171` per C. Il primo passaggio di `get_teams_from_pool` con `ignore_teams` esclude le affiliate delle madri assenti. Il gruppo finale contiene solo riferimenti a U18. Escludere le seconde squadre di Atalanta, Inter, Juventus e Milan dalla creazione delle affiliate. Contare un’unica U18 per madre anche quando il club ha una seconda squadra nella piramide senior.
+
+### Piramide, età e San Marino
+
+Le 40 U18 già presenti conservano gli ID. Si aggiungono 4.456 affiliate con `Cmag=18`, `Cafl` di tipo 7 e reputazione calcolata in genere sull’85% del riferimento U20. Per le 58 sostituzioni iniziali in C rimuovere soltanto la riserva interna di tipo 12 corrispondente al vecchio record di divisione e stadio. I club inferiori hanno già l’affiliata pronta per una futura promozione. La copertura arriva alla Terza Categoria e non rende giocabili i campionati senior sotto la D.
+
+La data di controllo è il 1º gennaio con `base_year_offset=2` per entrambi i tornei. Nel 2026/27 verificare le distinte rispetto ai nati dal 2009, a prescindere dall’età mostrata il giorno della gara. Tenere separati giocatori in rosa, presenze e posti identificabili nelle distinte.
+
+- **AC San Marino Calcio** (`2000113410`) segue la piramide italiana. Ha la propria U20 e la propria U18.
+- **San Marino Academy** (`60021565`) partecipa alla fase a gironi di C con la sua U18. Conserva la nazionalità sammarinese e compete in Italia. L’eccezione riguarda solo questa affiliata. In base al [regolamento FIGC 2025/26, pagina 2](<https://files.figc.it/version/c%3AMjg4ODZkMGItYjY1Zi00%3AYzc2YzgzYTEtN2FiNy00/cu012-all1-under-17-serie-c-regolamento-2025-26.pdf#page=2>), l’Academy fa classifica ed è esclusa dalle finali. Se è nelle prime quattro, subentra la quinta dello stesso girone. Il riferimento è l’edizione 2025/26.
+
+### Ripetere la verifica
+
+1. Ripartire dall’export della versione corretta. In `ita_comps` registrare entrambi i tornei anche in `division_levels` e aggiornare `required_teams`. Conservare separatamente i due tabelloni finali e la Supercoppa Allievi disattivata.
+2. Nell’Editor importare l’XML, salvare con nome, eseguire **Regole → Verifica le regole → Tutte**, attendere **8/8** e salvare di nuovo l’FMF. Ripetere dopo ogni modifica. Una verifica singola riguarda solo il livello selezionato.
+3. Avviare una nuova partita con un solo FMF e l’Italia giocabile fino al livello Under 18 Serie C. Controllare anche i file esterni di rinomina se a video ricompare U17. Per il plugin facoltativo salvare in locale, uscire dal gioco, preparare la copia e al riavvio caricare direttamente quella.
+4. Ad ogni rinnovo dei gironi confrontare gli ID delle società madri con le partecipanti effettive, poi le classifiche con le qualificate. Controllare la prima stagione dopo una promozione U23 dalla C alla B. In mancanza di promozioni prolungare il test. Il solo numero di iscritte non dimostra l’identità delle squadre.
+5. Confrontare anche le otto italiane al Viareggio, i 36 abbinamenti europei, le coppe, le rose e le gerarchie giovanili. Quando si leggono i salvataggi distinguere gli ID XML del Viareggio e della Youth League (`2000590545`, `2000590546`) dai riferimenti rilevati in questa carriera (`51406560`, `736086135`). Ricavarli di nuovo ad ogni porting.
+
+### Nomi e compatibilità con le rinomine esterne
+
+La prova D conserva gli ID originali. Nel database locale 2700 il file `No Fake - Competizioni.lnc` assegna a entrambi i campionati e a ciascun girone il nome lungo e il nome breve U17. Il menu della nuova carriera mostrava Under 18, ma l’anteprima del salvataggio riportava ancora U17 Serie C. Non modificare per questo i file esterni dell’utente.
+
+La versione distribuita (prova E) usa **Database → Competizioni → Duplica** sui nove record. Esportare dall’Editor gli ID generati e il valore completo del campo `large`. I nuovi ID valgono per questa esportazione. Per controllare una carriera usare gli identificativi effettivamente letti nel salvataggio.
+
+| Torneo | ID originali | ID duplicati nell’Editor |
+| --- | --- | --- |
+| A e B | `43344143` | `2000590558` |
+| Gironi A, B, C di A e B | `43344150`, `43344151`, `43344152` | `2000590561`, `2000590560`, `2000590559` |
+| Serie C | `43344153` | `2000590557` |
+| Gironi A, B, C, D di C | `43344154`, `43344155`, `43344156`, `43344157` | `2000590556`, `2000590555`, `2000590554`, `2000590553` |
+
+1. Conservare le 52 rettifiche dello storico prima delle nove operazioni `COPY`. Assegnare alle copie i 18 nomi lunghi e brevi. Collegare i sette gironi ai due nuovi tornei con `cpcm` (Competizione principale).
+2. Spostare i 50 riferimenti alle competizioni nelle regole, incluso il Viareggio, e le 98 assegnazioni di divisione `Cdvi` delle affiliate iniziali. Le 99 operazioni sulle vecchie riserve `CSrs` devono individuare il valore precedente `olvl` con il riferimento di origine.
+3. Impostare `cext=true` (Non più esistente) sui nove originali dopo la copia. Lasciare intatto lo storico. Nella nuova carriera controllare competizioni attive, calendari e risultati della ricerca separatamente.
+4. Nell’Editor, **Regole avanzate → Supercoppa Allievi → Generale → Inattivo** è attivo. Nella scheda del database la colonna “Non più esistente” può ancora indicare “No”. Verificare anche la mancanza di fasi e di partite nel salvataggio. Coppa e Supercoppa Primavera restano attive. Il [campionato nazionale FIGC U18](https://www.figc.it/it/giovani/competizioni/under-18-professionisti) ha una struttura distinta. La mod riprende la divisione A/B e C del torneo U17 e non aggiunge una Supercoppa o una Coppa Italia U18.
+
+### Verifica della versione distribuita
+
+L’XML contiene 134.471 modifiche e 51 elementi di regole avanzate. Prima della distribuzione è stata aggiornata la descrizione della copia di prova senza cambiare le regole. Ripetere sempre la verifica completa dopo una nuova importazione. I risultati della carriera sono nel [rapporto sulle dieci stagioni](COLLAUDO-095-2026-2036.md).
+
+Youth Intake Live 0.16.1 è facoltativo. Il controllo dei contratti legge i tre gironi U18 A/B dagli incontri e confronta l’insieme delle società madri con le prime squadre di A e B. Con 0–4 seconde squadre in B la verifica comprende 40–36 U18 e 354–350 squadre totali. Le U18 di Serie C sono controllate nel rapporto sulle competizioni, ma restano escluse dalla revisione dei contratti. Per un porting verificare nuovamente tutti gli ID nel salvataggio e percorrere almeno un cambio di stagione con una U23 in B.
 
 ---
 
-**Base corrente: Fix91.** Usare l’XML canonico del repository. Youth League e Viareggio giocabili usano nuovi record di competizione; la Youth League originale non ha fasi nelle regole avanzate. Secondo il test riferito dall’autore, le registrazioni del Campionato Nazionale Allievi, della Youth League e del Viareggio funzionano dopo salvataggio e caricamento. Restano incluse le correzioni Fix84 delle 23 affiliazioni Under 20, quelle Fix86 delle affiliazioni Under 23 e la storia giovanile corretta in Fix87. Fix88 disattiva la Supercoppa Allievi e iscrive direttamente Juventus Under 20 e Milan Under 20 alla Premier Division International Cup U21. Fix89 ripristina le reputazioni delle Under 20 e Under 18. Fix90 aggrega le regole spagnole e corregge il selettore estero del Viareggio. Le sezioni sui Fix precedenti sono storiche e non sovrascrivono lo stato corrente.
+## Archivio tecnico fino a Fix91
+
+**Base storica Fix91.** Usare l’XML canonico del repository. Youth League e Viareggio giocabili usano nuovi record di competizione; la Youth League originale non ha fasi nelle regole avanzate. Secondo il test riferito dall’autore, le registrazioni del Campionato Nazionale Allievi, della Youth League e del Viareggio funzionano dopo salvataggio e caricamento. Restano incluse le correzioni Fix84 delle 23 affiliazioni Under 20, quelle Fix86 delle affiliazioni Under 23 e la storia giovanile corretta in Fix87. Fix88 disattiva la Supercoppa Allievi e iscrive direttamente Juventus Under 20 e Milan Under 20 alla Premier Division International Cup U21. Fix89 ripristina le reputazioni delle Under 20 e Under 18. Fix90 aggrega le regole spagnole e corregge il selettore estero del Viareggio. Le sezioni sui Fix precedenti sono storiche e non sovrascrivono lo stato corrente.
 
 **Fix91 (20 dicembre 2026):** il Viareggio sceglie otto club del Campionato Allievi in ordine di reputazione decrescente al posto delle otto squadre fisse. Quaranta Under 18 italiane hanno reputazioni differenziate da 1040 a 1500, inferiori alle Under 20 corrispondenti dove abbinate. L'XML esportato e l'FMF salvato dall'autore contengono 41 file di regole e 9.090 modifiche database. L'export sposta anche la data iniziale della Champions League al 9 settembre 2026, ore 00:00. SHA-256 XML: `2ec99d3c946f2496f6ef374a998d2a166401c193447ff0760b94ef06279d5c4a`; FMF: `b4ff71df1a9533fa590542940f12263b07bf0e4596f83b2d2f50e69dab1d1c0a`. La selezione dinamica richiede un test in una nuova carriera.
 
@@ -94,7 +152,7 @@ Preservare piramide A–D, affiliazioni, statistiche individuali, nomi reali (no
 
 | Ruolo | Percorso |
 |---|---|
-| **Release sorgente nel repository** | `D:\progetti\fm27-italian-youth-revolution\FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` |
+| **Release sorgente nel repository** | `FM27 – Italian Youth Revolution  Playable U23, U20 & U18 League.xml` |
 | Copia editor data | `Documents\Sports Interactive\Football Manager 27\editor data\` (stesso nome `.xml` + `.fmf`) |
 | Questo manuale | `MANUALE_XML_PER_CHATGPT.md` (stesso repo) |
 
@@ -666,7 +724,7 @@ Test 31/12/2026: Alajbegović, Juventus, 16 presenze in Serie A, zero in Primave
 
 ### Pubblicazione Fix 33
 
-VDF `Aggiorna_FM27_Fix33.vdf`, appid 4530370, publishedfileid 3847441908, contentfolder locale `C:\Users\matte\Desktop\FM27_Mod`. Nota di rilascio effettiva:
+VDF `Aggiorna_FM27_Fix33.vdf`, appid 4530370, publishedfileid 3847441908, contentfolder locale `%USERPROFILE%\Desktop\FM27_Mod`. Nota di rilascio effettiva:
 
 > Added squad registration for Primavera 1 and 2, with U18 players exempt and no overage players allowed. Introduced the Torneo Amichevole Estivo Primavera, an annual preseason friendly league for all 20 Primavera 1 teams, featuring eight matches per club (four home and four away). These changes reduce unwanted first-team player appearances in U20 matches while preserving individual player statistics.
 
@@ -869,10 +927,10 @@ Stato di questa sezione: i due file e hash qui sopra sono riferimenti **storici*
 
 ## 36. Cartella FM, GitHub e pubblicazione Fix60 (storico)
 
-- Questa sezione fotografa la pubblicazione Fix60 del 1° dicembre. Il repository di lavoro corrente è `D:\progetti\fm27-italian-youth-revolution`, su `main`: https://github.com/Matt7046/fm27-italian-youth-revolution. Conservare `.git`, mantenere un solo XML canonico e salvare le revisioni con commit Git.
+- Questa sezione fotografa la pubblicazione Fix60 del 1° dicembre. Il repository di lavoro corrente è `fm27-italian-youth-revolution`, su `main`: https://github.com/Matt7046/fm27-italian-youth-revolution. Conservare `.git`, mantenere un solo XML canonico e salvare le revisioni con commit Git.
 - Fix60 definitivo per scelta dell'autore: rinominare l'XML senza cambiarne i byte. Il Fix59 resta il riferimento di rollback. Il manuale non impone di ricreare file intermedi nel repo.
 - `RELEASE_NOTES.md`: note in italiano e inglese. Il vecchio `Aggiorna_FM27.vdf` è archiviato fuori dal repository; per un nuovo rilascio usare lo stesso articolo Steam (appid 4530370, publishedfileid 3847441908, da riconfermare in caso di cambio versione del gioco) con un VDF aggiornato. Il percorso contenuti deve contenere solo l'FMF definitivo generato dal pre-game editor, non l'intero repository; non includere `.git`, sorgenti, manuali o file di test nel payload Workshop.
-- Il VDF riprende il profilo Windows del precedente VDF (`C:\Users\matte\Desktop`); verificare il percorso effettivo prima della pubblicazione. Non rimuovere la vecchia cartella finche' non sono stati conservati gli eventuali file utili non tracciati da Git, soprattutto gli FMF.
+- Il VDF riprende il profilo Windows del precedente VDF (`%USERPROFILE%\Desktop`); verificare il percorso effettivo prima della pubblicazione. Non rimuovere la vecchia cartella finche' non sono stati conservati gli eventuali file utili non tracciati da Git, soprattutto gli FMF.
 - Non dichiarare effettuati push, pubblicazioni o salvataggi nel PC senza riscontro effettivo. Il pacchetto preparato il 01/12/2026 contiene l'XML Fix60 rinominato, questo manuale, note e VDF; non un FMF verificato.
 
 ## 37. Fix61 — prima finestra di registrazione UEFA Youth League

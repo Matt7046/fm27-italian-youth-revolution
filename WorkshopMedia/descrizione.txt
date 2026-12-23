@@ -1,4 +1,4 @@
-FM27 – Italian Youth Revolution 0.94.0 | Playable U23, U20 & U18 Leagues
+FM27 – Italian Youth Revolution 0.95.0 | Playable U23, U20 & U18 Leagues
 
 Manage the future. Develop the next generation. Conquer Europe.
 
@@ -10,7 +10,7 @@ Features
 
 ⚽ Playable Italian Under-20 teams.
 
-⚽ Playable Italian Under-18 affiliates in the Campionato Allievi A/B, across groups A, B and C.
+⚽ Playable Under 18 leagues for Serie A and B (three groups) and Serie C (four groups).
 
 🇮🇹 Serie D – 162 clubs, 9 groups.
 
@@ -36,19 +36,22 @@ Road to the European final.
 
 Take control of a youth team, discover future wonderkids and begin your journey towards the highest levels of football management.
 
-[h2]0.94.0 · Youth League[/h2]
-Italian Champions League qualifiers enter their U20 teams. The mod links 4,495 Italian clubs to their U20 sides. The new version replaces Pyunik’s third team with an internal U20 side. The XML contains 89,694 changes.
+[h2]V.0.95.0 · Under 18[/h2]
+The 4,496 U18 affiliates follow parent clubs through promotions. A U23 promotion to Serie B reduces the A/B field by one. Italian clubs enter the Youth League with their U20 teams and Viareggio with U18s.
 
-[h2]0.94.0 · Load order and club badges[/h2]
-Subscribe to download the FMF. Start a new career with one copy of Italian Youth Revolution enabled. Keep the 094 filename prefix for a manual installation. If you also use Passion4FM NextGen Wonderkids, check that Italian Youth Revolution appears first in the database list.
+Ten seasons with Youth Intake Live 0.16.1
+https://colorsdev.tech/fm27-italian-youth-revolution/#collaudo
+
+[h2]0.95.0 · Load order and club badges[/h2]
+Subscribe to download the FMF. Start a new career with one FMF and load Italy through Under 18 Serie C. Keep the 095 filename prefix for a manual installation. If you also use Passion4FM NextGen Wonderkids, check that Italian Youth Revolution appears first in the database list.
 
 The optional badge pack covers 52 U20 and 40 U18 teams, with or without Passion4FM. Download the logos below, copy both folders to graphics/logos in your FM27 user folder, then fully quit and restart FM27. Existing saves keep their club IDs. See the guide for older saves.
 https://colorsdev.tech/fm27-italian-youth-revolution/#logos
 
 Full release and XML
-https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.94.0
+https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.95.0
 
-[h2]Youth Intake Live 0.16.0 · optional Windows plugin[/h2]
+[h2]Youth Intake Live 0.16.1 · optional Windows plugin[/h2]
 This Workshop subscription installs the FMF. Download the plugin separately for FM27 27.2.1 on Windows x64. You need BepInEx 6 Unity IL2CPP, build 785.
 
 AI-managed Inter, Milan, Atalanta and Juventus send their March intake to the U18s. U20 call-ups from the U18s pause during the swap, usually 4–26 March, sometimes into early April. The club you manage is exempt in March. On 2 July, age-based promotions apply to all 37 clubs, including yours. Players leaving the U20s join the U23s where available or the senior squad elsewhere. FM can reassign players later.
@@ -69,7 +72,7 @@ The next generation starts with you.
 Official Colors Dev page
 https://colorsdev.tech/fm27-italian-youth-revolution/
 
-FM27 – Italian Youth Revolution 0.94.0 | Playable U23, U20 & U18 Leagues
+FM27 – Italian Youth Revolution 0.95.0 | Playable U23, U20 & U18 Leagues
 
 Donations
 Thank you for your support.
@@ -86,7 +89,7 @@ Caratteristiche principali
 
 ⚽ Squadre Under 20 italiane giocabili.
 
-⚽ Affiliate Under 18 italiane giocabili nei gironi A, B e C del Campionato Allievi A/B.
+⚽ Under 18 giocabili per Serie A e B (tre gironi) e Serie C (quattro gironi).
 
 🇮🇹 Serie D – 162 squadre, 9 gironi.
 
@@ -112,19 +115,22 @@ Percorso fino alla finale europea.
 
 Prendi il controllo di una squadra giovanile, scopri i campioni di domani e inizia la tua scalata verso i massimi livelli del calcio.
 
-[h2]0.94.0 · Youth League[/h2]
-Le italiane qualificate in Champions portano in Youth League la propria U20. La mod collega 4.495 società italiane alla propria U20. La nuova versione sostituisce la terza squadra del Pyunik con una U20 interna. L’XML contiene 89.694 modifiche.
+[h2]V.0.95.0 · Under 18[/h2]
+Le 4.496 U18 seguono le promozioni delle società madri. Ogni U23 promossa in Serie B riduce di un posto il torneo A/B. Le italiane partecipano alla Youth League con le U20 e al Viareggio con le U18.
 
-[h2]0.94.0 · Ordine di caricamento e stemmi[/h2]
-Iscriviti per scaricare l’FMF. Avvia una nuova carriera con una sola copia di Italian Youth Revolution attiva. Se installi il file manualmente, mantieni il prefisso 094. Se usi anche NextGen Wonderkids di Passion4FM, verifica che Italian Youth Revolution compaia prima nell’elenco del database.
+Collaudo di dieci stagioni con Youth Intake Live 0.16.1
+https://colorsdev.tech/fm27-italian-youth-revolution/#collaudo
+
+[h2]0.95.0 · Ordine di caricamento e stemmi[/h2]
+Iscriviti per scaricare l’FMF. Carica l’Italia fino all’Under 18 Serie C. Avvia una nuova carriera con una sola copia di Italian Youth Revolution attiva. Se installi il file manualmente, mantieni il prefisso 095. Se usi anche NextGen Wonderkids di Passion4FM, verifica che Italian Youth Revolution compaia prima nell’elenco del database.
 
 Il pacchetto facoltativo contiene 52 stemmi U20 e 40 U18, con o senza Passion4FM. Scarica i loghi dal link qui sotto, copia le due cartelle in graphics/logos nella cartella utente di FM27, poi chiudi completamente il gioco e riaprilo. Le carriere già iniziate conservano i propri ID. Per queste partite consulta la guida.
 https://colorsdev.tech/fm27-italian-youth-revolution/#logos
 
 Versione completa e XML
-https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.94.0
+https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.95.0
 
-[h2]Youth Intake Live 0.16.0 · plugin facoltativo per Windows[/h2]
+[h2]Youth Intake Live 0.16.1 · plugin facoltativo per Windows[/h2]
 Il Workshop installa l’FMF. Il plugin si scarica separatamente e richiede FM27 27.2.1 per Windows x64 e BepInEx 6 Unity IL2CPP, build 785.
 
 La leva di marzo entra nelle U18 di Inter, Milan, Atalanta e Juventus gestite dalla CPU. Durante lo scambio l’U20 non può prelevare dall’U18, di solito dal 4 al 26 marzo e talvolta fino a inizio aprile. Il club che alleni è escluso dallo scambio di marzo. Il 2 luglio i passaggi per età riguardano tutte le 37 società, inclusa la tua. Chi supera il limite della Primavera passa in U23 dove presente, altrimenti in prima squadra. FM può modificare le rose in seguito.
