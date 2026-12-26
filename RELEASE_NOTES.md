@@ -1,3 +1,33 @@
+# FM27 Italian Youth Revolution 0.96.0
+
+[Banca dati e loghi / Database and badges](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.96.0) · [Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908)
+
+## Italiano
+
+La leva italiana si sposta a luglio. La versione aggiorna gli staff delle Under 23, Under 20, Under 18 giocabili e della Serie D. I tecnici presenti nel database vengono riassegnati alle affiliate di competenza. I posti scoperti sono completati con profili di FM e profili fittizi, oltre agli incarichi reali che abbiamo potuto verificare.
+
+Restano giocabili le tre sezioni Under 18 A/B e le quattro della Serie C. La San Marino Academy Under 18 fa classifica in Serie C ed è esclusa dalle finali. Le italiane entrano in UEFA Youth League con le affiliate Under 20 e il Viareggio usa le Under 18. Le seconde squadre promosse in B conservano una sola Under 18 per società madre.
+
+Per giocare, copia un solo FMF in `Documenti/Sports Interactive/Football Manager 27/editor data`, conservando il prefisso `096`. Avvia una carriera nuova e carica l’Italia fino all’Under 18 Serie C. Se usi Passion4FM, verifica che sia dopo Italian Youth Revolution. Il pacchetto completo contiene l’XML per l’Editor e gli stemmi facoltativi per 52 Under 20 e 40 Under 18.
+
+[Youth Intake Live 0.17.0](https://colorsdev.tech/fm27-youth-intake-live/) è un download separato e facoltativo per Windows x64. Il 30 luglio unisce i passaggi fuori età, l’assegnazione della nuova leva e il controllo portieri. La revisione dei contratti parte dal primo salvataggio utile dal 1° giugno, compresi gli autosalvataggi di FM.
+
+## English
+
+The Italian youth intake moves to July. This release updates staff at playable U23, U20 and U18 clubs as well as Serie D. Existing FM staff are assigned to their appropriate youth teams. Remaining vacancies are filled with verified real appointments where available, existing FM profiles and fictional staff.
+
+The three U18 Serie A/B groups and four U18 Serie C groups are playable. San Marino Academy U18 counts in the Serie C standings and sits out the finals. Italian clubs enter the UEFA Youth League with their U20 affiliates and the Viareggio tournament uses the U18s. A second team promoted to Serie B keeps one U18 side per parent club.
+
+Copy one FMF into `Documents/Sports Interactive/Football Manager 27/editor data` and keep the `096` filename prefix. Start a new career with Italy playable down to Under 18 Serie C. If using Passion4FM, check that it loads after Italian Youth Revolution. The full ZIP contains the Editor XML and optional badges for 52 U20 and 40 U18 teams.
+
+[Youth Intake Live 0.17.0](https://colorsdev.tech/fm27-youth-intake-live/) is a separate, optional Windows x64 download. On 30 July it combines age-group moves, intake routing and goalkeeper checks. Contract reviews start with the first eligible save from 1 June, including regular FM autosaves.
+
+[Report e rose / Ten-season results and squad sizes](https://colorsdev.tech/fm27-italian-youth-revolution/#collaudo)
+
+---
+
+## Versioni precedenti / Previous releases
+
 # FM27 – Italian Youth Revolution · V.0.95.0
 
 [Report in italiano](https://github.com/Matt7046/fm27-italian-youth-revolution/blob/V.0.95.0/COLLAUDO-095-2026-2036.md) · [English report](https://github.com/Matt7046/fm27-italian-youth-revolution/blob/V.0.95.0/TEST-095-2026-2036.md) · [Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/#collaudo)

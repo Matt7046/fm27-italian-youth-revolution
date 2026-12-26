@@ -1,6 +1,32 @@
 # XML manual · Italian Youth Revolution
 
-Use Matt7046’s **V.0.95.0** as the starting point for the next update. This manual records tests by the project. Read IDs and packed `large` values from the Editor export for the target edition. The historical notes below document earlier experiments.
+Use Matt7046’s **V.0.96.0** as the starting point for the next update. This manual records tests by the project. Read IDs and packed `large` values from the Editor export for the target edition. The historical notes below document earlier experiments.
+
+## FM27 · V.0.96.0 · XML and test results
+
+The full XML in the release ZIP contains 154,699 changes and 51 rules files. The repository copy uses less line indentation to fit GitHub’s size limit. Its element names, attributes and order were checked against the Editor export. Use `096-FM27-Italian-Youth-Revolution.fmf` in the game.
+
+Italy’s intake takes place in July. The database retains the domestic Under 18 structure introduced in V.0.95.0. Italy’s Under 20 affiliates enter the UEFA Youth League and its Under 18 affiliates enter Viareggio. Keep AC San Marino Calcio and San Marino Academy separate and verify the actual staff assignment as well as the contractual employer. FM can use grey players at the Academy when the San Marino league is inactive.
+
+The optional Youth Intake Live 0.17.0 plugin identifies the database rules when opening a YIL copy. Its 30 July check combines age-group moves, intake routing and goalkeeper coverage. Contract reviews use the first eligible save from 1 June, including a normal FM autosave. The [English setup guide](https://colorsdev.tech/fm27-youth-intake-live/#setup) and [ten-season test report](TEST-096-2026-2036.md) document how to repeat the checks.
+
+## Testing towards V.1.0
+
+V.0.96.0 covers promotion of overage U18 players, unwanted returns from the Primavera, eligible goalkeepers from other squads and generating one goalkeeper at intake when the whole club lacks one. Dynamic features depend on Youth Intake Live. Test N predates these changes. V.0.97, V.0.98 and V.0.99 are optional bug-fix releases. Reserve FM Academy Manager compatibility testing for V.1.0, intended to stay stable over an extended period.
+
+## FM27 · V.0.96.0 · Local test N, staff and San Marino Academy
+
+V.0.95.0 was the baseline at the start of this test. Test N is an experimental variant with 154,697 XML changes. Keep "096-Staff-N.xml" and "096 - Italian Youth Revolution V.0.96.0 - Staff N.fmf" together. Start a new career with only this FMF, a large database, the Italian men's leagues through U18 C and extra filters for San Marino residency, nationality and top division. Leave the San Marino league inactive. The final Editor message could not be read. FM loaded all eight Italian levels.
+
+**Initial staff.** Identify the team attached to the job and then check the employer. The parent club may hold the contract. Include secondary roles. Check the manager, assistant, coach, goalkeeping coach, fitness coach, physio, scout and analyst. Count Milan Futuro only once across U23 and Serie D. The initial check covered 315 teams and 2,520 roles. The 31 changes included 28 replacements for fictional staff. There are 765 fictional profiles left, none as head coaches. On 10 August 2031, the reader identified 1655 of 2520 roles across 315 teams, with 77 complete. Contracts expire and the set of participating clubs changes each year. When the reader shows only the employer, verify the assignment in the game before adding a new person.
+
+**Academy.** Keep AC San Marino Calcio (2000113410) separate from San Marino Academy (60021565). The Academy U22 retains 29 of its initial 42 players. The U18 side (2000782836) receives 13 players born in 2009 or later, including a goalkeeper, with contracts at the parent club. Its U20 (2000787238) remains outside active leagues. All 13 played in season one. Each season, subtract 17 from the season start year to find the earliest eligible birth year. On 10 August 2031 the U18 squad contains 11 players, 0 eligible. The whole club has 4 eligible players including 0 goalkeepers. Replenishment remains unresolved. On 10 August 2031 the U18 screen showed 33 names including greyed-out players. Of the 11 identified in the save, ten were born in 2009 and one in 2010. The U18 and U20 staff screens were empty. FM listed the chairman, a director and a club doctor for the senior team.
+
+**Five-season test.** Unemployed manager from 31 August 2026 to 10 August 2031, Youth Intake Live 0.16.1 and 21 snapshots. All 275 competition checks passed. All 21 snapshots retained the expected 4,496 U18 sides, 4,495 U20 sides and 92 logo IDs. All 180 Champions League entries matched their Youth League parent clubs. No B teams appeared in the Youth League and no senior teams entered U18 groups. At least one U23 took part in Serie B in 3 seasons. When Inter U23 and Juventus Next Gen were both in B, the U18 A and B groups had 12, 13 and 13 teams. No fixtures ran on the nine original U17 IDs. No confirmed overage players were identified in 5442 readable reports from 6508 U18 matches. The four clubs with U23s received 306 new U18 players across five intakes. The first July observations confirmed 929 moves across 37 clubs.
+
+**Age limits and contracts.** Track the same ID from June to the first summer snapshot. The birth year cutoff changed from 2013 to 2014. At five of the six clubs without an eligible keeper, the June keeper was still at the club and had aged out. San Marino Academy already lacked an eligible keeper in June. Of 97 U18 squads, 12 had fewer than eleven eligible players and 19 lacked an eligible keeper. Other squads at the same clubs had enough players to cover eight and thirteen of those cases respectively. Distinguish release requests from outcomes. Of 1,443 requests with a later snapshot, 1,370 players had no club or contract expiry, 62 were at a different club and 11 were inconclusive. Another 533 requests dated 10 August require a later snapshot. None of the 103 goalkeeper requests involved a U18-eligible keeper.
+
+**Limits.** At the end, 11 U18 squads had fewer than 11 assigned players and 18 had no assigned keeper. Across each club's squads, 4 clubs had fewer than 11 eligible players and 6 had no identifiable eligible goalkeeper. Check internal assignments before trying to increase intake size. The reader flagged FM 27.2.1 as unverified and reported club data warnings. Compatibility with FM Academy Manager still needs testing.
 
 ## FM27 · V.0.95.0 · Rules and verification
 
