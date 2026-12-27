@@ -1,3 +1,27 @@
+# Italian Youth Revolution 1.00.0
+
+[Banca dati e loghi / Database and badges](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.1.00.0) · [Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908)
+
+## Italiano
+
+In Football Manager 27 diventano giocabili le categorie Under 23, Primavera e Under 18 italiane fino all’Under 18 Serie C. Quando una Under 23 sale in Serie B, il suo posto conta nel campionato senior. I gironi Under 18 A/B mantengono una sola affiliata per ognuna delle società con la prima squadra in Serie A o B.
+
+Il Torneo Amichevole Estivo Primavera comincia il 30 luglio e si gioca in cinque giornate. Il calendario è distanziato dalla Coppa Italia Primavera. Le società italiane del percorso Champions portano le proprie Under 20 alla Youth League. Nei club interessati di dodici federazioni sono state predisposte le squadre giovanili interne utilizzando i campionati già presenti nel database di FM. Gli staff giovanili includono tecnici riassegnati dal gioco, incarichi reali verificati e profili fittizi dove mancava una figura.
+
+Mantieni il prefisso `100` nel nome dell’FMF. Avvia una nuova carriera con un solo FMF e carica l’Italia fino all’Under 18 Serie C. Il pacchetto completo include l’XML per l’Editor e gli stemmi facoltativi per 52 Under 20 e 40 Under 18. [Youth Intake Live 0.18.0](https://colorsdev.tech/fm27-youth-intake-live/) è un download facoltativo per Windows x64.
+
+## English
+
+Italian U23, Primavera and U18 competitions are playable in Football Manager 27 down to Under 18 Serie C. When a U23 club reaches Serie B, it takes a senior league slot. The U18 A/B groups retain one affiliate for every club with its first team in Serie A or Serie B.
+
+The Primavera summer friendly tournament opens on 30 July and runs for five matchdays. Its schedule leaves room before the Coppa Italia Primavera. Italian clubs in the Champions League path enter their U20 teams in the Youth League. The database adds internal youth teams to selected clubs across twelve federations using existing FM competitions. Youth staffing combines reassigned FM staff, verified real appointments and fictional staff for remaining vacancies.
+
+Keep the `100` filename prefix. Start a new career with one FMF enabled and load Italy through Under 18 Serie C. The full download includes the Editor XML and optional badges for 52 U20 and 40 U18 teams. [Youth Intake Live 0.18.0](https://colorsdev.tech/fm27-youth-intake-live/) is a separate, optional download for Windows x64.
+
+[Collaudo ventennale](COLLAUDO-100-2026-2046.md) · [Twenty-season test](TEST-100-2026-2046.md)
+
+---
+
 # FM27 Italian Youth Revolution 0.96.0
 
 [Banca dati e loghi / Database and badges](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.0.96.0) · [Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908)

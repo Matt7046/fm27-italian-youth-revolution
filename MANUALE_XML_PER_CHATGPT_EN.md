@@ -1,6 +1,16 @@
 # XML manual · Italian Youth Revolution
 
-Use Matt7046’s **V.0.96.0** as the starting point for the next update. This manual records tests by the project. Read IDs and packed `large` values from the Editor export for the target edition. The historical notes below document earlier experiments.
+Use Matt7046’s **V.1.00.0** as the starting point for the next update. Read the packed `large` values and IDs from the Editor export for the edition being changed.
+
+## FM27 · V.1.00.0 · XML and test results
+
+Play with `100-FM27-Italian-Youth-Revolution.fmf`. The full release XML contains 154,931 changes and 75 advanced-rule blocks. The GitHub copy removes indentation to meet the file size limit. Preserve rule order, XML elements and attributes from the export.
+
+The U18 Serie A/B and Serie C leagues replace the playable Under 17 competitions. The old competition IDs retain their history and are inactive. The Primavera friendly tournament starts on 30 July and runs for five matchdays. Check that it ends before competitive fixtures. The Youth League uses the U20 affiliates of qualifying Italian clubs. To add internal U18 teams in another country, load a clean database and add national rules. Select the existing competition, verify the standalone export, then merge it after the Italian file. In-game verification includes the age limit, the actual team entered and any B team.
+
+Keep AC San Marino Calcio and San Marino Academy separate, including staff records at their parent clubs. Grey players at the Academy also depend on which nations are loaded.
+
+[Youth Intake Live 0.18.0](https://colorsdev.tech/fm27-youth-intake-live/#setup) combines age-group moves, intake routing and goalkeeper coverage on 30 July. AI contract reviews start with the first eligible save from 1 June, including autosaves. It revalidates pending changes when a copy is reloaded. The [twenty-season test](TEST-100-2026-2046.md) uses one FMF, an unemployed manager and FM Academy Manager disabled.
 
 ## FM27 · V.0.96.0 · XML and test results
 

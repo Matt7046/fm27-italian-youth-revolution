@@ -1,6 +1,16 @@
 # Manuale XML · Italian Youth Revolution
 
-La base per le prossime modifiche è la **V.0.96.0** di Matt7046. Questo manuale raccoglie le prove del progetto. Leggere gli identificatori e i valori `large` dall’esportazione dell’Editor della versione da modificare. Le schede storiche in fondo documentano i tentativi precedenti.
+La base per le prossime modifiche è la **V.1.00.0** di Matt7046. Leggi i valori `large` e gli ID dall’esportazione dell’Editor della versione da modificare.
+
+## FM27 · V.1.00.0 · XML e collaudo
+
+Usa `100-FM27-Italian-Youth-Revolution.fmf` per giocare. L’XML completo nello ZIP contiene 154.931 modifiche e 75 blocchi di regole avanzate. La copia GitHub riduce i rientri per rientrare nel limite dei file. Mantieni l’ordine delle regole, degli elementi e degli attributi dell’export.
+
+I campionati Under 18 di Serie A/B e Serie C sostituiscono le competizioni Under 17 per il gioco. I vecchi ID conservano lo storico e sono inattivi. Il torneo amichevole Primavera inizia il 30 luglio con cinque giornate. Il confronto dei calendari verifica che termini prima delle gare ufficiali. Le italiane vanno in Youth League con le affiliate Under 20. Per aggiungere le Under 18 interne in altri paesi, carica un database pulito e aggiungi le regole della nazione. Seleziona il campionato già esistente, verifica l’export separato e aggregalo dopo il file italiano. In partita controlla l’età, la squadra effettiva usata in coppa e l’eventuale presenza di una squadra B.
+
+Tieni distinti AC San Marino Calcio e San Marino Academy, inclusi gli incarichi registrati sul club madre. La presenza dei giocatori grigi alla Academy dipende anche dalle nazioni caricate.
+
+[Youth Intake Live 0.18.0](https://colorsdev.tech/fm27-youth-intake-live/#guida) riunisce i passaggi fuori età, la leva e i portieri il 30 luglio. Gli svincoli CPU partono dal primo salvataggio utile dal 1° giugno, compresi gli autosalvataggi. Dopo la ricarica verifica di nuovo le operazioni ancora applicabili. Il [collaudo ventennale](COLLAUDO-100-2026-2046.md) usa un solo FMF, un allenatore disoccupato e FM Academy Manager disattivato.
 
 ## FM27 · V.0.96.0 · XML e collaudo
 
