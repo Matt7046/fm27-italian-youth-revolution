@@ -10,6 +10,12 @@ Il Torneo Amichevole Estivo Primavera comincia il 30 luglio e si gioca in cinque
 
 Mantieni il prefisso `100` nel nome dell’FMF. Avvia una nuova carriera con un solo FMF e carica l’Italia fino all’Under 18 Serie C. Il pacchetto completo include l’XML per l’Editor e gli stemmi facoltativi per 52 Under 20 e 40 Under 18. [Youth Intake Live 0.18.0](https://colorsdev.tech/fm27-youth-intake-live/) è un download facoltativo per Windows x64.
 
+Italian Youth Revolution può essere usato con FM27 NextGen Wonderkids di Passion4FM. In una nuova carriera, carica Italian Youth Revolution per primo e conserva il prefisso 100 nel nome del suo FMF. Il pacchetto da 92 stemmi è lo stesso con entrambe le configurazioni.
+
+In prove dedicate con Heffem Academy Manager 1.3.19, Youth Intake Live si è attivato allenando Inter, Inter Under 23, Inter Under 20 e Inter Under 18. Dalla prima squadra, tutti e tre i prospetti annunciati da Academy Manager sono entrati nella leva ufficiale e sono rimasti dopo la ricarica. Negli incarichi giovanili, il pannello Heffem rimanda all’accademia della società madre, gestibile dalla prima squadra.
+
+Youth Intake Live è il plugin facoltativo per Windows che aiuta i club controllati dal gioco a gestire il ricambio delle rose. Assegna i ragazzi della nuova leva alla squadra prevista, accompagna chi supera i limiti d’età alla categoria successiva e controlla che ci siano portieri disponibili. Con il passare delle stagioni FM può accumulare giocatori sotto contratto che non scendono mai in campo. Per lasciare spazio alle nuove leve e contenere le rose, YIL può chiedere a FM di svincolare i giocatori inutilizzati che soddisfano i criteri previsti. In Serie A–D valuta anche i fuori età con abilità e potenziale sotto le soglie della categoria, secondo le regole dettagliate nella guida. Il club che alleni e i giocatori in prestito sono protetti. Per svincolare un portiere, devono restarne almeno tre in prima squadra.
+
 ## English
 
 Italian U23, Primavera and U18 competitions are playable in Football Manager 27 down to Under 18 Serie C. When a U23 club reaches Serie B, it takes a senior league slot. The U18 A/B groups retain one affiliate for every club with its first team in Serie A or Serie B.
@@ -17,6 +23,12 @@ Italian U23, Primavera and U18 competitions are playable in Football Manager 27 
 The Primavera summer friendly tournament opens on 30 July and runs for five matchdays. Its schedule leaves room before the Coppa Italia Primavera. Italian clubs in the Champions League path enter their U20 teams in the Youth League. The database adds internal youth teams to selected clubs across twelve federations using existing FM competitions. Youth staffing combines reassigned FM staff, verified real appointments and fictional staff for remaining vacancies.
 
 Keep the `100` filename prefix. Start a new career with one FMF enabled and load Italy through Under 18 Serie C. The full download includes the Editor XML and optional badges for 52 U20 and 40 U18 teams. [Youth Intake Live 0.18.0](https://colorsdev.tech/fm27-youth-intake-live/) is a separate, optional download for Windows x64.
+
+Italian Youth Revolution can be used with Passion4FM’s FM27 NextGen Wonderkids. In a new career, load Italian Youth Revolution first and keep the 100 prefix in its FMF filename. Both setups use the same 92-badge pack.
+
+In dedicated tests with Heffem Academy Manager 1.3.19, Youth Intake Live activated when managing Inter, Inter U23, Inter U20 and Inter U18. From the first-team role, all three players announced by Academy Manager joined the official intake and were still there after reloading. In the youth roles, Heffem points to the parent club’s academy, which is managed from the first-team role.
+
+Youth Intake Live is an optional Windows plugin that helps AI-managed clubs manage squad turnover. It assigns new intake players to the intended squad, moves players up when they age out and checks goalkeeper coverage. Over several seasons FM can accumulate players who stay under contract without playing. To make room for incoming youth players and keep squads manageable, YIL can ask FM to release unused players who meet its criteria. In Serie A–D it also checks players who have aged out against ability and potential thresholds for their division, as detailed in the guide. Your club and players on loan are protected. A goalkeeper can only be released if at least three senior goalkeepers remain.
 
 [Collaudo ventennale](COLLAUDO-100-2026-2046.md) · [Twenty-season test](TEST-100-2026-2046.md)
 
