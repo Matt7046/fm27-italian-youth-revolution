@@ -1,3 +1,21 @@
+# Italian Youth Revolution 1.1
+
+## Italiano
+
+- Football Manager simula Primavera 3 e Primavera 4 con 24 e 22 affiliate Under 20. Si disputano i campionati e gli spareggi e avvengono gli scambi tra livelli. I due campionati restano fuori dagli incarichi allenabili.
+- Aggiornati albi d’oro, classifiche e record storici per cui erano disponibili dati verificati. Il Viareggio storico compare nelle Under 18 e la NextGen Series nelle Under 20.
+- All’avvio di una nuova carriera, salva e ricarica prima di usare **Continua**. In partita questo passaggio ha fatto disputare anche gli incontri di Youth League che restavano in sospeso per le giovanili spagnole e portoghesi.
+- Youth Intake Live 0.21 include le presenze ufficiali in Primavera 3 e 4 nelle verifiche delle rose. Conserva la scadenza anche quando la vacanza è impostata in giorni.
+
+## English
+
+- Football Manager simulates Primavera 3 and 4 with 24 and 22 U20 affiliates. It runs their schedules and play-offs, with promotion and relegation across levels. Both leagues stay outside the list of manageable competitions.
+- Updated historical honours, standings and records where verified data was available. Historical Viareggio results appear on U18 teams, and NextGen Series honours on U20 teams.
+- Save and reload a new career before using **Continue** for the first time. In testing, this let FM play the affected Youth League fixtures involving Spanish and Portuguese teams.
+- Youth Intake Live 0.21 includes competitive Primavera 3 and 4 appearances when reviewing squads. It keeps the original return date for holidays set by number of days.
+
+---
+
 # Italian Youth Revolution 1.00.0
 
 [Banca dati e loghi / Database and badges](https://github.com/Matt7046/fm27-italian-youth-revolution/releases/tag/V.1.00.0) · [Colors Dev](https://colorsdev.tech/fm27-italian-youth-revolution/) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3847441908)
