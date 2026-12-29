@@ -14,7 +14,7 @@ Mantieni il prefisso `110` nel nome dell’FMF. Avvia una nuova carriera con un 
 
 Se usi FM27 NextGen Wonderkids di Passion4FM, carica Italian Youth Revolution per primo e conserva il prefisso `110` nel nome del suo FMF. Il pacchetto contiene 92 stemmi. Controlla che l’ordine sia corretto prima di avviare la carriera.
 
-In prove dedicate con Heffem Academy Manager 1.3.19, Youth Intake Live si è attivato allenando Inter, Inter Under 23, Inter Under 20 e Inter Under 18. Dalla prima squadra, tutti e tre i prospetti annunciati da Academy Manager sono entrati nella leva ufficiale e sono rimasti dopo la ricarica. Negli incarichi giovanili, il pannello Heffem rimanda all’accademia della società madre, gestibile dalla prima squadra.
+Le prove dedicate della 1.00.0 con Heffem Academy Manager 1.3.19 hanno verificato l’attivazione di Youth Intake Live allenando Inter, Under 23, Under 20 e Under 18. Dalla prima squadra, tutti e tre i prospetti annunciati sono entrati nella leva ufficiale e sono rimasti dopo la ricarica. Il collaudo decennale della 1.1 usa Academy Manager disattivato.
 
 Youth Intake Live è il plugin facoltativo per Windows che aiuta i club controllati dal gioco a gestire il ricambio delle rose. Assegna i ragazzi della nuova leva alla squadra prevista, accompagna chi supera i limiti d’età alla categoria successiva e controlla che ci siano portieri disponibili. Con il passare delle stagioni FM può accumulare giocatori sotto contratto che non scendono mai in campo. Per lasciare spazio alle nuove leve e contenere le rose, YIL può chiedere a FM di svincolare i giocatori inutilizzati che soddisfano i criteri previsti. In Serie A–D valuta anche i fuori età con abilità e potenziale sotto le soglie della categoria, secondo le regole dettagliate nella guida. Il club che alleni e i giocatori in prestito sono protetti. Per svincolare un portiere, devono restarne almeno tre in prima squadra.
 
@@ -30,11 +30,11 @@ Keep the `110` filename prefix. Start a new career with one FMF enabled and load
 
 If you use Passion4FM’s FM27 NextGen Wonderkids, load Italian Youth Revolution first and keep the `110` filename prefix. The badge pack contains 92 club badges. Check the load order before starting the career.
 
-In dedicated tests with Heffem Academy Manager 1.3.19, Youth Intake Live activated when managing Inter, Inter U23, Inter U20 and Inter U18. From the first-team role, all three players announced by Academy Manager joined the official intake and were still there after reloading. In the youth roles, Heffem points to the parent club’s academy, which is managed from the first-team role.
+Dedicated 1.00.0 tests with Heffem Academy Manager 1.3.19 verified Youth Intake Live activation as manager of Inter, Inter U23, Inter U20 and Inter U18. From the first-team role, all three announced prospects joined the official intake and remained after reloading. The 1.1 ten-season test ran with Academy Manager disabled.
 
 Youth Intake Live is an optional Windows plugin that helps AI-managed clubs manage squad turnover. It assigns new intake players to the intended squad, moves players up when they age out and checks goalkeeper coverage. Over several seasons FM can accumulate players who stay under contract without playing. To make room for incoming youth players and keep squads manageable, YIL can ask FM to release unused players who meet its criteria. In Serie A–D it also checks players who have aged out against ability and potential thresholds for their division, as detailed in the guide. Your club and players on loan are protected. A goalkeeper can only be released if at least three senior goalkeepers remain.
 
-[Collaudo ventennale](COLLAUDO-100-2026-2046.md) · [Twenty-season test](TEST-100-2026-2046.md)
+[Collaudo decennale della 1.1 e rose](COLLAUDO-110-2026-2036.md) · [1.1 ten-season test and squad sizes](TEST-110-2026-2036.md)
 
 [Manuale XML italiano](MANUALE_XML_PER_CHATGPT.md) · [English XML manual](MANUALE_XML_PER_CHATGPT_EN.md)
 
