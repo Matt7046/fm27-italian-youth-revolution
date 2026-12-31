@@ -1,3 +1,17 @@
+# Italian Youth Revolution 1.11.0
+
+## Italiano
+
+La Supercoppa giovanile Euro/SA prende la squadra che ha vinto la UEFA Youth League. Sono state verificate nell’Editor le regole dei quattro livelli senior spagnoli e di altre 17 federazioni.
+
+## English
+
+The Euro/SA youth Super Cup selects the actual UEFA Youth League winning team. Four Spanish senior levels and rules for 17 other federations passed Editor verification.
+
+[Collaudo Supercoppa in FM27 / FM27 Super Cup test](COLLAUDO-111-SUPERCOPPA.md)
+
+---
+
 # Italian Youth Revolution 1.1
 
 ## Italiano
